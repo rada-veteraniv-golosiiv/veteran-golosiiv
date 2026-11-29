@@ -6,10 +6,17 @@
   <title>Ветеран Голосіївського району</title>
   <link rel="icon" type="image/png" href="favicon.png">
   <style>
+    :root {
+      --base-font-size: 16px;
+    }
     * { box-sizing: border-box; }
+    html {
+      font-size: var(--base-font-size);
+    }
     body {
       margin: 0;
       font-family: Arial, sans-serif;
+      font-size: 1rem;
       background: linear-gradient(180deg, #4b5320 0%, #5c7422 14%, #6b8e23 22%, #c9dbcc 26%, #d9e8e3 30%, #e1ece8 100%);
       min-height: 100vh;
       color: #1f2419;
@@ -25,28 +32,90 @@
       width: 100%;
     }
     main {
-      padding: 16px 0 40px;
+      padding: 14px 0 0;
       flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .top-bar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 6px;
+      position: relative;
+      z-index: 999;
+    }
+    @media (min-width: 761px) {
+      .top-bar-row {
+        position: absolute;
+        top: 6px;
+        left: 16px;
+        right: 16px;
+        margin-bottom: 0;
+      }
     }
     .top-left-nav {
-      position: relative;
       display: flex;
       align-items: center;
       gap: 8px;
       background: none;
       border: none;
       padding: 0;
-      margin-bottom: 6px;
-      z-index: 999;
       pointer-events: auto;
     }
-    @media (min-width: 761px) {
-      .top-left-nav {
-        position: absolute;
-        top: 10px;
-        left: 16px;
-        margin-bottom: 0;
-      }
+    .a11y-lang-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      background: rgba(38, 41, 37, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 8px;
+      padding: 4px 6px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+    .a11y-btn,
+    .lang-btn,
+    .reload-btn {
+      background: transparent;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 6px;
+      padding: 4px 9px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      min-height: 30px;
+      line-height: 1.1;
+      user-select: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .a11y-btn:hover,
+    .lang-btn:hover,
+    .reload-btn:hover {
+      background: rgba(255, 255, 255, 0.14);
+    }
+    .reload-btn {
+      background: rgba(107, 142, 35, 0.45);
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+    .reload-btn:hover {
+      background: rgba(107, 142, 35, 0.7);
+    }
+    .lang-btn.active {
+      background: #ffffff;
+      color: #181a17;
+      border-color: #ffffff;
+    }
+    .a11y-divider {
+      width: 1px;
+      height: 20px;
+      background: rgba(255, 255, 255, 0.25);
+      margin: 0 2px;
     }
     .nav-tab-btn {
       position: relative;
@@ -67,9 +136,7 @@
       min-height: 38px;
       user-select: none;
     }
-    .nav-tab-btn:hover {
-      background: #343832;
-    }
+    .nav-tab-btn:hover { background: #343832; }
     .nav-tab-btn.active {
       background: #181a17;
       border-color: rgba(255, 255, 255, 0.75);
@@ -97,7 +164,8 @@
       align-items: center;
       justify-content: center;
       gap: 16px;
-      margin: 12px 0 36px;
+      margin: 4px 0 18px;
+      padding-top: 26px;
       flex-wrap: wrap;
     }
     .brand {
@@ -108,8 +176,8 @@
       cursor: pointer;
     }
     .brand-icon {
-      width: 96px;
-      height: 96px;
+      width: 88px;
+      height: 88px;
       border-radius: 50%;
       object-fit: cover;
       border: 2px solid rgba(255, 255, 255, 0.85);
@@ -120,143 +188,45 @@
     .center-banner-title {
       margin: 0;
       text-align: center;
-      font-size: 28px;
+      font-size: 1.75rem;
       font-weight: 700;
       color: #ffffff;
       text-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
     }
     @media (max-width: 760px) {
-      .hero-heading-row {
-        flex-direction: column;
-        gap: 10px;
-        margin: 6px 0 24px;
-      }
-      .brand-icon {
-        width: 82px;
-        height: 82px;
-      }
-      .center-banner-title {
-        font-size: 22px;
-        padding: 0 6px;
-      }
+      .hero-heading-row { flex-direction: column; gap: 10px; margin: 6px 0 16px; padding-top: 0; }
+      .brand-icon { width: 78px; height: 78px; }
+      .center-banner-title { font-size: 1.375rem; padding: 0 6px; }
     }
-
-    #home-news-section {
-      display: block;
-      margin-top: 8px;
-    }
-    .news-section-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-    .news-section-title {
+    #home-hero-photo {
+      width: 100%;
       margin: 0;
-      font-size: 20px;
-      font-weight: 700;
-      color: #1f2916;
+      padding: 0;
+      line-height: 0;
     }
-    .news-grid {
-      display: grid;
-      grid-template-columns: minmax(280px, 440px);
-      justify-content: start;
-      gap: 16px;
-    }
-    .news-card {
-      background: rgba(255, 255, 255, 0.94);
-      border-top: 3px solid #2b3c4e;
-      border-radius: 10px;
-      overflow: hidden;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.09);
-      display: flex;
-      flex-direction: column;
-    }
-    .news-card-img {
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      object-fit: cover;
+    .home-photo-img {
       display: block;
-    }
-    .news-mva-banner {
       width: 100%;
-      background: #2b3c4e;
-      padding: 18px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .news-mva-banner img {
-      max-width: 100%;
       height: auto;
-      max-height: 84px;
-      display: block;
       object-fit: contain;
     }
-    .news-body {
-      padding: 14px 16px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      flex: 1;
-    }
-    .news-date {
-      font-size: 11.5px;
-      font-weight: 700;
-      color: #2b3c4e;
-    }
-    .news-title {
-      margin: 0;
-      font-size: 16.5px;
-      line-height: 1.3;
-      color: #1a1f14;
-    }
-    .news-text {
-      margin: 0;
-      font-size: 13px;
-      line-height: 1.44;
-      color: #3f4737;
-      flex: 1;
-    }
-    .news-link {
-      display: inline-block;
-      margin-top: 4px;
-      color: #2e6b1e;
-      font-weight: 700;
-      font-size: 12.5px;
-      text-decoration: none;
-    }
-    .news-link:hover {
-      text-decoration: underline;
-      color: #4b5320;
-    }
-
     #services-dropdown {
       display: none;
+      padding-bottom: 40px;
     }
     .cards-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 265px));
-      grid-template-rows: repeat(2, 112px);
+      grid-auto-rows: minmax(118px, auto);
       justify-content: start;
       gap: 12px;
       padding-top: 4px;
     }
     @media (max-width: 1160px) {
-      .cards-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        grid-template-rows: auto;
-        justify-content: stretch;
-      }
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; }
     }
     @media (max-width: 640px) {
-      .cards-grid {
-        grid-template-columns: minmax(0, 1fr);
-        grid-template-rows: auto;
-        gap: 10px;
-      }
+      .cards-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
     }
     .card {
       position: relative;
@@ -268,42 +238,20 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 5px;
-      min-height: 112px;
+      gap: 6px;
+      min-height: 118px;
       overflow: hidden;
     }
-    .card.clickable-card {
-      cursor: pointer;
-    }
-    .card.clickable-card:hover {
-      box-shadow: 0 5px 14px rgba(0, 0, 0, 0.16);
-    }
-    .diya-card-slot {
-      grid-column: 4;
-      grid-row: 1;
-    }
+    .card.clickable-card { cursor: pointer; }
+    .card.clickable-card:hover { box-shadow: 0 5px 14px rgba(0, 0, 0, 0.16); }
+    .diya-card-slot { grid-column: 4; grid-row: 1; }
     @media (max-width: 1160px) {
-      .diya-card-slot {
-        grid-column: auto;
-        grid-row: auto;
-      }
+      .diya-card-slot { grid-column: auto; grid-row: auto; }
     }
-    .card h3 {
-      margin: 0 0 3px;
-      font-size: 14.5px;
-      line-height: 1.22;
-      color: #1a1f14;
-    }
-    .card p {
-      margin: 0;
-      color: #4a5242;
-      font-size: 12px;
-      line-height: 1.28;
-    }
+    .card h3 { margin: 0 0 3px; font-size: 0.92rem; line-height: 1.22; color: #1a1f14; }
+    .card p { margin: 0; color: #4a5242; font-size: 0.78rem; line-height: 1.28; }
     .card-has-corner-icon p,
-    .card-has-corner-icon .card-action {
-      padding-right: 36px;
-    }
+    .card-has-corner-icon .card-action { padding-right: 36px; }
     .card-corner-icon {
       position: absolute;
       right: 9px;
@@ -315,6 +263,44 @@
       box-shadow: 0 1px 4px rgba(0, 0, 0, 0.22);
       pointer-events: none;
     }
+    .kp-banner-box {
+      margin-top: 4px;
+      background: #1b4b9c;
+      border-radius: 6px;
+      padding: 5px 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.16);
+    }
+    .kp-banner-img {
+      display: block;
+      max-width: 100%;
+      max-height: 44px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 3px;
+    }
+    .mva-banner-box {
+      margin-top: 4px;
+      background: #2b3c4e;
+      border-radius: 6px;
+      padding: 5px 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.16);
+    }
+    .mva-banner-img {
+      display: block;
+      max-width: 100%;
+      max-height: 44px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 3px;
+    }
     .card-action {
       background: none;
       border: none;
@@ -322,17 +308,13 @@
       text-align: left;
       color: #2e6b1e;
       font-weight: 700;
-      font-size: 12px;
+      font-size: 0.78rem;
       line-height: 1.25;
       cursor: pointer;
       text-decoration: none;
     }
-    .card-action:hover {
-      text-decoration: underline;
-      color: #4b5320;
-    }
-    #forms-panel,
-    #diya-subwindows {
+    .card-action:hover { text-decoration: underline; color: #4b5320; }
+    #forms-panel, #diya-subwindows {
       display: none;
       max-width: 780px;
       margin: 18px auto 0;
@@ -349,408 +331,240 @@
       gap: 10px;
       margin-bottom: 10px;
     }
-    .diya-subwindows-title {
-      margin: 0;
-      font-size: 15px;
-      font-weight: 700;
-      color: #2c3514;
-    }
+    .diya-subwindows-title { margin: 0; font-size: 0.95rem; font-weight: 700; color: #2c3514; }
     .forms-list {
-      margin: 0;
-      padding: 0;
-      list-style: none;
-      color: #2c3514;
-      font-size: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
+      margin: 0; padding: 0; list-style: none; color: #2c3514; font-size: 0.88rem;
+      display: flex; flex-direction: column; gap: 8px;
     }
     .forms-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
       padding: 8px 12px;
       background: linear-gradient(135deg, #f3f6f9, #e7edf3);
-      border: 1px solid #c3ceb0;
-      border-left: 4px solid #4b5320;
-      border-radius: 7px;
+      border: 1px solid #c3ceb0; border-left: 4px solid #4b5320; border-radius: 7px;
     }
-    .forms-item-title {
-      font-weight: 700;
-      color: #1a1f14;
-    }
-    .forms-item-actions {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .forms-item-title { font-weight: 700; color: #1a1f14; }
+    .forms-item-actions { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .pdf-link-btn {
-      display: inline-block;
-      padding: 6px 12px;
-      border-radius: 6px;
-      font-size: 12.5px;
-      font-weight: 700;
-      text-decoration: none;
-      background: linear-gradient(135deg, #4b5320, #6b8e23);
-      color: #ffffff;
+      display: inline-block; padding: 6px 12px; border-radius: 6px; font-size: 0.8rem; font-weight: 700;
+      text-decoration: none; background: linear-gradient(135deg, #4b5320, #6b8e23); color: #ffffff;
     }
-    .pdf-link-btn:hover {
-      filter: brightness(1.08);
-    }
-    .pdf-link-btn.secondary {
-      background: #ffffff;
-      color: #2c3514;
-      border: 1px solid #8fa064;
-    }
-    .pdf-link-btn.secondary:hover {
-      background: #eef5e3;
-      filter: none;
-    }
-    .forms-item-soon {
-      font-size: 12px;
-      color: #6b7360;
-      font-style: italic;
-    }
-    .diya-mini-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-      gap: 10px;
-    }
+    .pdf-link-btn.secondary { background: #ffffff; color: #2c3514; border: 1px solid #8fa064; }
+    .forms-item-soon { font-size: 0.78rem; color: #6b7360; font-style: italic; }
+    .diya-mini-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
     .diya-mini-window {
-      background: linear-gradient(135deg, #f3f6f9, #e4ebf2);
-      border: 1px solid #8fa064;
-      border-left: 4px solid #4b5320;
-      border-radius: 8px;
-      padding: 10px 12px;
-      text-align: left;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+      background: linear-gradient(135deg, #f3f6f9, #e4ebf2); border: 1px solid #8fa064;
+      border-left: 4px solid #4b5320; border-radius: 8px; padding: 10px 12px; text-align: left;
+      cursor: pointer; display: flex; flex-direction: column; gap: 4px;
     }
-    .diya-mini-window:hover {
-      transform: translateY(-1px);
-      background: #ffffff;
-      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
-    }
-    .diya-mini-window.active-doc {
-      background: #eef5e3;
-      border-color: #2e6b1e;
-      box-shadow: 0 0 0 2px rgba(46, 107, 30, 0.22);
-    }
-    .diya-mini-title {
-      font-size: 13px;
-      font-weight: 700;
-      color: #1a1f14;
-    }
-    .diya-mini-sub {
-      font-size: 11.5px;
-      color: #4a5242;
-    }
+    .diya-mini-window.active-doc { background: #eef5e3; border-color: #2e6b1e; }
+    .diya-mini-title { font-size: 0.82rem; font-weight: 700; color: #1a1f14; }
+    .diya-mini-sub { font-size: 0.75rem; color: #4a5242; }
     #diya-guide {
-      display: none;
-      max-width: 430px;
-      margin: 20px auto 0;
-      padding: 16px 18px;
-      background: #ffffff;
-      border: 2px solid #4b5320;
-      border-radius: 12px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
-      text-align: center;
+      display: none; max-width: 430px; margin: 20px auto 0; padding: 16px 18px;
+      background: #ffffff; border: 2px solid #4b5320; border-radius: 12px; text-align: center;
     }
-    .diya-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 6px;
-    }
-    .diya-header h2 {
-      margin: 0;
-      color: #4b5320;
-      font-size: 17px;
-    }
-    #diya-doc-name {
-      margin: 0 0 8px;
-      font-size: 13px;
-      font-weight: 700;
-      color: #2e6b1e;
-    }
+    .diya-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+    .diya-header h2 { margin: 0; color: #4b5320; font-size: 1.05rem; }
+    #diya-doc-name { margin: 0 0 8px; font-size: 0.82rem; font-weight: 700; color: #2e6b1e; }
     .diya-close {
-      background: #ecefe8;
-      color: #1f2419;
-      border: 1px solid #c6cdb9;
-      border-radius: 6px;
-      padding: 5px 11px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 13px;
+      background: #ecefe8; color: #1f2419; border: 1px solid #c6cdb9; border-radius: 6px;
+      padding: 5px 11px; cursor: pointer; font-weight: 600; font-size: 0.82rem;
     }
-    #diya-step-desc {
-      margin: 0 0 12px;
-      color: #363d2e;
-      font-size: 14px;
-    }
-    .diya-step img {
-      max-width: 100%;
-      max-height: 350px;
-      width: auto;
-      height: auto;
-      border-radius: 8px;
-      border: 1px solid #d5dacd;
-    }
-    .diya-controls {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      align-items: center;
-      gap: 8px;
-      margin-top: 12px;
-    }
+    #diya-step-desc { margin: 0 0 12px; color: #363d2e; font-size: 0.88rem; }
+    .diya-step img { max-width: 100%; max-height: 350px; border-radius: 8px; border: 1px solid #d5dacd; }
+    .diya-controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin-top: 12px; }
     .diya-controls button {
-      background: linear-gradient(135deg, #4b5320, #6b8e23);
-      color: #ffffff;
-      border: none;
-      border-radius: 6px;
-      padding: 7px 13px;
-      font-weight: 700;
-      font-size: 13px;
-      cursor: pointer;
+      background: linear-gradient(135deg, #4b5320, #6b8e23); color: #ffffff; border: none;
+      border-radius: 6px; padding: 7px 13px; font-weight: 700; font-size: 0.82rem; cursor: pointer;
     }
-    .diya-controls button:hover:not(:disabled) {
-      filter: brightness(1.08);
+    .diya-controls button:disabled { background: #c5c9be; cursor: not-allowed; }
+    #diya-counter { font-weight: 700; font-size: 0.82rem; min-width: 44px; }
+    #diya-all-steps { display: none; margin-top: 14px; padding-top: 12px; border-top: 1px solid #e0e5d8; }
+    .all-step-item { margin-bottom: 14px; }
+    .all-step-item img { max-width: 100%; max-height: 300px; border-radius: 8px; border: 1px solid #d5dacd; }
+    .site-footer { background: #070806; color: #ffffff; padding: 18px 0; font-size: 0.85rem; }
+    .footer-inner { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .footer-center { display: flex; align-items: center; justify-content: center; flex: 0 1 auto; align-self: center; }
+    .footer-moment-banner { display: block; max-width: 100%; height: 64px; width: auto; object-fit: contain; border-radius: 4px; }
+    .footer-muted { color: #b8bdb3; font-size: 0.8rem; margin-top: 4px; }
+    .footer-contacts-title { font-size: 1.125rem; font-weight: 700; margin-bottom: 8px; }
+    .footer-socials { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+    .footer-social-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 34px; height: 34px; border: 1.5px solid #ffffff; border-radius: 8px;
+      color: #ffffff; text-decoration: none; transition: background 0.15s ease, color 0.15s ease;
     }
-    .diya-controls button:disabled {
-      background: #c5c9be;
-      cursor: not-allowed;
-    }
-    #diya-counter {
-      font-weight: 700;
-      font-size: 13px;
-      min-width: 44px;
-    }
-    #diya-all-steps {
-      display: none;
-      margin-top: 14px;
-      padding-top: 12px;
-      border-top: 1px solid #e0e5d8;
-    }
-    .all-step-item {
-      margin-bottom: 14px;
-    }
-    .all-step-item img {
-      max-width: 100%;
-      max-height: 300px;
-      width: auto;
-      height: auto;
-      border-radius: 8px;
-      border: 1px solid #d5dacd;
-    }
-    .site-footer {
-      background: #070806;
-      color: #ffffff;
-      padding: 14px 0;
-      font-size: 13.5px;
-    }
-    .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-    .footer-center {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex: 0 1 auto;
-    }
-    .footer-moment-banner {
-      display: block;
-      max-width: 100%;
-      height: 64px;
-      width: auto;
-      object-fit: contain;
-      border-radius: 4px;
-    }
-    .footer-muted {
-      color: #b8bdb3;
-      font-size: 12.5px;
-      margin-top: 4px;
-    }
+    .footer-social-btn:hover { background: #ffffff; color: #070806; }
+    .footer-email-label { color: #b8bdb3; font-size: 0.8rem; }
+    .footer-email-link { color: #ffffff; font-weight: 700; font-size: 0.85rem; text-decoration: none; }
+    .footer-email-link:hover { text-decoration: underline; }
     @media (max-width: 760px) {
-      .site-footer {
-        padding: 12px 0;
-      }
-      .footer-inner {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        gap: 10px;
-      }
-      .footer-center {
-        width: 100%;
-        justify-content: center;
-      }
-      .footer-moment-banner {
-        height: 54px;
-      }
+      .site-footer { padding: 14px 0; }
+      .footer-inner { flex-direction: column; align-items: center; text-align: center; gap: 12px; }
+      .footer-center { width: 100%; justify-content: center; }
+      .footer-socials { justify-content: center; }
+      .footer-moment-banner { height: 54px; }
     }
-    .gerb-side-box {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  vertical-align: middle;
-  margin-left: 16px;
-}
-
-.gerb-side-img {
-  display: block;
-  width: 68px;
-  height: auto;
-  object-fit: contain;
-}
   </style>
 </head>
 <body>
   <main id="veteranam">
     <div class="container">
-      <nav class="top-left-nav" aria-label="Меню порталу">
-        <button type="button" id="btn-home" class="nav-tab-btn active" aria-label="Головна" onclick="showHome()">
-          <span class="hamburger-lines" aria-hidden="true">
-            <span></span>
-            <span></span>
-            <span></span>
-          </span>
-        </button>
-        <button type="button" id="btn-services" class="nav-tab-btn" aria-expanded="false" onclick="toggleServices()">
-          <span>Сервіси</span>
-          <span id="services-arrow" aria-hidden="true">▾</span>
-        </button>
-      </nav>
+      <div class="top-bar-row">
+        <nav class="top-left-nav" aria-label="Меню порталу">
+          <button type="button" id="btn-home" class="nav-tab-btn active" aria-label="Головна" onclick="showHome()">
+            <span class="hamburger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+          </button>
+          <button type="button" id="btn-services" class="nav-tab-btn" aria-expanded="false" onclick="toggleServices()">
+            <span id="services-btn-label">Сервіси</span>
+            <span id="services-arrow" aria-hidden="true">▾</span>
+          </button>
+        </nav>
+
+        <div class="a11y-lang-bar" role="group" aria-label="Розмір тексту, мова та оновлення">
+          <button type="button" class="a11y-btn" onclick="changeFontSize(-2)" aria-label="Зменшити текст" title="Зменшити текст">A-</button>
+          <button type="button" class="a11y-btn" onclick="changeFontSize(2)" aria-label="Збільшити текст" title="Збільшити текст">A+</button>
+          <span class="a11y-divider" aria-hidden="true"></span>
+          <button type="button" id="lang-btn-uk" class="lang-btn active" onclick="setLanguage('uk')">УКР</button>
+          <button type="button" id="lang-btn-en" class="lang-btn" onclick="setLanguage('en')">ENG</button>
+          <span class="a11y-divider" aria-hidden="true"></span>
+          <button type="button" id="reload-page-btn" class="reload-btn" onclick="reloadPageSafely()" aria-label="Оновити сторінку" title="Оновити сторінку">
+            <span aria-hidden="true">↻</span>
+            <span id="reload-btn-label">Оновити</span>
+          </button>
+        </div>
+      </div>
 
       <div class="hero-heading-row">
         <a href="#veteranam" id="brand-link" class="brand" aria-label="Ветеран Голосіївського району" onclick="event.preventDefault(); showHome();">
           <img src="favicon.png" alt="Герб порталу" class="brand-icon">
         </a>
-        <h1 class="center-banner-title">Ветерани Голосіївського району</h1>
+        <h1 id="hero-title" class="center-banner-title">Ветерани Голосіївського району</h1>
       </div>
+    </div>
 
-      <section id="home-news-section" aria-label="Новини та події">
-        <div class="news-section-header">
-          <h2 class="news-section-title">Новини та події</h2>
-        </div>
-        <div id="news-grid" class="news-grid"></div>
-      </section>
+    <section id="home-hero-photo" aria-label="Рада ветеранів Голосіївського району">
+      <img src="rada-veteraniv.jpg" alt="Рада ветеранів Голосіївського району м. Києва" class="home-photo-img">
+    </section>
 
+    <div class="container">
       <section id="services-dropdown" aria-label="Сервіси для ветеранів">
         <div class="cards-grid">
           <div class="card card-has-corner-icon clickable-card" onclick="toggleFormsPanel()">
             <div>
-              <h3>Зразки заяв</h3>
-              <p>Заяви на допомогу, лікування, реабілітацію та звернення до установ району.</p>
+              <h3 id="card-forms-title">Зразки заяв</h3>
+              <p id="card-forms-desc">Заяви на допомогу, лікування, реабілітацію та звернення до установ району.</p>
             </div>
-            <button type="button" class="card-action" onclick="event.stopPropagation(); toggleFormsPanel()">Переглянути перелік заяв →</button>
+            <button type="button" id="card-forms-action" class="card-action" onclick="event.stopPropagation(); toggleFormsPanel()">Переглянути перелік заяв →</button>
             <img src="forms-icon.png" alt="Зразки заяв" class="card-corner-icon">
           </div>
 
           <div class="card card-has-corner-icon">
             <div>
-              <h3>Допомога громади Києва</h3>
-              <p>Матеріальна підтримка та міські програми для ветеранів.</p>
+              <h3 id="card-kyiv-title">Допомога громади Києва</h3>
+              <p id="card-kyiv-desc">Матеріальна підтримка та міські програми для ветеранів.</p>
             </div>
             <img src="kyiv-help-icon.png" alt="Допомога громади Києва" class="card-corner-icon">
           </div>
 
           <div class="card card-has-corner-icon">
             <div>
-              <h3>Лікування та реабілітація</h3>
-              <p>Інформація про медичні заклади, лікування та реабілітаційні центри.</p>
+              <h3 id="card-med-title">Лікування та реабілітація</h3>
+              <p id="card-med-desc">Інформація про медичні заклади, лікування та реабілітаційні центри.</p>
             </div>
             <img src="med-icon.png" alt="Лікування та реабілітація" class="card-corner-icon">
           </div>
 
           <div class="card diya-card-slot card-has-corner-icon clickable-card" onclick="toggleDiyaSubwindows()">
             <div>
-              <h3>Як завантажити документ у «Дії»</h3>
-              <p>Оберіть потрібний документ у випадаючому списку для перегляду інструкції.</p>
+              <h3 id="card-diya-title">Як завантажити документ у «Дії»</h3>
+              <p id="card-diya-desc">Оберіть потрібний документ у випадаючому списку для перегляду інструкції.</p>
             </div>
-            <button type="button" class="card-action" onclick="event.stopPropagation(); toggleDiyaSubwindows()">Обрати документ →</button>
+            <button type="button" id="card-diya-action" class="card-action" onclick="event.stopPropagation(); toggleDiyaSubwindows()">Обрати документ →</button>
             <img src="diya-icon.png" alt="Як завантажити документ у «Дії»" class="card-corner-icon">
           </div>
 
           <div class="card card-has-corner-icon">
             <div>
-              <h3>Пільги ветеранам</h3>
-              <p>Соціальні гарантії, компенсації та передбачені законом пільги.</p>
+              <h3 id="card-benefits-title">Пільги ветеранам</h3>
+              <p id="card-benefits-desc">Соціальні гарантії, компенсації та передбачені законом пільги.</p>
             </div>
             <img src="benefits-icon.png" alt="Пільги ветеранам" class="card-corner-icon">
           </div>
 
           <div class="card card-has-corner-icon">
             <div>
-              <h3>Депутати Голосіївського району</h3>
-              <p>Контакти депутатів, графік прийому та подання звернень.</p>
+              <h3 id="card-deputy-title">Депутати Голосіївського району</h3>
+              <p id="card-deputy-desc">Контакти депутатів, графік прийому та подання звернень.</p>
             </div>
             <img src="deputy-icon.png" alt="Депутати Голосіївського району" class="card-corner-icon">
           </div>
 
           <div class="card card-has-corner-icon">
             <div>
-              <h3>Юридична допомога</h3>
-              <p>Безоплатні юридичні консультації та правова підтримка.</p>
+              <h3 id="card-law-title">Юридична допомога</h3>
+              <p id="card-law-desc">Безоплатні юридичні консультації та правова підтримка.</p>
             </div>
             <img src="law-icon.png" alt="Юридична допомога" class="card-corner-icon">
           </div>
 
-          <div id="kp-service-card" class="card card-has-corner-icon clickable-card" onclick="openKpPortal()">
+          <div id="kp-service-card" class="card clickable-card" onclick="openKpPortal()">
             <div>
               <h3 id="kp-card-title">Комунальні підприємства району</h3>
               <p id="kp-card-text">Офіційний довідник КП Голосіївського району на порталі Голосіївської РДА.</p>
             </div>
+            <div class="kp-banner-box">
+              <img src="golos-logo.png" alt="Голосіївська РДА" class="kp-banner-img">
+            </div>
             <a id="kp-card-link" href="https://golos.kyivcity.gov.ua/pro-raion/dovidnyk-raionu/komunalni-pidpryiemstva-raionu" target="_blank" rel="noopener" class="card-action" onclick="event.stopPropagation()">Відкрити довідник →</a>
-            <img src="golos-logo.png" alt="Голосіївська РДА" class="card-corner-icon">
+          </div>
+
+          <div id="mva-service-card" class="card clickable-card" onclick="openMvaPortal()">
+            <div>
+              <h3 id="mva-card-title">Міністерство у справах ветеранів України</h3>
+              <p id="mva-card-text">Офіційні новини, державні програми підтримки та інформація на порталі mva.gov.ua.</p>
+            </div>
+            <div class="mva-banner-box">
+              <img src="mva-logo.png" alt="Міністерство у справах ветеранів України" class="mva-banner-img">
+            </div>
+            <a id="mva-card-link" href="https://www.mva.gov.ua/" target="_blank" rel="noopener" class="card-action" onclick="event.stopPropagation()">Відкрити сайт Мінветеранів →</a>
           </div>
         </div>
 
         <div id="forms-panel" aria-label="Зразки заяв">
           <div class="diya-subwindows-header">
-            <h2 class="diya-subwindows-title">Зразки заяв</h2>
-            <button type="button" class="diya-close" onclick="closeFormsPanel()">Згорнути</button>
+            <h2 id="forms-panel-title" class="diya-subwindows-title">Зразки заяв</h2>
+            <button type="button" id="forms-close-btn" class="diya-close" onclick="closeFormsPanel()">Згорнути</button>
           </div>
           <ul class="forms-list">
             <li class="forms-item">
-              <span class="forms-item-title">Заява на матеріальну допомогу (PDF)</span>
+              <span id="form-item-1" class="forms-item-title">Заява на матеріальну допомогу (PDF)</span>
               <div class="forms-item-actions">
-                <a href="zayava-materialna-dopomoga.pdf" target="_blank" rel="noopener" class="pdf-link-btn">Відкрити PDF</a>
-                <a href="zayava-materialna-dopomoga.pdf" download="Заява_на_матеріальну_допомогу.pdf" class="pdf-link-btn secondary">Завантажити</a>
+                <a id="form-open-pdf" href="zayava-materialna-dopomoga.pdf" target="_blank" rel="noopener" class="pdf-link-btn">Відкрити PDF</a>
+                <a id="form-dl-pdf" href="zayava-materialna-dopomoga.pdf" download="Заява_на_матеріальну_допомогу.pdf" class="pdf-link-btn secondary">Завантажити</a>
               </div>
             </li>
             <li class="forms-item">
-              <span class="forms-item-title">Заява на матеріальну допомогу депутату Київради та перелік документів</span>
+              <span id="form-item-2" class="forms-item-title">Заява на матеріальну допомогу депутату Київради та перелік документів</span>
               <div class="forms-item-actions">
-                <a href="https://docs.google.com/document/d/1A6OblSaRihd3XiPZh9Bbh6HZP8XtX9IzF-CxKUDBwOY/edit?usp=sharing" target="_blank" rel="noopener" class="pdf-link-btn">Відкрити документ</a>
+                <a id="form-open-doc" href="https://docs.google.com/document/d/1A6OblSaRihd3XiPZh9Bbh6HZP8XtX9IzF-CxKUDBwOY/edit?usp=sharing" target="_blank" rel="noopener" class="pdf-link-btn">Відкрити документ</a>
               </div>
             </li>
             <li class="forms-item">
-              <span class="forms-item-title">Заява на лікування та реабілітацію</span>
-              <span class="forms-item-soon">зразок готується</span>
+              <span id="form-item-3" class="forms-item-title">Заява на лікування та реабілітацію</span>
+              <span class="forms-item-soon soon-label">зразок готується</span>
             </li>
             <li class="forms-item">
-              <span class="forms-item-title">Звернення до установ Голосіївського району</span>
-              <span class="forms-item-soon">зразок готується</span>
+              <span id="form-item-4" class="forms-item-title">Звернення до установ Голосіївського району</span>
+              <span class="forms-item-soon soon-label">зразок готується</span>
             </li>
           </ul>
         </div>
 
         <div id="diya-subwindows" aria-label="Документи та витяги в Дії">
           <div class="diya-subwindows-header">
-            <h2 class="diya-subwindows-title">Документи та витяги в «Дії»</h2>
-            <button type="button" class="diya-close" onclick="closeDiyaSubwindows()">Згорнути</button>
+            <h2 id="diya-subwindows-title" class="diya-subwindows-title">Документи та витяги в «Дії»</h2>
+            <button type="button" id="diya-sub-close" class="diya-close" onclick="closeDiyaSubwindows()">Згорнути</button>
           </div>
           <div id="diya-mini-grid" class="diya-mini-grid"></div>
         </div>
@@ -758,7 +572,7 @@
         <div id="diya-guide" aria-label="Покрокова інструкція у застосунку Дія">
           <div class="diya-header">
             <h2 id="diya-step-title">Крок 1 з 5</h2>
-            <button type="button" class="diya-close" onclick="closeDiyaGuide()">Закрити</button>
+            <button type="button" id="diya-guide-close" class="diya-close" onclick="closeDiyaGuide()">Закрити</button>
           </div>
           <div id="diya-doc-name"></div>
           <p id="diya-step-desc"></p>
@@ -780,37 +594,289 @@
   <footer id="contacts" class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>Ветеран Голосіївського району</strong>
-        <div>03127, м. Київ, просп. Голосіївський, 42</div>
-        <div class="footer-muted">© 2026 Інформаційний портал для ветеранів.</div>
+        <strong id="footer-org-name">Рада ветеранів Голосіївського району м.Києва</strong>
+        <div id="footer-address">03127, м. Київ, просп. Голосіївський, 42</div>
+        <div id="footer-copyright" class="footer-muted">© 2026 Інформаційний портал для ветеранів.</div>
       </div>
+
       <div class="footer-center">
         <img src="khvylyna-movchannya.jpg" alt="Загальнонаціональна хвилина мовчання 09:00" class="footer-moment-banner">
       </div>
-      <span class="gerb-side-box">
-  <img src="velykyi-gerb.webp" alt="Великий Державний Герб України" class="gerb-side-img">
-</span>
+
       <div>
-        <strong>Контакти</strong>
-        <div class="footer-muted">Електронна пошта: info@veteran-golosiiv.example</div>
+        <div id="footer-contacts-heading" class="footer-contacts-title">Контакти</div>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/1095094460351172" target="_blank" rel="noopener" class="footer-social-btn" aria-label="Рада ветеранів Голосіївського району у Facebook" title="Сторінка у Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+            </svg>
+          </a>
+        </div>
+        <div id="footer-email-label" class="footer-email-label">Електронна пошта</div>
+        <a href="mailto:info@veteran-golosiiv.example" class="footer-email-link">info@veteran-golosiiv.example</a>
       </div>
     </div>
   </footer>
 
   <script>
+    var currentLang = "uk";
+    var currentFontPx = 16;
     var activeDocIndex = 0;
     var currentDiyaIndex = 0;
     var kpPortalUrl = "https://golos.kyivcity.gov.ua/pro-raion/dovidnyk-raionu/komunalni-pidpryiemstva-raionu";
+    var mvaPortalUrl = "https://www.mva.gov.ua/";
 
-    var fallbackMvaNews = [
+    var i18n = {
+      uk: {
+        pageTitle: "Ветеран Голосіївського району",
+        servicesBtn: "Сервіси",
+        reloadBtn: "Оновити",
+        heroTitle: "Ветерани Голосіївського району",
+        formsTitle: "Зразки заяв",
+        formsDesc: "Заяви на допомогу, лікування, реабілітацію та звернення до установ району.",
+        formsAction: "Переглянути перелік заяв →",
+        kyivTitle: "Допомога громади Києва",
+        kyivDesc: "Матеріальна підтримка та міські програми для ветеранів.",
+        medTitle: "Лікування та реабілітація",
+        medDesc: "Інформація про медичні заклади, лікування та реабілітаційні центри.",
+        diyaTitle: "Як завантажити документ у «Дії»",
+        diyaDesc: "Оберіть потрібний документ у випадаючому списку для перегляду інструкції.",
+        diyaAction: "Обрати документ →",
+        benefitsTitle: "Пільги ветеранам",
+        benefitsDesc: "Соціальні гарантії, компенсації та передбачені законом пільги.",
+        deputyTitle: "Депутати Голосіївського району",
+        deputyDesc: "Контакти депутатів, графік прийому та подання звернень.",
+        lawTitle: "Юридична допомога",
+        lawDesc: "Безоплатні юридичні консультації та правова підтримка.",
+        kpTitle: "Комунальні підприємства району",
+        kpText: "Офіційний довідник КП Голосіївського району на порталі Голосіївської РДА.",
+        kpLink: "Відкрити довідник →",
+        mvaTitle: "Міністерство у справах ветеранів України",
+        mvaText: "Офіційні новини, державні програми підтримки та інформація на порталі mva.gov.ua.",
+        mvaLink: "Відкрити сайт Мінветеранів →",
+        formsPanelTitle: "Зразки заяв",
+        collapseBtn: "Згорнути",
+        closeBtn: "Закрити",
+        form1: "Заява на матеріальну допомогу (PDF)",
+        openPdf: "Відкрити PDF",
+        downloadPdf: "Завантажити",
+        form2: "Заява на матеріальну допомогу депутату Київради та перелік документів",
+        openDoc: "Відкрити документ",
+        form3: "Заява на лікування та реабілітацію",
+        form4: "Звернення до установ Голосіївського району",
+        soon: "зразок готується",
+        diyaSubTitle: "Документи та витяги в «Дії»",
+        prevBtn: "Назад",
+        nextBtn: "Далі",
+        showAllBtn: "Показати всі кроки",
+        hideAllBtn: "Сховати всі кроки",
+        footerOrg: "Рада ветеранів Голосіївського району м.Києва",
+        footerAddr: "03127, м. Київ, просп. Голосіївський, 42",
+        footerCopy: "© 2026 Інформаційний портал для ветеранів.",
+        footerContacts: "Контакти",
+        footerEmailLabel: "Електронна пошта"
+      },
+      en: {
+        pageTitle: "Veteran — Holosiivskyi District",
+        servicesBtn: "Services",
+        reloadBtn: "Reload",
+        heroTitle: "Veterans of Holosiivskyi District",
+        formsTitle: "Application Templates",
+        formsDesc: "Applications for assistance, medical care, rehabilitation, and inquiries to district institutions.",
+        formsAction: "View list of applications →",
+        kyivTitle: "Kyiv Community Support",
+        kyivDesc: "Financial support and municipal programs for veterans.",
+        medTitle: "Medical Care & Rehabilitation",
+        medDesc: "Information on healthcare facilities, treatment, and rehabilitation centers.",
+        diyaTitle: "How to Get a Document in Diia",
+        diyaDesc: "Select a document from the dropdown list to view step-by-step instructions.",
+        diyaAction: "Choose document →",
+        benefitsTitle: "Veteran Benefits",
+        benefitsDesc: "Social guarantees, compensations, and statutory benefits.",
+        deputyTitle: "Holosiivskyi District Deputies",
+        deputyDesc: "Deputy contacts, reception hours, and submitting requests.",
+        lawTitle: "Legal Aid",
+        lawDesc: "Free legal consultations and legal support.",
+        kpTitle: "District Municipal Enterprises",
+        kpText: "Official directory of Holosiivskyi District municipal enterprises on the RDA portal.",
+        kpLink: "Open directory →",
+        mvaTitle: "Ministry for Veterans Affairs of Ukraine",
+        mvaText: "Official news, state support programs, and information on mva.gov.ua.",
+        mvaLink: "Open MVA website →",
+        formsPanelTitle: "Application Templates",
+        collapseBtn: "Collapse",
+        closeBtn: "Close",
+        form1: "Application for financial assistance (PDF)",
+        openPdf: "Open PDF",
+        downloadPdf: "Download",
+        form2: "Application for financial assistance to a Kyiv City Council deputy & checklist",
+        openDoc: "Open document",
+        form3: "Application for treatment and rehabilitation",
+        form4: "Inquiry to Holosiivskyi District institutions",
+        soon: "template in preparation",
+        diyaSubTitle: "Documents & Extracts in Diia",
+        prevBtn: "Back",
+        nextBtn: "Next",
+        showAllBtn: "Show all steps",
+        hideAllBtn: "Hide all steps",
+        footerOrg: "Veterans Council of Holosiivskyi District, Kyiv",
+        footerAddr: "03127, Kyiv, Holosiivskyi Ave, 42",
+        footerCopy: "© 2026 Information Portal for Veterans.",
+        footerContacts: "Contacts",
+        footerEmailLabel: "Email"
+      }
+    };
+
+    var diyaDocuments = [
       {
-        date: "Мінветеранів • Актуально",
-        title: "Офіційні новини Міністерства у справах ветеранів України",
-        text: "Офіційні повідомлення, державні програми підтримки та актуальна інформація для ветеранів на порталі mva.gov.ua.",
-        url: "https://www.mva.gov.ua/",
-        image: ""
+        id: "residence-extract",
+        title: { uk: "Витяг про місце проживання", en: "Residence Registration Extract" },
+        subtitle: { uk: "Інструкція у застосунку «Дія» (5 кроків)", en: "Diia app guide (5 steps)" },
+        steps: [
+          { img: "diya-step1.jpg", title: { uk: "Крок 1 з 5", en: "Step 1 of 5" }, desc: { uk: "Відкрийте застосунок «Дія» та перейдіть до розділу «Сервіси».", en: "Open the Diia app and go to the Services section." } },
+          { img: "diya-step2.jpg", title: { uk: "Крок 2 з 5", en: "Step 2 of 5" }, desc: { uk: "У меню «Сервіси» оберіть розділ «Місце проживання».", en: "In Services, select Residence." } },
+          { img: "diya-step3.jpg", title: { uk: "Крок 3 з 5", en: "Step 3 of 5" }, desc: { uk: "Оберіть пункт «Витяг про місце проживання».", en: "Select Residence Registration Extract." } },
+          { img: "diya-step4.jpg", title: { uk: "Крок 4 з 5", en: "Step 4 of 5" }, desc: { uk: "У вікні «Замовляйте витяг через Дія.AI» натисніть «Спробувати пізніше».", en: "In the Diia.AI prompt, tap Try later." } },
+          { img: "diya-step5.jpg", title: { uk: "Крок 5 з 5", en: "Step 5 of 5" }, desc: { uk: "Натисніть кнопку «Замовити витяг» та дочекайтеся формування документа.", en: "Tap Order extract and wait for the document to be generated." } }
+        ]
+      },
+      {
+        id: "ok5-certificate",
+        title: { uk: "Довідка ОК-5", en: "OK-5 Certificate" },
+        subtitle: { uk: "Інструкція отримання у застосунку «Дія» (4 кроки)", en: "Diia app guide (4 steps)" },
+        steps: [
+          { img: "ok5-step1.jpg", title: { uk: "Крок 1 з 4", en: "Step 1 of 4" }, desc: { uk: "Відкрийте застосунок «Дія» та перейдіть до розділу «Сервіси» у нижньому меню.", en: "Open Diia and go to Services in the bottom menu." } },
+          { img: "ok5-step2.jpg", title: { uk: "Крок 2 з 4", en: "Step 2 of 4" }, desc: { uk: "У меню «Сервіси» натисніть «Довідки та витяги».", en: "Tap Certificates & Extracts in Services." } },
+          { img: "ok5-step3.jpg", title: { uk: "Крок 3 з 4", en: "Step 3 of 4" }, desc: { uk: "У розділі «Довідки та витяги» оберіть «Довідка ОК-5».", en: "Select OK-5 Certificate." } },
+          { img: "ok5-step4.jpg", title: { uk: "Крок 4 з 4", en: "Step 4 of 4" }, desc: { uk: "Натисніть кнопку «Замовити довідку» та дочекайтеся її формування.", en: "Tap Order certificate and wait for it to be generated." } }
+        ]
+      },
+      {
+        id: "criminal-record-extract",
+        title: { uk: "Витяг про несудимість", en: "Criminal Record Extract" },
+        subtitle: { uk: "Інструкція отримання у застосунку «Дія»", en: "Diia app guide" },
+        steps: [
+          { img: "ok5-step1.jpg", title: { uk: "Крок 1", en: "Step 1" }, desc: { uk: "Відкрийте застосунок «Дія» та перейдіть до розділу «Сервіси» у нижньому меню.", en: "Open Diia and go to Services in the bottom menu." } },
+          { img: "ok5-step2.jpg", title: { uk: "Крок 2", en: "Step 2" }, desc: { uk: "У меню «Сервіси» натисніть «Довідки та витяги».", en: "Tap Certificates & Extracts in Services." } },
+          { img: "nesudymist-step3.jpg", title: { uk: "Крок 3", en: "Step 3" }, desc: { uk: "У розділі «Довідки та витяги» оберіть «Витяг про несудимість».", en: "Select Criminal Record Extract." } }
+        ]
       }
     ];
+
+    function saveServicesState(isOpen) {
+      try { localStorage.setItem("veteranServicesOpen", isOpen ? "1" : "0"); } catch (e) {}
+    }
+
+    function getDocTitle(doc) {
+      return typeof doc.title === "string" ? doc.title : (doc.title[currentLang] || doc.title.uk);
+    }
+
+    function getDocSubtitle(doc) {
+      return typeof doc.subtitle === "string" ? doc.subtitle : (doc.subtitle[currentLang] || doc.subtitle.uk);
+    }
+
+    function getStepText(val) {
+      return typeof val === "string" ? val : (val[currentLang] || val.uk);
+    }
+
+    function applyFontSize(px) {
+      currentFontPx = Math.max(14, Math.min(22, px));
+      document.documentElement.style.setProperty("--base-font-size", currentFontPx + "px");
+      try { localStorage.setItem("veteranFontPx", String(currentFontPx)); } catch (e) {}
+    }
+
+    function changeFontSize(delta) {
+      applyFontSize(currentFontPx + delta);
+    }
+
+    function reloadPageSafely() {
+      var dropdown = document.getElementById("services-dropdown");
+      var isServicesOpen = dropdown && window.getComputedStyle(dropdown).display === "block";
+      saveServicesState(Boolean(isServicesOpen));
+      window.location.reload();
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang === "en" ? "en" : "uk";
+      document.documentElement.lang = currentLang;
+      var t = i18n[currentLang];
+      document.title = t.pageTitle;
+
+      var btnUk = document.getElementById("lang-btn-uk");
+      var btnEn = document.getElementById("lang-btn-en");
+      if (btnUk) btnUk.classList.toggle("active", currentLang === "uk");
+      if (btnEn) btnEn.classList.toggle("active", currentLang === "en");
+
+      var map = {
+        "services-btn-label": t.servicesBtn,
+        "reload-btn-label": t.reloadBtn,
+        "hero-title": t.heroTitle,
+        "card-forms-title": t.formsTitle,
+        "card-forms-desc": t.formsDesc,
+        "card-forms-action": t.formsAction,
+        "card-kyiv-title": t.kyivTitle,
+        "card-kyiv-desc": t.kyivDesc,
+        "card-med-title": t.medTitle,
+        "card-med-desc": t.medDesc,
+        "card-diya-title": t.diyaTitle,
+        "card-diya-desc": t.diyaDesc,
+        "card-diya-action": t.diyaAction,
+        "card-benefits-title": t.benefitsTitle,
+        "card-benefits-desc": t.benefitsDesc,
+        "card-deputy-title": t.deputyTitle,
+        "card-deputy-desc": t.deputyDesc,
+        "card-law-title": t.lawTitle,
+        "card-law-desc": t.lawDesc,
+        "kp-card-title": t.kpTitle,
+        "kp-card-text": t.kpText,
+        "kp-card-link": t.kpLink,
+        "mva-card-title": t.mvaTitle,
+        "mva-card-text": t.mvaText,
+        "mva-card-link": t.mvaLink,
+        "forms-panel-title": t.formsPanelTitle,
+        "forms-close-btn": t.collapseBtn,
+        "form-item-1": t.form1,
+        "form-open-pdf": t.openPdf,
+        "form-dl-pdf": t.downloadPdf,
+        "form-item-2": t.form2,
+        "form-open-doc": t.openDoc,
+        "form-item-3": t.form3,
+        "form-item-4": t.form4,
+        "diya-subwindows-title": t.diyaSubTitle,
+        "diya-sub-close": t.collapseBtn,
+        "diya-guide-close": t.closeBtn,
+        "diya-prev": t.prevBtn,
+        "diya-next": t.nextBtn,
+        "footer-org-name": t.footerOrg,
+        "footer-address": t.footerAddr,
+        "footer-copyright": t.footerCopy,
+        "footer-contacts-heading": t.footerContacts,
+        "footer-email-label": t.footerEmailLabel
+      };
+
+      Object.keys(map).forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) el.textContent = map[id];
+      });
+
+      document.querySelectorAll(".soon-label").forEach(function (el) {
+        el.textContent = t.soon;
+      });
+
+      var allStepsEl = document.getElementById("diya-all-steps");
+      var allBtnEl = document.getElementById("diya-all-btn");
+      if (allBtnEl) {
+        allBtnEl.textContent = (allStepsEl && allStepsEl.style.display === "block") ? t.hideAllBtn : t.showAllBtn;
+      }
+
+      renderDiyaMiniWindows();
+      var guideEl = document.getElementById("diya-guide");
+      if (guideEl && guideEl.style.display === "block") {
+        renderDiyaStep();
+      }
+
+      try { localStorage.setItem("veteranLang", currentLang); } catch (e) {}
+    }
 
     function escapeHtml(str) {
       return String(str || "")
@@ -820,57 +886,31 @@
         .replace(/"/g, "&quot;");
     }
 
-    function renderNews(items) {
-      var grid = document.getElementById("news-grid");
-      if (!grid) return;
-      var list = Array.isArray(items) && items.length > 0 ? items.slice(0, 1) : fallbackMvaNews;
+    function openMvaPortal() { window.open(mvaPortalUrl, "_blank", "noopener"); }
 
-      grid.innerHTML = list.map(function (item) {
-        var mediaHtml = item.image
-          ? '<img src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.title) + '" class="news-card-img">'
-          : '<div class="news-mva-banner"><img src="mva-logo.png" alt="Міністерство у справах ветеранів України"></div>';
-
-        var linkHtml = item.url
-          ? (item.url.charAt(0) === "#"
-              ? '<a href="' + escapeHtml(item.url) + '" class="news-link" onclick="event.preventDefault(); openServices();">Відкрити сервіси →</a>'
-              : '<a href="' + escapeHtml(item.url) + '" target="_blank" rel="noopener" class="news-link">Читати на сайті Мінветеранів →</a>')
-          : "";
-
-        return (
-          '<article class="news-card">' +
-            mediaHtml +
-            '<div class="news-body">' +
-              '<span class="news-date">' + escapeHtml(item.date || "Мінветеранів") + '</span>' +
-              '<h3 class="news-title">' + escapeHtml(item.title || "") + '</h3>' +
-              '<p class="news-text">' + escapeHtml(item.text || "") + '</p>' +
-              linkHtml +
-            '</div>' +
-          '</article>'
-        );
-      }).join("");
+    function applyNewsData(items) {
+      if (!Array.isArray(items) || items.length === 0) return;
+      var entry = items[0];
+      var titleEl = document.getElementById("mva-card-title");
+      var textEl = document.getElementById("mva-card-text");
+      var linkEl = document.getElementById("mva-card-link");
+      if (entry.title && titleEl) titleEl.textContent = entry.title;
+      if (entry.text && textEl) textEl.textContent = entry.text;
+      if (entry.url && /^https?:\/\//i.test(entry.url)) {
+        mvaPortalUrl = entry.url;
+        if (linkEl) linkEl.href = entry.url;
+      }
     }
 
     function loadNewsFromJson() {
-      renderNews(fallbackMvaNews);
       if (typeof fetch !== "function") return;
       fetch("./news.json?v=" + Date.now(), { cache: "no-store" })
-        .then(function (resp) {
-          if (!resp.ok) throw new Error("news.json status " + resp.status);
-          return resp.json();
-        })
-        .then(function (data) {
-          if (Array.isArray(data) && data.length > 0) {
-            renderNews(data);
-          }
-        })
-        .catch(function () {
-          renderNews(fallbackMvaNews);
-        });
+        .then(function (resp) { return resp.ok ? resp.json() : null; })
+        .then(function (data) { applyNewsData(data); })
+        .catch(function () {});
     }
 
-    function openKpPortal() {
-      window.open(kpPortalUrl, "_blank", "noopener");
-    }
+    function openKpPortal() { window.open(kpPortalUrl, "_blank", "noopener"); }
 
     function applyKpData(items) {
       if (!Array.isArray(items) || items.length === 0) return;
@@ -878,13 +918,8 @@
       var titleEl = document.getElementById("kp-card-title");
       var textEl = document.getElementById("kp-card-text");
       var linkEl = document.getElementById("kp-card-link");
-
-      if (entry.title && titleEl) {
-        titleEl.textContent = entry.title;
-      }
-      if (entry.text && textEl) {
-        textEl.textContent = entry.text;
-      }
+      if (entry.title && titleEl) titleEl.textContent = entry.title;
+      if (entry.text && textEl) textEl.textContent = entry.text;
       if (entry.url && /^https?:\/\//i.test(entry.url)) {
         kpPortalUrl = entry.url;
         if (linkEl) linkEl.href = entry.url;
@@ -894,97 +929,44 @@
     function loadKpFromJson() {
       if (typeof fetch !== "function") return;
       fetch("./kp.json?v=" + Date.now(), { cache: "no-store" })
-        .then(function (resp) {
-          if (!resp.ok) throw new Error("kp.json status " + resp.status);
-          return resp.json();
-        })
-        .then(function (data) {
-          applyKpData(data);
-        })
-        .catch(function () {
-          // Залишаємо базові дані картки
-        });
+        .then(function (resp) { return resp.ok ? resp.json() : null; })
+        .then(function (data) { applyKpData(data); })
+        .catch(function () {});
     }
 
-    var diyaDocuments = [
-      {
-        id: "residence-extract",
-        title: "Витяг про місце проживання",
-        subtitle: "Інструкція у застосунку «Дія» (5 кроків)",
-        steps: [
-          { img: "diya-step1.jpg", title: "Крок 1 з 5", desc: "Відкрийте застосунок «Дія» та перейдіть до розділу «Сервіси»." },
-          { img: "diya-step2.jpg", title: "Крок 2 з 5", desc: "У меню «Сервіси» оберіть розділ «Місце проживання»." },
-          { img: "diya-step3.jpg", title: "Крок 3 з 5", desc: "Оберіть пункт «Витяг про місце проживання»." },
-          { img: "diya-step4.jpg", title: "Крок 4 з 5", desc: "У вікні «Замовляйте витяг через Дія.AI» натисніть «Спробувати пізніше»." },
-          { img: "diya-step5.jpg", title: "Крок 5 з 5", desc: "Натисніть кнопку «Замовити витяг» та дочекайтеся формування документа." }
-        ]
-      },
-      {
-        id: "ok5-certificate",
-        title: "Довідка ОК-5",
-        subtitle: "Інструкція отримання у застосунку «Дія» (4 кроки)",
-        steps: [
-          { img: "ok5-step1.jpg", title: "Крок 1 з 4", desc: "Відкрийте застосунок «Дія» та перейдіть до розділу «Сервіси» у нижньому меню." },
-          { img: "ok5-step2.jpg", title: "Крок 2 з 4", desc: "У меню «Сервіси» натисніть «Довідки та витяги»." },
-          { img: "ok5-step3.jpg", title: "Крок 3 з 4", desc: "У розділі «Довідки та витяги» оберіть «Довідка ОК-5»." },
-          { img: "ok5-step4.jpg", title: "Крок 4 з 4", desc: "Натисніть кнопку «Замовити довідку» та дочекайтеся її формування." }
-        ]
-      },
-      {
-        id: "criminal-record-extract",
-        title: "Витяг про несудимість",
-        subtitle: "Інструкція отримання у застосунку «Дія»",
-        steps: [
-          { img: "ok5-step1.jpg", title: "Крок 1", desc: "Відкрийте застосунок «Дія» та перейдіть до розділу «Сервіси» у нижньому меню." },
-          { img: "ok5-step2.jpg", title: "Крок 2", desc: "У меню «Сервіси» натисніть «Довідки та витяги»." },
-          { img: "nesudymist-step3.jpg", title: "Крок 3", desc: "У розділі «Довідки та витяги» оберіть «Витяг про несудимість»." }
-        ]
-      }
-    ];
-
     function showHome() {
+      var homePhoto = document.getElementById("home-hero-photo");
       var dropdown = document.getElementById("services-dropdown");
-      var homeNewsSection = document.getElementById("home-news-section");
       var btnHome = document.getElementById("btn-home");
       var btnServices = document.getElementById("btn-services");
       var servicesArrow = document.getElementById("services-arrow");
-
+      if (homePhoto) homePhoto.style.display = "block";
       if (dropdown) dropdown.style.display = "none";
-      if (homeNewsSection) homeNewsSection.style.display = "block";
-      if (btnServices) {
-        btnServices.classList.remove("active");
-        btnServices.setAttribute("aria-expanded", "false");
-      }
+      if (btnServices) { btnServices.classList.remove("active"); btnServices.setAttribute("aria-expanded", "false"); }
       if (servicesArrow) servicesArrow.style.transform = "rotate(0deg)";
       if (btnHome) btnHome.classList.add("active");
+      saveServicesState(false);
     }
 
     function openServices() {
+      var homePhoto = document.getElementById("home-hero-photo");
       var dropdown = document.getElementById("services-dropdown");
-      var homeNewsSection = document.getElementById("home-news-section");
       var btnHome = document.getElementById("btn-home");
       var btnServices = document.getElementById("btn-services");
       var servicesArrow = document.getElementById("services-arrow");
-
-      if (homeNewsSection) homeNewsSection.style.display = "none";
+      if (homePhoto) homePhoto.style.display = "none";
       if (dropdown) dropdown.style.display = "block";
-      if (btnServices) {
-        btnServices.classList.add("active");
-        btnServices.setAttribute("aria-expanded", "true");
-      }
+      if (btnServices) { btnServices.classList.add("active"); btnServices.setAttribute("aria-expanded", "true"); }
       if (servicesArrow) servicesArrow.style.transform = "rotate(180deg)";
       if (btnHome) btnHome.classList.remove("active");
+      saveServicesState(true);
     }
 
     function toggleServices() {
       var dropdown = document.getElementById("services-dropdown");
       if (!dropdown) return;
-      var isOpen = window.getComputedStyle(dropdown).display === "block";
-      if (isOpen) {
-        showHome();
-      } else {
-        openServices();
-      }
+      if (window.getComputedStyle(dropdown).display === "block") showHome();
+      else openServices();
     }
 
     function toggleFormsPanel() {
@@ -994,12 +976,8 @@
       closeDiyaGuide();
       var panel = document.getElementById("forms-panel");
       if (!panel) return;
-      if (panel.style.display === "block") {
-        panel.style.display = "none";
-        return;
-      }
-      panel.style.display = "block";
-      panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      panel.style.display = panel.style.display === "block" ? "none" : "block";
+      if (panel.style.display === "block") panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
     }
 
     function closeFormsPanel() {
@@ -1014,12 +992,10 @@
       var guideOpen = guide && guide.style.display === "block";
       grid.innerHTML = diyaDocuments.map(function (doc, idx) {
         var isSelected = idx === activeDocIndex && guideOpen;
-        return (
-          '<button type="button" class="diya-mini-window' + (isSelected ? " active-doc" : "") + '" onclick="selectDiyaDocument(' + idx + ')">' +
-            '<span class="diya-mini-title">' + escapeHtml(doc.title) + '</span>' +
-            '<span class="diya-mini-sub">' + escapeHtml(doc.subtitle) + '</span>' +
-          '</button>'
-        );
+        return '<button type="button" class="diya-mini-window' + (isSelected ? " active-doc" : "") + '" onclick="selectDiyaDocument(' + idx + ')">' +
+          '<span class="diya-mini-title">' + escapeHtml(getDocTitle(doc)) + '</span>' +
+          '<span class="diya-mini-sub">' + escapeHtml(getDocSubtitle(doc)) + '</span>' +
+        '</button>';
       }).join("");
     }
 
@@ -1051,7 +1027,7 @@
       var allBtn = document.getElementById("diya-all-btn");
       var guide = document.getElementById("diya-guide");
       if (allSteps) allSteps.style.display = "none";
-      if (allBtn) allBtn.textContent = "Показати всі кроки";
+      if (allBtn) allBtn.textContent = i18n[currentLang].showAllBtn;
       if (guide) {
         guide.style.display = "block";
         renderDiyaMiniWindows();
@@ -1064,12 +1040,14 @@
       var doc = diyaDocuments[activeDocIndex];
       var step = doc.steps[currentDiyaIndex];
       var total = doc.steps.length;
-      document.getElementById("diya-doc-name").textContent = doc.title;
-      document.getElementById("diya-step-title").textContent = step.title;
-      document.getElementById("diya-step-desc").textContent = step.desc;
+      var docTitleStr = getDocTitle(doc);
+      var stepTitleStr = getStepText(step.title);
+      document.getElementById("diya-doc-name").textContent = docTitleStr;
+      document.getElementById("diya-step-title").textContent = stepTitleStr;
+      document.getElementById("diya-step-desc").textContent = getStepText(step.desc);
       var imgEl = document.getElementById("diya-step-img");
       imgEl.src = step.img;
-      imgEl.alt = doc.title + " — " + step.title;
+      imgEl.alt = docTitleStr + " — " + stepTitleStr;
       document.getElementById("diya-counter").textContent = (currentDiyaIndex + 1) + " / " + total;
       document.getElementById("diya-prev").disabled = currentDiyaIndex === 0;
       document.getElementById("diya-next").disabled = currentDiyaIndex === total - 1;
@@ -1081,7 +1059,7 @@
       var allBtn = document.getElementById("diya-all-btn");
       if (guide) guide.style.display = "none";
       if (allSteps) allSteps.style.display = "none";
-      if (allBtn) allBtn.textContent = "Показати всі кроки";
+      if (allBtn) allBtn.textContent = i18n[currentLang].showAllBtn;
       renderDiyaMiniWindows();
     }
 
@@ -1100,21 +1078,30 @@
       if (!allSteps || !allBtn) return;
       if (allSteps.style.display === "block") {
         allSteps.style.display = "none";
-        allBtn.textContent = "Показати всі кроки";
+        allBtn.textContent = i18n[currentLang].showAllBtn;
         return;
       }
       var doc = diyaDocuments[activeDocIndex];
+      var docTitleStr = getDocTitle(doc);
       allSteps.innerHTML = doc.steps.map(function (st) {
-        return (
-          '<div class="all-step-item">' +
-            '<div><strong>' + escapeHtml(st.title) + '</strong> — ' + escapeHtml(st.desc) + '</div>' +
-            '<img src="' + escapeHtml(st.img) + '" alt="' + escapeHtml(doc.title + " — " + st.title) + '">' +
-          '</div>'
-        );
+        var stTitle = getStepText(st.title);
+        var stDesc = getStepText(st.desc);
+        return '<div class="all-step-item">' +
+          '<div><strong>' + escapeHtml(stTitle) + '</strong> — ' + escapeHtml(stDesc) + '</div>' +
+          '<img src="' + escapeHtml(st.img) + '" alt="' + escapeHtml(docTitleStr + " — " + stTitle) + '">' +
+        '</div>';
       }).join("");
       allSteps.style.display = "block";
-      allBtn.textContent = "Сховати всі кроки";
+      allBtn.textContent = i18n[currentLang].hideAllBtn;
     }
+
+    try {
+      var savedFont = parseInt(localStorage.getItem("veteranFontPx"), 10);
+      if (!isNaN(savedFont)) applyFontSize(savedFont);
+      var savedLang = localStorage.getItem("veteranLang");
+      if (savedLang === "en" || savedLang === "uk") setLanguage(savedLang);
+      if (localStorage.getItem("veteranServicesOpen") === "1") openServices();
+    } catch (e) {}
 
     loadNewsFromJson();
     loadKpFromJson();
