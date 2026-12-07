@@ -23,8 +23,8 @@
       line-height: 1.4;
       display: flex;
       flex-direction: column;
-    }
-    .container {@media (max-width: 760px)
+   }
+    .container {
       max-width: 1280px;
       margin: 0 auto;
       padding: 0 16px;
@@ -111,6 +111,7 @@
       color: #181a17;
       border-color: #ffffff;
     }
+    
     .a11y-divider {
       width: 1px;
       height: 20px;
@@ -378,7 +379,13 @@
       background: #ecefe8; color: #1f2419; border: 1px solid #c6cdb9; border-radius: 6px;
       padding: 5px 11px; cursor: pointer; font-weight: 600; font-size: 0.82rem;
     }
-    #diya-step-desc { margin: 0 0 12px; color: #363d2e; font-size: 0.88rem; }
+    #diya-step-desc {
+  margin: 0 0 12px;
+  white-space: pre-line;
+  text-align: left;
+  color: #363d2e;
+  font-size: 0.88rem;
+}
     .diya-step img { max-width: 100%; max-height: 350px; border-radius: 8px; border: 1px solid #d5dacd; }
     .diya-controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin-top: 12px; }
     .diya-controls button {
@@ -759,7 +766,7 @@
       }
     };
 
-    var diyaDocuments = [
+   var diyaDocuments = [
       {
         id: "residence-extract",
         title: { uk: "Витяг про місце проживання", en: "Residence Registration Extract" },
@@ -788,12 +795,69 @@
         title: { uk: "Витяг про несудимість", en: "Criminal Record Extract" },
         subtitle: { uk: "Інструкція отримання у застосунку «Дія»", en: "Diia app guide" },
         steps: [
-          { img: "ok5-step1.jpg", title: { uk: "Крок 1", en: "Step 1" }, desc: { uk: "Відкрийте застосунок «Дія» та перейдіть до розділу «Сервіси» у нижньому меню.", en: "Open Diia and go to Services in the bottom menu." } },
-          { img: "ok5-step2.jpg", title: { uk: "Крок 2", en: "Step 2" }, desc: { uk: "У меню «Сервіси» натисніть «Довідки та витяги».", en: "Tap Certificates & Extracts in Services." } },
-          { img: "nesudymist-step3.jpg", title: { uk: "Крок 3", en: "Step 3" }, desc: { uk: "У розділі «Довідки та витяги» оберіть «Витяг про несудимість».", en: "Select Criminal Record Extract." } }
+          { img: "ok5-step1.jpg", title: { uk: "Крок 1", en: "Step 1" }, desc: { uk: "Відкрийте застосунок «Дія» та перейдіть до розділу «Сервіси».", en: "Open the Diia app and go to Services." } },
+          { img: "ok5-step2.jpg", title: { uk: "Крок 2", en: "Step 2" }, desc: { uk: "У меню «Сервіси» натисніть «Довідки та витяги».", en: "In Services, tap Certificates and extracts." } },
+          { img: "nesudymist-step3.jpg", title: { uk: "Крок 3", en: "Step 3" }, desc: { uk: "У розділі «Довідки та витяги» оберіть «Витяг про несудимість» та натисніть «Замовити витяг».", en: "Select Criminal record extract and tap Order extract." } }
+        ]
+      },
+      {
+        
+        id: "diia-signature",
+        title: { uk: "Дія.Підпис", en: "Diia.Signature" },
+        subtitle: { uk: "Інструкція оформлення у застосунку «Дія» (6 кроків)", en: "Diia app guide (6 steps)" },
+        steps: [
+          {
+            img: "diya-pidpys-1.jpg",
+            title: { uk: "Крок 1 з 6", en: "Step 1 of 6" },
+            desc: {
+              uk: "Відкрийте застосунок «Дія» та натисніть на розділ «Меню» у правому нижньому куті екрану.",
+              en: "Open the Diia app and tap the Menu section in the bottom right corner of the screen."
+            }
+          },
+          {
+            img: "diya-pidpys-2.jpg",
+            title: { uk: "Крок 2 з 6", en: "Step 2 of 6" },
+            desc: {
+              uk: "У розділі «Меню» натисніть на пункт «Дія.Підпис».",
+              en: "In the Menu section, tap Diia.Signature."
+            }
+          },
+          {
+            img: "diya-pidpys-3.jpg",
+            title: { uk: "Крок 3 з 6", en: "Step 3 of 6" },
+            desc: {
+              uk: "Ознайомтесь з умовами та кроками активації (документ, NFC, фотоідентифікація та код) і натисніть кнопку «Активувати підпис».",
+              en: "Review the terms and activation steps (document, NFC, photo verification, and code) and tap Activate Signature."
+            }
+          },
+          {
+            img: "diya-pidpys-4.jpg",
+            title: { uk: "Крок 4 з 6", en: "Step 4 of 6" },
+            desc: {
+              uk: "На смартфоні появиться камера — потрібно наклонити голову вліво і вправо, щоб зробити відеоверифікацію.",
+              en: "The smartphone camera will open — tilt your head left and right for video verification."
+            }
+          },
+          {
+            img: "diya-pidpys-5.jpg",
+            title: { uk: "Крок 5 з 6", en: "Step 5 of 6" },
+            desc: {
+              uk: "Придумайте код із 5 цифр — його потрібно вводити кожного разу при підписанні документів.",
+              en: "Create a 5-digit code — you will enter it every time you sign documents."
+            }
+          },
+          {
+            img: "diya-pidpys-6.jpg",
+            title: { uk: "Крок 6 з 6", en: "Step 6 of 6" },
+            desc: {
+              uk: "Кваліфікований електронний ключ активовано — в будь-який момент функцію можна відключити.",
+              en: "Your Qualified Electronic Signature is activated — you can disable it at any time."
+            }
+          }
         ]
       }
     ];
+     
 
     function saveServicesState(isOpen) {
       try { localStorage.setItem("veteranServicesOpen", isOpen ? "1" : "0"); } catch (e) {}
