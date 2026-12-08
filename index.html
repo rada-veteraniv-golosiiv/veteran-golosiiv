@@ -528,11 +528,12 @@
             <img src="benefits-icon.png" alt="Пільги ветеранам" class="card-corner-icon">
           </div>
 
-          <div class="card card-has-corner-icon">
+          <div id="deputy-card" class="card card-has-corner-icon clickable-card" onclick="openDeputiesPanel()">
             <div>
               <h3 id="card-deputy-title">Депутати Голосіївського району</h3>
               <p id="card-deputy-desc">Контакти депутатів, графік прийому та подання звернень.</p>
             </div>
+            <span id="card-deputy-action" class="card-action">Переглянути контакти →</span>
             <img src="deputy-icon.png" alt="Депутати Голосіївського району" class="card-corner-icon">
           </div>
 
@@ -577,7 +578,23 @@
             <a id="defender-card-link" href="https://portal.kyiv.digital/category/defender" target="_blank" rel="noopener" class="card-action" onclick="event.stopPropagation()">Відкрити кабінет Захисників →</a>
           </div>
         </div>
-
+<div id="deputies-panel" aria-label="Депутати Голосіївського району" style="display: none;">
+          <div class="diya-subwindows-header">
+            <h2 id="deputies-panel-title" class="diya-subwindows-title">Депутати Голосіївського району</h2>
+            <button type="button" id="deputies-close-btn" class="diya-close" onclick="closeDeputiesPanel()">Згорнути</button>
+          </div>
+          <ul class="forms-list">
+            <li class="forms-item">
+              <div>
+                <span id="deputy-item-1-title" class="forms-item-title">Депутати Київської міської ради IX скликання та перелік громадських приймалень</span>
+                <p id="deputy-item-1-desc" style="margin: 6px 0 0; font-size: 14px; color: #3d4a3a;">Громадська приймальня: 03028, м. Київ, вул. Велика Китайська, 6, тел. (044) 221-64-45.</p>
+              </div>
+              <div class="forms-item-actions">
+                <a id="deputy-source-link" href="https://golos.kyivcity.gov.ua/pro-raion/deputaty" target="_blank" rel="noopener" class="pdf-link-btn">Повний список на порталі РДА →</a>
+              </div>
+            </li>
+          </ul>
+        </div>
         <div id="forms-panel" aria-label="Зразки заяв">
           <div class="diya-subwindows-header">
             <h2 id="forms-panel-title" class="diya-subwindows-title">Зразки заяв</h2>
@@ -695,6 +712,11 @@
         benefitsTitle: "Пільги ветеранам",
         benefitsDesc: "Соціальні гарантії, компенсації та передбачені законом пільги.",
         deputyTitle: "Депутати Голосіївського району",
+        deputyAction: "Переглянути контакти →",
+        deputiesPanelTitle: "Депутати Голосіївського району",
+        deputyItem1Title: "Депутати Київської міської ради IX скликання та перелік громадських приймалень",
+        deputyItem1Desc: "Громадська приймальня: 03028, м. Київ, вул. Велика Китайська, 6, тел. (044) 221-64-45.",
+        deputySourceLink: "Повний список на порталі РДА →",
         deputyDesc: "Контакти депутатів, графік прийому та подання звернень.",
         lawTitle: "Юридична допомога",
         lawDesc: "Безоплатні юридичні консультації та правова підтримка.",
@@ -748,6 +770,11 @@
         benefitsTitle: "Veteran Benefits",
         benefitsDesc: "Social guarantees, compensations, and statutory benefits.",
         deputyTitle: "Holosiivskyi District Deputies",
+        deputyAction: "View contacts →",
+        deputiesPanelTitle: "Holosiivskyi District Deputies",
+        deputyItem1Title: "Kyiv City Council Deputies (9th convocation) & Public Receptions",
+        deputyItem1Desc: "Public reception: 03028, Kyiv, Velyka Kytaiivska St, 6, tel. (044) 221-64-45.",
+        deputySourceLink: "Full list on RDA portal →",
         deputyDesc: "Deputy contacts, reception hours, and submitting requests.",
         lawTitle: "Legal Aid",
         lawDesc: "Free legal consultations and legal support.",
@@ -939,6 +966,12 @@
         "card-benefits-desc": t.benefitsDesc,
         "card-deputy-title": t.deputyTitle,
         "card-deputy-desc": t.deputyDesc,
+        "card-deputy-action": t.deputyAction,
+        "deputies-panel-title": t.deputiesPanelTitle,
+        "deputies-close-btn": t.collapseBtn,
+        "deputy-item-1-title": t.deputyItem1Title,
+        "deputy-item-1-desc": t.deputyItem1Desc,
+        "deputy-source-link": t.deputySourceLink,
         "card-law-title": t.lawTitle,
         "card-law-desc": t.lawDesc,
         "kp-card-title": t.kpTitle,
@@ -1222,6 +1255,18 @@
 
     loadNewsFromJson();
     loadKpFromJson();
+    function openDeputiesPanel() {
+        var panel = document.getElementById("deputies-panel");
+        if (!panel) return;
+        panel.style.display = "block";
+        panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+
+      function closeDeputiesPanel() {
+        var panel = document.getElementById("deputies-panel");
+        if (!panel) return;
+        panel.style.display = "none";
+      }
   </script>
 </body>
 </html>
