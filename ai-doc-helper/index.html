@@ -144,6 +144,95 @@
         margin-left: 0;
       }
     }
+    .reason-picker {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+}
+
+.reason-picker select {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+button {
+  padding: 9px 16px;
+  min-height: 40px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e293b;
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+button:hover:not(:disabled) {
+  background: #f8fafc;
+  border-color: #94a3b8;
+}
+
+button#generateBtn {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+  font-weight: 600;
+}
+
+button#generateBtn:hover:not(:disabled) {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+button#printBtn {
+  background: #eff6ff;
+  border-color: #93c5fd;
+  color: #1e3a8a;
+}
+
+button#printBtn:hover:not(:disabled) {
+  background: #dbeafe;
+  border-color: #60a5fa;
+}
+
+button#clearBtn {
+  background: #f8fafc;
+  color: #475569;
+}
+
+button#clearBtn:hover:not(:disabled) {
+  background: #fef2f2;
+  border-color: #fca5a5;
+  color: #991b1b;
+}
+
+.reason-picker button {
+  background: #0f766e;
+  border-color: #0f766e;
+  color: #ffffff;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.reason-picker button:hover:not(:disabled) {
+  background: #115e59;
+  border-color: #115e59;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 540px) {
+  .reason-picker {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
   </style>
 </head>
 <body>
@@ -248,6 +337,7 @@
 
   <div class="actions">
     <button type="button" id="generateBtn">Сформувати чернетку</button>
+    <button type="button" id="printBtn">Друк / PDF</button>
     <button type="button" id="copyBtn">Скопіювати текст</button>
     <button type="button" id="clearBtn">Очистити</button>
   </div>
@@ -479,43 +569,51 @@
       return headerHtml + bodyHtml + footerHtml;
     }
 
-    function buildDraftPlainText(formData) {
-      const cleanPhone = formData.senderPhone === "+38(0" ? "" : formData.senderPhone;
-      const headerIndent = "                                        ";
+   function cleanCityDots(value) {
+  return (value || "").replace(/\b(м|смт|с)\s*\.\s*/gi, "$1. ").replace(/\s{2,}/g, " ").trim();
+}
 
-      const header = [
-        headerIndent + (formData.recipientOrg || "____________________________"),
-        headerIndent + (formData.recipientName || "____________________________"),
-        headerIndent + "від " + (formData.senderName || "______________________"),
-        headerIndent + "Адреса: " + (formData.senderAddress || "______________________"),
-        headerIndent + "Телефон: " + (cleanPhone || "______________________")
-      ];
+function buildDraftPlainText(formData) {
+  const cleanPhone = formData.senderPhone === "+38(0" ? "" : (formData.senderPhone || "").trim();
+  const cleanAddress = cleanCityDots(formData.senderAddress);
 
-      if (formData.senderEmail) {
-        header.push(headerIndent + "E-mail: " + formData.senderEmail);
-      }
+  const header = [
+    (formData.recipientOrg || "").trim() || "___________________________",
+    (formData.recipientName || "").trim() || "___________________________",
+    "від " + ((formData.senderName || "").trim() || "___________________________"),
+    "Адреса: " + (cleanAddress || "___________________________")
+  ];
 
-      let text = header.join("\n") + "\n\n";
-      text += "                    " + formData.docType + "\n\n";
-      text += (formData.request || "Прошу надати мені матеріальну допомогу") + "\n";
+  if (cleanPhone) {
+    header.push("Телефон: " + cleanPhone);
+  }
 
-      if (formData.details) {
-        text += formData.details + "\n\n";
-      } else {
-        text += "________________________________________\n__________________________________________________\n\n";
-      }
+  if ((formData.senderEmail || "").trim()) {
+    header.push("E-mail: " + formData.senderEmail.trim());
+  }
 
-      if (formData.attachments) {
-        text += "Додатки: " + formData.attachments + "\n\n";
-      }
+  let text = header.join("\n\n") + "\n\n";
+  text += (formData.docType || "ЗАЯВА").trim() + "\n\n";
+  text += ((formData.request || "").trim() || "Прошу надати мені матеріальну допомогу") + "\n\n";
 
-      if (formData.includeConsent && formData.consentText) {
-        text += formData.consentText + "\n\n";
-      }
+  if ((formData.details || "").trim()) {
+    text += formData.details.trim() + "\n\n";
+  } else {
+    text += "____________________________________________\n\n____________________________________________\n\n";
+  }
 
-      text += "Дата: " + formData.date + "                    Підпис: ____________";
-      return text;
-    }
+  if ((formData.attachments || "").trim()) {
+    text += "Додатки: " + formData.attachments.trim() + "\n\n";
+  }
+
+  if (formData.includeConsent && (formData.consentText || "").trim()) {
+    text += formData.consentText.trim() + "\n\n";
+  }
+
+  text += "Дата: " + (formData.date || "").trim() + "    Підпис: ____________";
+  return text;
+
+}
 
     const AI_PROXY_URL = "";
 
@@ -563,29 +661,157 @@
 
     let lastPlainText = "";
 
-    copyBtn.addEventListener("click", function () {
-      const text = (lastPlainText || output.innerText || "").trim();
-      if (!text) return;
+   function escapeHtmlDoc(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
 
-      const onSuccess = function () {
-        const oldText = copyBtn.textContent;
-        copyBtn.textContent = "Скопійовано!";
-        setTimeout(function () {
-          copyBtn.textContent = oldText;
-        }, 1500);
-      };
+function buildDraftHtmlFromPlain(plainText) {
+  const normalized = String(plainText || "").replace(/\r\n/g, "\n").trim();
+  if (!normalized) return "";
 
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text).then(onSuccess).catch(function () {
-          fallbackCopy(text);
-          onSuccess();
-        });
-      } else {
-        fallbackCopy(text);
-        onSuccess();
-      }
+  const blocks = normalized.split(/\n{2,}/).map((b) => b.trim()).filter(Boolean);
+  const titleIndex = blocks.findIndex((b) =>
+    /^(ЗАЯВА|ЗВЕРНЕННЯ|СКАРГА|КЛОПОТАННЯ|ПОДАННЯ|РАПОРТ)$/i.test(b.replace(/\s+/g, " "))
+  );
+
+  const headerBlocks = titleIndex > 0 ? blocks.slice(0, titleIndex) : [];
+  const titleBlock = titleIndex >= 0 ? blocks[titleIndex] : "";
+  const bodyBlocks = titleIndex >= 0 ? blocks.slice(titleIndex + 1) : blocks;
+let html = '<div style="font-family: \'Times New Roman\', serif; font-size: 12pt; line-height: 1.35; color: #000;">';
+
+  if (headerBlocks.length) {
+    const headerLinesHtml = headerBlocks
+      .map((b) => `<div style="margin: 0 0 5pt 0;">${escapeHtmlDoc(b).replace(/\n/g, "<br>")}</div>`)
+      .join("");
+
+    html += `<table style="width: 100%; border-collapse: collapse; margin-bottom: 10pt;"><tr>` +
+      `<td style="width: 56%; padding: 0;"></td>` +
+      `<td style="width: 44%; text-align: left; padding: 0; font-family: 'Times New Roman', serif; font-size: 12pt;">${headerLinesHtml}</td>` +
+      `</tr></table>`;
+  }
+
+  if (titleBlock) {
+    html += `<p style="text-align: center; font-weight: bold; margin: 14pt 0 12pt 0;">${escapeHtmlDoc(titleBlock).replace(/\n/g, "<br>")}</p>`;
+  }
+
+  bodyBlocks.forEach((b) => {
+  const isConsent = /^Даю свою згоду/i.test(b.trim());
+  const cleanBlock = b.replace(/;\s*$/g, "").trim();
+  const signMatch = cleanBlock.match(/^(Дата:\s*[^\n]+?)\s{2,}(Підпис:\s*_+\s*)$/i);
+
+  if (signMatch) {
+    const spacer = '<p style="margin: 0 0 12pt 0; font-family: \'Times New Roman\', serif; font-size: 12pt;">&nbsp;</p>';
+    html += spacer.repeat(6) +
+      `<table style="width: 100%; border-collapse: collapse; margin-top: 0;"><tr>` +
+      `<td style="text-align: left; padding: 0; font-family: 'Times New Roman', serif; font-size: 12pt;">${escapeHtmlDoc(signMatch[1])}</td>` +
+      `<td style="text-align: right; padding: 0; font-family: 'Times New Roman', serif; font-size: 12pt;">${escapeHtmlDoc(signMatch[2])}</td>` +
+      `</tr></table>`;
+    return;
+  }
+
+  const weightStyle = isConsent ? "font-weight: bold;" : "font-weight: normal;";
+  html += `<p style="text-align: left; ${weightStyle} margin: 0 0 8pt 0;">${escapeHtmlDoc(cleanBlock).replace(/\n/g, "<br>")}</p>`;
+});
+
+  html += "</div>";
+  return html;
+}
+ 
+
+copyBtn.addEventListener("click", function () {
+  const sourceText = (typeof lastPlainText !== "undefined" && lastPlainText) || (output && output.innerText) || "";
+  const text = sourceText.trim();
+  if (!text) return;
+
+  const html = buildDraftHtmlFromPlain(text);
+
+  const onSuccess = function () {
+    const oldText = copyBtn.textContent;
+    copyBtn.textContent = "Скопійовано!";
+    setTimeout(function () {
+      copyBtn.textContent = oldText;
+    }, 1500);
+  };
+
+  const runFallback = function () {
+    fallbackCopy(text);
+    onSuccess();
+  };
+
+  if (navigator.clipboard && window.isSecureContext && typeof ClipboardItem !== "undefined" && navigator.clipboard.write) {
+    const item = new ClipboardItem({
+      "text/plain": new Blob([text], { type: "text/plain;charset=utf-8" }),
+      "text/html": new Blob([html], { type: "text/html;charset=utf-8" })
     });
+    navigator.clipboard.write([item]).then(onSuccess).catch(runFallback);
+  } else if (navigator.clipboard && window.isSecureContext && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(onSuccess).catch(runFallback);
+  } else {
+    runFallback();
+  }
+});
+const printBtn = document.getElementById("printBtn");
 
+if (printBtn) {
+  printBtn.addEventListener("click", function () {
+    const sourceText =
+      (typeof lastPlainText !== "undefined" && lastPlainText) ||
+      (output && output.innerText) ||
+      "";
+    const text = sourceText.trim();
+    if (!text) return;
+
+    if (typeof buildDraftHtmlFromPlain !== "function") {
+      console.error("Не знайдено функцію buildDraftHtmlFromPlain");
+      return;
+    }
+
+    const docHtml = buildDraftHtmlFromPlain(text);
+    const iframe = document.createElement("iframe");
+    iframe.style.position = "fixed";
+    iframe.style.right = "0";
+    iframe.style.bottom = "0";
+    iframe.style.width = "0";
+    iframe.style.height = "0";
+    iframe.style.border = "0";
+    document.body.appendChild(iframe);
+
+    const frameDoc = iframe.contentWindow && iframe.contentWindow.document;
+    if (!frameDoc) {
+      document.body.removeChild(iframe);
+      return;
+    }
+
+    frameDoc.open();
+    frameDoc.write(
+      "<!DOCTYPE html><html lang=\"uk\"><head><meta charset=\"UTF-8\"><title>Друк документа</title>" +
+      "<style>" +
+      "@page { size: A4; margin: 20mm 15mm 20mm 25mm; }" +
+      "body { margin: 0; padding: 0; background: #fff; }" +
+     "</" + "style></" + "head><body>"+
+      docHtml +
+     "</" + "body></" + "html>"
+    );
+    frameDoc.close();
+
+    setTimeout(function () {
+      try {
+        iframe.contentWindow.focus();
+        iframe.contentWindow.print();
+      } finally {
+        setTimeout(function () {
+          if (iframe.parentNode) {
+            iframe.parentNode.removeChild(iframe);
+          }
+        }, 1000);
+      }
+    }, 150);
+  });
+}
     clearBtn.addEventListener("click", function () {
       presetSelect.value = "";
       docTypeInput.value = "ЗАЯВА";
