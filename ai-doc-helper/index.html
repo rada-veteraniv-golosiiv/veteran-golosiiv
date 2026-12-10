@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Помічник для заяв та звернень</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 720px;
+      margin: 24px auto;
+      padding: 0 16px;
+      line-height: 1.5;
+      color: #1e293b;
+    }
+    .field {
+      margin-bottom: 14px;
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    input, select, textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 8px 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 14px;
+    }
+    .row {
+      display: flex;
+      gap: 12px;
+    }
+    .row .field {
+      flex: 1;
+    }
+    .deputy-select {
+      margin-bottom: 8px;
+    }
+    .reason-picker {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 8px;
+      align-items: stretch;
+    }
+    .reason-picker select {
+      flex: 1;
+    }
+    .reason-picker button {
+      white-space: nowrap;
+      padding: 8px 12px;
+    }
+    .checkbox-field {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .checkbox-field input[type="checkbox"] {
+      width: auto;
+    }
+    .checkbox-field label {
+      margin-bottom: 0;
+      font-weight: 500;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    button {
+      padding: 9px 14px;
+      border: 1px solid #94a3b8;
+      border-radius: 6px;
+      background: #ffffff;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    button#generateBtn {
+      background: #2563eb;
+      color: #ffffff;
+      border-color: #2563eb;
+      font-weight: 600;
+    }
+    button:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+    #resultBox {
+      margin-top: 20px;
+      padding: 32px 36px;
+      border: 1px solid #94a3b8;
+      border-radius: 6px;
+      background: #ffffff;
+      font-family: "Times New Roman", Times, serif;
+      font-size: 18px;
+      line-height: 1.55;
+      min-height: 160px;
+    }
+    .doc-header {
+      margin-left: 42%;
+      margin-bottom: 26px;
+    }
+    .doc-header-line {
+      margin-bottom: 5px;
+      word-break: break-word;
+    }
+    .doc-title {
+      text-align: center;
+      font-weight: 700;
+      font-size: 20px;
+      margin: 20px 0 16px;
+      text-transform: uppercase;
+    }
+    .doc-request {
+      margin-bottom: 8px;
+      letter-spacing: 0.3px;
+      word-spacing: 2px;
+    }
+    .doc-body {
+      margin-bottom: 16px;
+      white-space: pre-wrap;
+    }
+    .doc-consent {
+      font-weight: 700;
+      margin-top: 18px;
+      margin-bottom: 20px;
+    }
+    .doc-footer {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 22px;
+    }
+    @media (max-width: 540px) {
+      .row, .reason-picker {
+        flex-direction: column;
+        gap: 8px;
+      }
+      .doc-header {
+        margin-left: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Помічник для складання заяви</h1>
+
+  <div class="row">
+    <div class="field">
+      <label for="docType">Тип документа:</label>
+      <select id="docType">
+        <option value="ЗАЯВА">Заява</option>
+        <option value="ЗВЕРНЕННЯ">Звернення</option>
+        <option value="СКАРГА">Скарга</option>
+        <option value="ЗАПИТ НА ПУБЛІЧНУ ІНФОРМАЦІЮ">Запит на публічну інформацію</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="preset">Швидкий шаблон (необов'язково):</label>
+      <select id="preset">
+        <option value="">— Обрати зразок —</option>
+        <option value="mat_dopomoga">Матеріальна допомога (зразок)</option>
+        <option value="veteran">Питання ветеранів / УБД</option>
+        <option value="jkh">Проблеми ЖКГ / ремонт під'їзду чи мереж</option>
+        <option value="blagoustriy">Благоустрій / освітлення / ями на дорозі</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="field">
+      <label for="recipientOrg">Кому / посада або установа:</label>
+      <input type="text" id="recipientOrg" placeholder="Наприклад: Депутату Київської міської ради">
+    </div>
+
+    <div class="field">
+      <label for="recipientName">ПІБ адресата (у давальному відмінку):</label>
+      <select id="deputySelect" class="deputy-select" aria-label="Список депутатів">
+        <option value="">— Обрати депутата зі списку —</option>
+      </select>
+      <input type="text" id="recipientName" placeholder="Наприклад: Калініченку Д.Ю. або оберіть вище">
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="senderName">Від кого (ПІБ заявника у родовому відмінку):</label>
+    <input type="text" id="senderName" placeholder="Наприклад: Соболя Петра Олександровича">
+  </div>
+
+  <div class="field">
+    <label for="senderAddress">Адреса:</label>
+    <input type="text" id="senderAddress" placeholder="м. Київ, вул. Науки, буд. 15а">
+  </div>
+
+  <div class="row">
+    <div class="field">
+      <label for="senderPhone">Номер телефону:</label>
+      <input type="tel" id="senderPhone" value="+38(0" placeholder="+38(0__) ___-__-__">
+    </div>
+
+    <div class="field">
+      <label for="senderEmail">Електронна пошта:</label>
+      <input type="email" id="senderEmail" placeholder="name@example.com">
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="request">Прошу (основне прохання / вимога):</label>
+    <textarea id="request" rows="2" placeholder="Наприклад: Прошу надати мені матеріальну допомогу"></textarea>
+  </div>
+
+  <div class="field">
+    <label for="details">Додаткові обставини / пояснення (необов'язково):</label>
+    <div class="reason-picker">
+      <select id="reasonSelect" aria-label="Список можливих причин">
+        <option value="">— Обрати причину зі списку —</option>
+        <option value="У зв'язку з хворобою на лікування (або операцію);">У зв'язку з хворобою на лікування (або операцію);</option>
+        <option value="Для реабілітації після перенесеного захворювання;">Для реабілітації після перенесеного захворювання;</option>
+        <option value="У зв'язку з тяжким матеріальним становищем;">У зв'язку з тяжким матеріальним становищем;</option>
+        <option value="На оплату житлово-комунальних послуг;">На оплату житлово-комунальних послуг;</option>
+        <option value="На придбання медикаментів;">На придбання медикаментів;</option>
+        <option value="Для вирішення соціально-побутових питань;">Для вирішення соціально-побутових питань;</option>
+      </select>
+      <button type="button" id="addReasonBtn">Додати причину</button>
+    </div>
+    <textarea id="details" rows="3" placeholder="Опишіть обставини, статус ветерана, підстави звернення..."></textarea>
+  </div>
+
+  <div class="field">
+    <label for="attachments">Додатки (необов'язково):</label>
+    <input type="text" id="attachments" placeholder="Наприклад: Копія посвідчення УБД">
+  </div>
+
+  <div class="checkbox-field">
+    <input type="checkbox" id="includeConsent" checked>
+    <label for="includeConsent">Додати згоду на обробку персональних даних</label>
+  </div>
+
+  <div class="field">
+    <label for="consentText">Текст згоди на обробку персональних даних:</label>
+    <input type="text" id="consentText" value="Даю свою згоду Київській міській раді та одержувачам на обробку та зберігання моїх персональних даних.">
+  </div>
+
+  <div class="actions">
+    <button type="button" id="generateBtn">Сформувати чернетку</button>
+    <button type="button" id="copyBtn">Скопіювати текст</button>
+    <button type="button" id="clearBtn">Очистити</button>
+  </div>
+
+  <div id="resultBox" aria-live="polite"></div>
+
+  <script>
+    const DEPUTIES = [
+      {
+        label: "Андрусишин Володимир Йосифович — Округ №1 (Голосіївський), Європейська Солідарність",
+        dative: "Андрусишину В.Й."
+      },
+      {
+        label: "Вітренко Андрій Олександрович — Округ №1 (Голосіївський), Слуга народу",
+        dative: "Вітренку А.О."
+      },
+      {
+        label: "Галайчук Ігор Васильович — Округ №1 (Голосіївський), Батьківщина",
+        dative: "Галайчуку І.В."
+      },
+      {
+        label: "Іванченко Вадим Анатолійович — Округ №1 (Голосіївський), Єдність",
+        dative: "Іванченку В.А."
+      },
+      {
+        label: "Калініченко Дмитро Юрійович — Округ №1 (Голосіївський), УДАР Віталія Кличка",
+        dative: "Калініченку Д.Ю."
+      },
+      {
+        label: "Кириленко Ігор Іванович — Округ №1 (Голосіївський), Позафракційний",
+        dative: "Кириленку І.І."
+      },
+      {
+        label: "Ковалевська Людмила Олександрівна — Округ №1 (Голосіївський), Європейська Солідарність",
+        dative: "Ковалевській Л.О."
+      },
+      {
+        label: "Козак Тарас Мирославович — Округ №1 (Голосіївський), Голос",
+        dative: "Козаку Т.М."
+      },
+      {
+        label: "Пинзеник Олеся Олександрівна — Округ №1 (Голосіївський), УДАР Віталія Кличка",
+        dative: "Пинзеник О.О."
+      },
+      {
+        label: "Прокопів Володимир Володимирович — Округ №1 (Голосіївський), Європейська Солідарність",
+        dative: "Прокопіву В.В."
+      },
+      {
+        label: "Хацевич Ігор Мирославович — Округ №1 (Голосіївський), Європейська Солідарність",
+        dative: "Хацевичу І.М."
+      },
+      {
+        label: "Чайка Ольга Юріївна — Округ №1 (Голосіївський), Європейська Солідарність",
+        dative: "Чайці О.Ю."
+      },
+      {
+        label: "Шовковський Олександр Володимирович — Округ №1 (Голосіївський), УДАР Віталія Кличка",
+        dative: "Шовковському О.В."
+      },
+      {
+        label: "Шпак Ігор В'ячеславович — Округ №1 (Голосіївський), Єдність",
+        dative: "Шпаку І.В."
+      },
+      {
+        label: "Ярош Зоя Володимирівна — Округ №1 (Голосіївський), Голос",
+        dative: "Ярош З.В."
+      }
+    ];
+
+    const btn = document.getElementById("generateBtn");
+    const docTypeInput = document.getElementById("docType");
+    const presetSelect = document.getElementById("preset");
+    const recipientOrgInput = document.getElementById("recipientOrg");
+    const deputySelect = document.getElementById("deputySelect");
+    const recipientNameInput = document.getElementById("recipientName");
+    const senderNameInput = document.getElementById("senderName");
+    const senderAddressInput = document.getElementById("senderAddress");
+    const senderPhoneInput = document.getElementById("senderPhone");
+    const senderEmailInput = document.getElementById("senderEmail");
+    const requestInput = document.getElementById("request");
+    const reasonSelect = document.getElementById("reasonSelect");
+    const addReasonBtn = document.getElementById("addReasonBtn");
+    const detailsInput = document.getElementById("details");
+    const attachmentsInput = document.getElementById("attachments");
+    const includeConsentInput = document.getElementById("includeConsent");
+    const consentTextInput = document.getElementById("consentText");
+    const copyBtn = document.getElementById("copyBtn");
+    const clearBtn = document.getElementById("clearBtn");
+    const output = document.getElementById("resultBox");
+
+    DEPUTIES.forEach(function (deputy) {
+      const option = document.createElement("option");
+      option.value = deputy.dative;
+      option.textContent = deputy.label;
+      deputySelect.appendChild(option);
+    });
+
+    const PRESETS = {
+      mat_dopomoga: {
+        docType: "ЗАЯВА",
+        request: "Прошу надати мені матеріальну допомогу",
+        details: "У зв'язку з погіршенням матеріального становища та необхідністю лікування / підтримки як ветерана.",
+        attachments: "Копія посвідчення УБД",
+        includeConsent: true,
+        consentText: "Даю свою згоду Київській міській раді та одержувачам на обробку та зберігання моїх персональних даних."
+      },
+      veteran: {
+        docType: "ЗАЯВА",
+        request: "Прошу надати мені матеріальну допомогу та сприяти у вирішенні ветеранського питання",
+        details: "Маю статус ветерана. Звертаюся щодо підтримки та вирішення питання відповідно до чинних програм.",
+        attachments: "Копія посвідчення УБД",
+        includeConsent: true,
+        consentText: "Даю свою згоду Київській міській раді та одержувачам на обробку та зберігання моїх персональних даних."
+      },
+      jkh: {
+        docType: "ЗАЯВА",
+        request: "Прошу провести обстеження та усунути пошкодження інженерних мереж / конструкцій будинку",
+        details: "За адресою проживання тривалий час не виконуються належні роботи з утримання будинку.",
+        attachments: "",
+        includeConsent: false
+      },
+      blagoustriy: {
+        docType: "ЗВЕРНЕННЯ",
+        request: "Прошу вжити заходів щодо благоустрою території та відновлення покриття / освітлення",
+        details: "На ділянці за вказаною адресою виявлено порушення благоустрою, що створює небезпеку для мешканців.",
+        attachments: "",
+        includeConsent: false
+      }
+    };
+
+    deputySelect.addEventListener("change", function () {
+      if (!deputySelect.value) return;
+      recipientNameInput.value = deputySelect.value;
+      if (!recipientOrgInput.value.trim()) {
+        recipientOrgInput.value = "Депутату Київської міської ради";
+      }
+      recipientNameInput.focus();
+    });
+
+    addReasonBtn.addEventListener("click", function () {
+      const chosen = reasonSelect.value;
+      if (!chosen) return;
+
+      const current = detailsInput.value.trim();
+      if (!current) {
+        detailsInput.value = chosen;
+      } else if (!current.includes(chosen)) {
+        detailsInput.value = current + "\n" + chosen;
+      }
+      reasonSelect.value = "";
+      detailsInput.focus();
+    });
+
+    presetSelect.addEventListener("change", function () {
+      const selected = PRESETS[presetSelect.value];
+      if (!selected) return;
+      docTypeInput.value = selected.docType;
+      requestInput.value = selected.request;
+      detailsInput.value = selected.details;
+      attachmentsInput.value = selected.attachments;
+      includeConsentInput.checked = Boolean(selected.includeConsent);
+      if (selected.consentText) {
+        consentTextInput.value = selected.consentText;
+      }
+    });
+
+    function fakeAiDelay(ms) {
+      return new Promise(function (resolve) {
+        setTimeout(resolve, ms);
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function buildDraftHtml(formData) {
+      const cleanPhone = formData.senderPhone === "+38(0" ? "" : formData.senderPhone;
+      const recipientOrgDisplay = formData.recipientOrg ? escapeHtml(formData.recipientOrg) : "____________________________";
+      const recipientNameDisplay = formData.recipientName ? escapeHtml(formData.recipientName) : "____________________________";
+      const senderDisplay = formData.senderName ? escapeHtml(formData.senderName) : "______________________";
+      const addressDisplay = formData.senderAddress ? escapeHtml(formData.senderAddress) : "______________________";
+      const phoneDisplay = cleanPhone ? escapeHtml(cleanPhone) : "______________________";
+
+      let headerHtml = '<div class="doc-header">';
+      headerHtml += '<div class="doc-header-line">' + recipientOrgDisplay + '</div>';
+      headerHtml += '<div class="doc-header-line">' + recipientNameDisplay + '</div>';
+      headerHtml += '<div class="doc-header-line">від ' + senderDisplay + '</div>';
+      headerHtml += '<div class="doc-header-line">Адреса: ' + addressDisplay + '</div>';
+      headerHtml += '<div class="doc-header-line">Телефон: ' + phoneDisplay + '</div>';
+      if (formData.senderEmail) {
+        headerHtml += '<div class="doc-header-line">E-mail: ' + escapeHtml(formData.senderEmail) + '</div>';
+      }
+      headerHtml += '</div>';
+
+      const requestLine = formData.request
+        ? escapeHtml(formData.request)
+        : "Прошу надати мені матеріальну допомогу";
+
+      let bodyHtml = '<div class="doc-title">' + escapeHtml(formData.docType) + '</div>';
+      bodyHtml += '<div class="doc-request">' + requestLine + '</div>';
+      bodyHtml += '<div class="doc-body">';
+      if (formData.details) {
+        bodyHtml += escapeHtml(formData.details);
+      } else {
+        bodyHtml += "________________________________________\n__________________________________________________";
+      }
+      bodyHtml += '</div>';
+
+      if (formData.attachments) {
+        bodyHtml += '<div class="doc-body">Додатки: ' + escapeHtml(formData.attachments) + '</div>';
+      }
+
+      if (formData.includeConsent && formData.consentText) {
+        bodyHtml += '<div class="doc-consent">' + escapeHtml(formData.consentText) + '</div>';
+      }
+
+      const footerHtml =
+        '<div class="doc-footer">' +
+        '<div>Дата: ' + escapeHtml(formData.date) + '</div>' +
+        '<div>Підпис: ____________</div>' +
+        '</div>';
+
+      return headerHtml + bodyHtml + footerHtml;
+    }
+
+    function buildDraftPlainText(formData) {
+      const cleanPhone = formData.senderPhone === "+38(0" ? "" : formData.senderPhone;
+      const headerIndent = "                                        ";
+
+      const header = [
+        headerIndent + (formData.recipientOrg || "____________________________"),
+        headerIndent + (formData.recipientName || "____________________________"),
+        headerIndent + "від " + (formData.senderName || "______________________"),
+        headerIndent + "Адреса: " + (formData.senderAddress || "______________________"),
+        headerIndent + "Телефон: " + (cleanPhone || "______________________")
+      ];
+
+      if (formData.senderEmail) {
+        header.push(headerIndent + "E-mail: " + formData.senderEmail);
+      }
+
+      let text = header.join("\n") + "\n\n";
+      text += "                    " + formData.docType + "\n\n";
+      text += (formData.request || "Прошу надати мені матеріальну допомогу") + "\n";
+
+      if (formData.details) {
+        text += formData.details + "\n\n";
+      } else {
+        text += "________________________________________\n__________________________________________________\n\n";
+      }
+
+      if (formData.attachments) {
+        text += "Додатки: " + formData.attachments + "\n\n";
+      }
+
+      if (formData.includeConsent && formData.consentText) {
+        text += formData.consentText + "\n\n";
+      }
+
+      text += "Дата: " + formData.date + "                    Підпис: ____________";
+      return text;
+    }
+
+    const AI_PROXY_URL = "";
+
+    async function requestAiDraft(formData) {
+      if (!AI_PROXY_URL) {
+        await fakeAiDelay(400);
+        return {
+          html: buildDraftHtml(formData),
+          plain: buildDraftPlainText(formData)
+        };
+      }
+
+      const response = await fetch(AI_PROXY_URL, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(formData)
+      });
+
+      if (!response.ok) {
+        throw new Error("Помилка сервера: " + response.status);
+      }
+
+      const data = await response.json();
+      if (typeof data.draft !== "string") {
+        throw new Error("Некоректна відповідь сервера");
+      }
+      return {
+        html: '<div class="doc-body">' + escapeHtml(data.draft) + '</div>',
+        plain: data.draft
+      };
+    }
+
+    function fallbackCopy(text) {
+      const temp = document.createElement("textarea");
+      temp.value = text;
+      temp.style.position = "fixed";
+      temp.style.opacity = "0";
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand("copy");
+      document.body.removeChild(temp);
+    }
+
+    let lastPlainText = "";
+
+    copyBtn.addEventListener("click", function () {
+      const text = (lastPlainText || output.innerText || "").trim();
+      if (!text) return;
+
+      const onSuccess = function () {
+        const oldText = copyBtn.textContent;
+        copyBtn.textContent = "Скопійовано!";
+        setTimeout(function () {
+          copyBtn.textContent = oldText;
+        }, 1500);
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(onSuccess).catch(function () {
+          fallbackCopy(text);
+          onSuccess();
+        });
+      } else {
+        fallbackCopy(text);
+        onSuccess();
+      }
+    });
+
+    clearBtn.addEventListener("click", function () {
+      presetSelect.value = "";
+      docTypeInput.value = "ЗАЯВА";
+      recipientOrgInput.value = "";
+      deputySelect.value = "";
+      recipientNameInput.value = "";
+      senderNameInput.value = "";
+      senderAddressInput.value = "";
+      senderPhoneInput.value = "+38(0";
+      senderEmailInput.value = "";
+      requestInput.value = "";
+      reasonSelect.value = "";
+      detailsInput.value = "";
+      attachmentsInput.value = "";
+      includeConsentInput.checked = true;
+      consentTextInput.value = "Даю свою згоду Київській міській раді та одержувачам на обробку та зберігання моїх персональних даних.";
+      lastPlainText = "";
+      output.innerHTML = "";
+    });
+
+    btn.addEventListener("click", async function () {
+      const formData = {
+        docType: docTypeInput.value,
+        recipientOrg: recipientOrgInput.value.trim(),
+        recipientName: recipientNameInput.value.trim(),
+        senderName: senderNameInput.value.trim(),
+        senderAddress: senderAddressInput.value.trim(),
+        senderPhone: senderPhoneInput.value.trim(),
+        senderEmail: senderEmailInput.value.trim(),
+        request: requestInput.value.trim(),
+        details: detailsInput.value.trim(),
+        attachments: attachmentsInput.value.trim(),
+        includeConsent: includeConsentInput.checked,
+        consentText: consentTextInput.value.trim(),
+        date: new Date().toLocaleDateString("uk-UA")
+      };
+
+      if (!formData.recipientOrg && !formData.recipientName && !formData.senderName && !formData.request && !formData.details) {
+        lastPlainText = "";
+        output.textContent = "Заповніть хоча б одне поле заяви.";
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = "Формується...";
+
+      try {
+        const result = await requestAiDraft(formData);
+        lastPlainText = result.plain;
+        output.innerHTML = result.html;
+      } catch (error) {
+        lastPlainText = "";
+        output.textContent = "Сталася помилка під час формування чернетки.";
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Сформувати чернетку";
+      }
+    });
+  </script>
+</body>
+</html>
