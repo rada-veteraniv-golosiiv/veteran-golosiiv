@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хвилина мовчання — Меморіальна дошка</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      margin: 0;
+      padding: 24px 16px;
+      background: #111114;
+      color: #f4f4f5;
+    }
+
+    .memorial-wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .silence-box,
+    .day-memorial-box {
+      padding: 24px 26px;
+      border-radius: 14px;
+      background: #18181b;
+      border: 1px solid #3f3f46;
+    }
+
+    .silence-box {
+      text-align: center;
+    }
+
+    .silence-header,
+    .day-memorial-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+      font-size: 14px;
+      color: #a1a1aa;
+    }
+
+    .silence-badge,
+    .day-memorial-title {
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      color: #eab308;
+    }
+
+    .silence-status {
+      font-size: 13px;
+      color: #d4d4d8;
+    }
+
+    .silence-timer {
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      font-size: 16px;
+      color: #f4f4f5;
+    }
+
+   .memorial-board {
+  min-height: 260px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 8px;
+  padding: 12px;
+  border-radius: 10px;
+  background-color: #111215;
+  background-image:
+    linear-gradient(rgba(12, 13, 16, 0.28), rgba(12, 13, 16, 0.36)),
+    url('marble.jpg');
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #3f3f46;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+.board-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 0;
+  background: transparent;
+  border: none;
+  backdrop-filter: none;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.3;
+
+}
+
+    .board-cell-photo {
+      width: 28px;
+      height: 28px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 1px solid #eab308;
+      background: #27272a;
+      flex-shrink: 0;
+      display: none;
+    }
+
+    .board-cell-photo.is-visible {
+      display: block;
+    }
+
+    .board-cell-name {
+  display: inline-block;
+  font-weight: 700;
+  letter-spacing: 0.015em;
+  background-image: linear-gradient(
+    180deg,
+    #fff1b8 0%,
+    #f2c94c 28%,
+    #d4af37 52%,
+    #9e7319 78%,
+    #e8c252 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter:
+    drop-shadow(0 -1px 0.5px rgba(0, 0, 0, 0.95))
+    drop-shadow(0 1px 1px rgba(255, 240, 179, 0.35))
+    drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85));
+  word-break: break-word;
+}
+
+    .silence-footer-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+      font-size: 12px;
+      color: #a1a1aa;
+    }
+
+    .silence-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .memorial-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid #52525b;
+      background: #27272a;
+      color: #f4f4f5;
+      font-size: 13px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .memorial-btn:hover {
+      background: #3f3f46;
+      border-color: #71717a;
+    }
+
+    .memorial-btn-accent {
+      border-color: #ca8a04;
+      color: #fde047;
+    }
+
+    .day-memorial-box.is-hidden {
+      display: none;
+    }
+
+    .day-memorial-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .day-memorial-item {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 16px;
+      border-radius: 10px;
+      background: #202024;
+      border: 1px solid #2e2e34;
+    }
+
+    .day-memorial-photo {
+      width: 96px;
+      height: 116px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid #eab308;
+      background: #27272a;
+      flex-shrink: 0;
+      display: none;
+    }
+
+    .day-memorial-photo.is-visible {
+      display: block;
+    }
+
+    .day-memorial-info {
+      flex: 1;
+      text-align: left;
+    }
+
+    .day-memorial-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .day-memorial-meta {
+      font-size: 14px;
+      color: #d4d4d8;
+      margin-bottom: 8px;
+    }
+
+    .day-memorial-bio {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #a1a1aa;
+    }
+
+    .marble-dark {
+  background-color: #111215;
+  background-image:
+    linear-gradient(rgba(12, 13, 16, 0.28), rgba(12, 13, 16, 0.36)),
+    url('marble.jpg');
+  background-size: cover;
+  background-position: center;
+  border-color: #3f3f46;
+}
+
+    @media (max-width: 560px) {
+      .memorial-board {
+        grid-template-columns: 1fr;
+      }
+
+      .day-memorial-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .day-memorial-info {
+        text-align: center;
+      }
+    }
+    .silence-trigger-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 8px;
+      border: 1px solid rgba(226, 190, 90, 0.55);
+      background: rgba(24, 24, 28, 0.85);
+      color: #f2c94c;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+    }
+
+    .silence-trigger-btn:hover {
+      background: rgba(42, 36, 20, 0.92);
+      border-color: #f2c94c;
+      box-shadow: 0 0 12px rgba(242, 201, 76, 0.2);
+    }
+
+    .silence-trigger-btn:active {
+      transform: scale(0.98);
+    }
+
+    .silence-trigger-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #f2c94c;
+      box-shadow: 0 0 6px rgba(242, 201, 76, 0.8);
+    }
+  </style>
+</head>
+<body>
+  <div class="memorial-wrap">
+    <section class="silence-box" id="silenceSection" aria-label="Хвилина мовчання">
+<div class="silence-header">
+        <span class="silence-badge">Хвилина мовчання • Меморіальна дошка</span>
+        <span class="silence-status" id="silenceStatus">Триває хвилина мовчання</span>
+        <button type="button" id="minuteTriggerBtn" class="silence-trigger-btn">
+          <span class="silence-trigger-dot" aria-hidden="true"></span>
+          <span>Хвилина мовчання</span>
+        </button>
+        <span class="silence-timer" id="silenceTimer">01:00</span>
+      </div>
+      <div class="memorial-board" id="memorialBoard" aria-live="polite">
+        <div class="board-cell">
+          <span class="board-cell-name">Завантаження списку пам'яті...</span>
+        </div>
+      </div>
+
+      <div class="silence-footer-meta">
+        <span id="boardPageInfo">Блок 1 з 1</span>
+        <span id="boardTotalInfo">Усього імен: 0</span>
+      </div>
+
+      <div class="silence-controls">
+        <button type="button" id="prevBtn" class="memorial-btn">← Попередній блок</button>
+        <button type="button" id="pauseBtn" class="memorial-btn">Пауза</button>
+        <button type="button" id="nextBtn" class="memorial-btn">Наступний блок →</button>
+        <button type="button" id="restartBtn" class="memorial-btn memorial-btn-accent">Запустити хвилину</button>
+        <button type="button" id="finishBtn" class="memorial-btn">Завершити хвилину</button>
+      </div>
+    </section>
+
+    <section class="day-memorial-box is-hidden" id="dayMemorialSection" aria-label="Пам'ять загиблих у цей день">
+      <div class="day-memorial-top">
+        <span class="day-memorial-title" id="dayMemorialHeading">У цей день загинули • Пам'ять дня</span>
+      </div>
+      <div class="day-memorial-list" id="dayMemorialList"></div>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      const PAGE_SIZE = 50; // Кількість імен на одному екрані меморіальної дошки
+
+      const statusEl = document.getElementById('silenceStatus');
+      const timerEl = document.getElementById('silenceTimer');
+      const boardEl = document.getElementById('memorialBoard');
+      const pageInfoEl = document.getElementById('boardPageInfo');
+      const totalInfoEl = document.getElementById('boardTotalInfo');
+
+      const prevBtn = document.getElementById('prevBtn');
+      const pauseBtn = document.getElementById('pauseBtn');
+      const nextBtn = document.getElementById('nextBtn');
+      const restartBtn = document.getElementById('restartBtn');
+     const finishBtn = document.getElementById('finishBtn');
+      const minuteTriggerBtn = document.getElementById('minuteTriggerBtn');
+
+      if (minuteTriggerBtn) {
+        minuteTriggerBtn.addEventListener('click', () => {
+          currentPage = 0;
+          startMinuteOfSilence();
+        });
+      }
+      const daySection = document.getElementById('dayMemorialSection');
+      const dayHeading = document.getElementById('dayMemorialHeading');
+      const dayList = document.getElementById('dayMemorialList');
+
+      let allPeople = [];
+      let todayFallen = [];
+      let totalPages = 1;
+      let currentPage = 0;
+      let isPaused = false;
+      let isMinuteActive = true;
+      let secondsLeft = 60;
+      let pageTimer = null;
+      let countdownTimer = null;
+
+      function normalizeEntry(entry) {
+        if (typeof entry === 'string') {
+          return { name: entry.trim() };
+        }
+        return entry && typeof entry === 'object' ? entry : { name: '' };
+      }
+
+      function getTodayMonthDay() {
+        const now = new Date();
+        const mm = String(now.getMonth() + 1).padStart(2, '0');
+        const dd = String(now.getDate()).padStart(2, '0');
+        return `${mm}-${dd}`;
+      }
+
+      function renderDayMemorial() {
+        const todayKey = getTodayMonthDay();
+        const formattedDate = todayKey.split('-').reverse().join('.');
+        dayHeading.textContent = `У цей день загинули (${formattedDate}) • Пам'ять протягом доби`;
+        dayList.innerHTML = '';
+
+        if (!todayFallen.length) {
+          daySection.classList.add('is-hidden');
+          return;
+        }
+
+        todayFallen.forEach((person) => {
+          const item = document.createElement('article');
+          item.className = 'day-memorial-item';
+
+          if (person.photo) {
+            const img = document.createElement('img');
+            img.className = 'day-memorial-photo';
+            img.alt = person.name || '';
+            img.onload = () => img.classList.add('is-visible');
+            img.onerror = () => img.remove();
+            img.src = person.photo;
+            item.appendChild(img);
+          }
+
+          const info = document.createElement('div');
+          info.className = 'day-memorial-info';
+
+          const title = document.createElement('div');
+          title.className = 'day-memorial-name';
+          title.textContent = person.name || '';
+
+          const meta = document.createElement('div');
+          meta.className = 'day-memorial-meta';
+          meta.textContent = [person.rank, person.dates].filter(Boolean).join(' • ');
+
+          const bio = document.createElement('div');
+          bio.className = 'day-memorial-bio';
+          bio.textContent = person.bio || person.note || '';
+
+          info.appendChild(title);
+          info.appendChild(meta);
+          info.appendChild(bio);
+          item.appendChild(info);
+          dayList.appendChild(item);
+        });
+
+        daySection.classList.remove('is-hidden');
+      }
+
+      function renderBoardPage(pageIndex) {
+        if (!allPeople.length) return;
+        totalPages = Math.max(1, Math.ceil(allPeople.length / PAGE_SIZE));
+        currentPage = ((pageIndex % totalPages) + totalPages) % totalPages;
+
+        const start = currentPage * PAGE_SIZE;
+        const chunk = allPeople.slice(start, start + PAGE_SIZE);
+
+        boardEl.classList.add('is-fading');
+
+        setTimeout(() => {
+          boardEl.innerHTML = '';
+
+          chunk.forEach((person) => {
+            const cell = document.createElement('div');
+            cell.className = 'board-cell';
+
+            if (person.photo) {
+              const img = document.createElement('img');
+              img.className = 'board-cell-photo';
+              img.alt = person.name || '';
+              img.onload = () => img.classList.add('is-visible');
+              img.onerror = () => img.remove();
+              img.src = person.photo;
+              cell.appendChild(img);
+            }
+
+            const nameSpan = document.createElement('span');
+            nameSpan.className = 'board-cell-name';
+            nameSpan.textContent = person.name || '';
+            cell.appendChild(nameSpan);
+
+            boardEl.appendChild(cell);
+          });
+
+          pageInfoEl.textContent = `Блок ${currentPage + 1} з ${totalPages} (імена ${start + 1}–${start + chunk.length})`;
+          totalInfoEl.textContent = `Усього імен: ${allPeople.length}`;
+          boardEl.classList.remove('is-fading');
+        }, 150);
+      }
+
+      function nextPage() {
+        if (!allPeople.length) return;
+        renderBoardPage(currentPage + 1);
+      }
+
+      function prevPage() {
+        if (!allPeople.length) return;
+        renderBoardPage(currentPage - 1);
+      }
+
+      function updateTimerDisplay() {
+        const mins = String(Math.floor(secondsLeft / 60)).padStart(2, '0');
+        const secs = String(secondsLeft % 60).padStart(2, '0');
+        timerEl.textContent = `${mins}:${secs}`;
+      }
+
+      function finishMinuteOfSilence() {
+        isMinuteActive = false;
+        isPaused = false;
+        secondsLeft = 0;
+        updateTimerDisplay();
+        clearInterval(pageTimer);
+        clearInterval(countdownTimer);
+
+        statusEl.textContent = 'Хвилину мовчання завершено';
+        pauseBtn.textContent = 'Пауза';
+        renderDayMemorial();
+      }
+
+      function startMinuteOfSilence() {
+        isMinuteActive = true;
+        isPaused = false;
+        secondsLeft = 60;
+        pauseBtn.textContent = 'Пауза';
+        statusEl.textContent = 'Триває хвилина мовчання';
+        updateTimerDisplay();
+
+        clearInterval(pageTimer);
+        clearInterval(countdownTimer);
+
+        if (allPeople.length) {
+          renderBoardPage(currentPage);
+        }
+
+        // Перемикаємо блок меморіальної дошки кожні 8 секунд, щоб за хвилину пройти всі блоки
+        pageTimer = setInterval(() => {
+          if (!isPaused && isMinuteActive) nextPage();
+        }, 8000);
+
+        countdownTimer = setInterval(() => {
+          if (!isPaused && isMinuteActive) {
+            if (secondsLeft > 1) {
+              secondsLeft -= 1;
+              updateTimerDisplay();
+            } else {
+              finishMinuteOfSilence();
+            }
+          }
+        }, 1000);
+      }
+
+      pauseBtn.addEventListener('click', () => {
+        if (!isMinuteActive) return;
+        isPaused = !isPaused;
+        pauseBtn.textContent = isPaused ? 'Продовжити' : 'Пауза';
+        statusEl.textContent = isPaused ? 'Пауза' : 'Триває хвилина мовчання';
+      });
+
+      nextBtn.addEventListener('click', nextPage);
+      prevBtn.addEventListener('click', prevPage);
+      restartBtn.addEventListener('click', startMinuteOfSilence);
+      finishBtn.addEventListener('click', finishMinuteOfSilence);
+
+      fetch('names.json')
+        .then((res) => res.json())
+        .then((data) => {
+          allPeople = Array.isArray(data) ? data.map(normalizeEntry).filter((p) => p.name) : [];
+          const todayKey = getTodayMonthDay();
+          todayFallen = allPeople.filter((p) => (p.deathDate || '').trim() === todayKey);
+
+          if (!allPeople.length) {
+            boardEl.innerHTML = '<div class="board-cell"><span class="board-cell-name">Список пам’яті наповнюється</span></div>';
+            statusEl.textContent = '';
+            return;
+          }
+
+          startMinuteOfSilence();
+        })
+        .catch(() => {
+          boardEl.innerHTML = '<div class="board-cell"><span class="board-cell-name">Не вдалося завантажити список пам’яті</span></div>';
+          statusEl.textContent = '';
+        });
+    })();
+  </script>
+</body>
+</html>
