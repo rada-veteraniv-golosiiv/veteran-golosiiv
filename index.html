@@ -480,8 +480,30 @@
     </div>
 
     <section id="home-hero-photo" aria-label="Рада ветеранів Голосіївського району">
-      <img src="rada-veteraniv.jpg" alt="Рада ветеранів Голосіївського району м. Києва" class="home-photo-img">
-    </section>
+  <div id="portal-hero-default">
+    <img src="rada-veteraniv.jpg" alt="Рада ветеранів Голосіївського району м. Києва" class="home-photo-img">
+    <div style="padding: 12px 16px; display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap;">
+      <button type="button" id="btn-minute-silence" onclick="startPortalMinuteOfSilence()" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; border: 1px solid #c9a24b; background: #1d1a16; color: #f6e2a6; font-weight: 600; cursor: pointer;">
+        <span style="width: 8px; height: 8px; border-radius: 50%; background: #e5b84b; box-shadow: 0 0 8px #e5b84b;"></span>
+        <span>Хвилина мовчання</span>
+      </button>
+    </div>
+  </div>
+
+  <div id="portal-memorial-board" style="display: none; background: url('memorial-silence/marble.jpg') center/cover no-repeat; background-color: #161513; color: #f3dc9b; padding: 28px 20px; border-radius: 12px; min-height: 360px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 18px;">
+      <div>
+        <div style="font-size: 22px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;">Хвилина мовчання</div>
+        <div style="font-size: 14px; opacity: 0.9;">Світла пам'ять полеглим захисникам і захисницям</div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <span id="portal-memorial-timer" style="font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums;">01:00</span>
+        <button type="button" onclick="stopPortalMinuteOfSilence()" style="padding: 6px 14px; border-radius: 8px; border: 1px solid rgba(243, 220, 155, 0.45); background: rgba(0, 0, 0, 0.35); color: #f3dc9b; cursor: pointer;">Закрити</button>
+      </div>
+    </div>
+    <div id="portal-memorial-names" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 6px 18px; text-align: left;"></div>
+  </div>
+</section>
 
     <div class="container">
       <section id="services-dropdown" aria-label="Сервіси для ветеранів">
@@ -1277,5 +1299,137 @@
         panel.style.display = "none";
       }
   </script>
+  <style>
+  #portal-memorial-board {
+    box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.78);
+  }
+  .portal-gold-text {
+    background: linear-gradient(180deg, #fff3c4 0%, #e5be62 48%, #b6882c 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.95));
+  }
+  .portal-memorial-item {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.45;
+    padding: 3px 4px;
+    border: none;
+    background: linear-gradient(180deg, #fff2be 0%, #e2b857 52%, #a87b22 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.95));
+  }
+</style>
+
+<script>
+(function () {
+  var memorialNames = [];
+  var countdownTimer = null;
+  var pageTimer = null;
+  var secondsLeft = 60;
+  var currentPage = 0;
+  var perPage = 45;
+  var autoTriggeredDate = "";
+
+  function formatTime(sec) {
+    var m = Math.floor(sec / 60);
+    var s = sec % 60;
+    return (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s;
+  }
+
+  function renderMemorialPage() {
+    var box = document.getElementById("portal-memorial-names");
+    if (!box) return;
+    if (!memorialNames.length) {
+      box.innerHTML = '<div class="portal-memorial-item">Завантаження списку пам’яті...</div>';
+      return;
+    }
+    var totalPages = Math.ceil(memorialNames.length / perPage);
+    if (currentPage >= totalPages) currentPage = 0;
+    var slice = memorialNames.slice(currentPage * perPage, (currentPage + 1) * perPage);
+    box.innerHTML = slice.map(function (entry) {
+      var name = typeof entry === "string" ? entry : (entry.name || "");
+      return '<div class="portal-memorial-item">' + name + '</div>';
+    }).join("");
+  }
+
+  function loadNames(callback) {
+    if (memorialNames.length) {
+      if (callback) callback();
+      return;
+    }
+    fetch("memorial-silence/names.json")
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        memorialNames = Array.isArray(data) ? data : (data.names || []);
+        if (callback) callback();
+      })
+      .catch(function () {
+        if (callback) callback();
+      });
+  }
+
+  window.startPortalMinuteOfSilence = function () {
+    var heroSection = document.getElementById("home-hero-photo");
+    var defaultBlock = document.getElementById("portal-hero-default");
+    var boardBlock = document.getElementById("portal-memorial-board");
+    var timerEl = document.getElementById("portal-memorial-timer");
+    if (!defaultBlock || !boardBlock) return;
+
+    if (typeof showHome === "function") showHome();
+    if (heroSection) heroSection.style.display = "block";
+
+    clearInterval(countdownTimer);
+    clearInterval(pageTimer);
+
+    secondsLeft = 60;
+    currentPage = 0;
+    if (timerEl) timerEl.textContent = formatTime(secondsLeft);
+
+    defaultBlock.style.display = "none";
+    boardBlock.style.display = "block";
+
+    loadNames(function () {
+      renderMemorialPage();
+    });
+
+    pageTimer = setInterval(function () {
+      currentPage++;
+      renderMemorialPage();
+    }, 8000);
+
+    countdownTimer = setInterval(function () {
+      secondsLeft--;
+      if (timerEl) timerEl.textContent = formatTime(Math.max(0, secondsLeft));
+      if (secondsLeft <= 0) {
+        window.stopPortalMinuteOfSilence();
+      }
+    }, 1000);
+  };
+
+  window.stopPortalMinuteOfSilence = function () {
+    clearInterval(countdownTimer);
+    clearInterval(pageTimer);
+    var defaultBlock = document.getElementById("portal-hero-default");
+    var boardBlock = document.getElementById("portal-memorial-board");
+    if (boardBlock) boardBlock.style.display = "none";
+    if (defaultBlock) defaultBlock.style.display = "block";
+  };
+
+  setInterval(function () {
+    var now = new Date();
+    if (now.getHours() === 9 && now.getMinutes() === 0 && now.getSeconds() === 0) {
+      var todayKey = now.toISOString().slice(0, 10);
+      if (autoTriggeredDate !== todayKey) {
+        autoTriggeredDate = todayKey;
+        window.startPortalMinuteOfSilence();
+      }
+    }
+  }, 1000);
+
+  loadNames();
+})();
+</script>
 </body>
 </html>
