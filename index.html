@@ -1714,24 +1714,26 @@ function openServicesSection() {
     dropdown.classList.remove("hidden");
   }
 }
+window.startPortalMinuteOfSilence = async function () {
+  openServicesSection();
+  const board = document.getElementById("portal-memorial-board");
+  if (board) {
+    board.style.display = "block";
+    board.scrollIntoView({ behavior: "instant", block: "start" });
+  }
+  renderFullColumnList();
+  await loadSortedNames();
+  renderFullColumnList();
+  if (board) {
+    board.style.display = "block";
+  }
+};
 
-  window.startPortalMinuteOfSilence = async function () {
-    openServicesSection();
-    const board = document.getElementById("portal-memorial-board");
-    if (board) {
-      board.style.display = "block";
-      board.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-    renderFullColumnList();
-    await loadSortedNames();
-    renderFullColumnList();
-  };
-
-  window.stopPortalMinuteOfSilence = function () {
-    const board = document.getElementById("portal-memorial-board");
-    if (board) board.style.display = "none";
-  };
-
+window.stopPortalMinuteOfSilence = function () {
+  const board = document.getElementById("portal-memorial-board");
+  if (board) board.style.display = "none";
+};
+ 
   function getKyivTimeParts() {
     const now = new Date();
     const parts = new Intl.DateTimeFormat("en-GB", {
@@ -1761,5 +1763,35 @@ function openServicesSection() {
   checkKyivAutoStart();
 })();
 </script>
+  function bindMemorialCardClicks() {
+  const headings = Array.from(document.querySelectorAll("h3"));
+  const targetH3 = headings.find(
+    (el) => el.textContent && el.textContent.trim() === "Хвилина мовчання"
+  );
+  const card = targetH3 ? targetH3.closest(".card") : null;
+  if (!card || card.dataset.memorialBound === "1") return;
+
+  card.dataset.memorialBound = "1";
+  card.addEventListener(
+    "click",
+    function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+      if (typeof event.stopImmediatePropagation === "function") {
+        event.stopImmediatePropagation();
+      }
+      window.startPortalMinuteOfSilence();
+    },
+    true
+  );
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", bindMemorialCardClicks);
+} else {
+  bindMemorialCardClicks();
+}
+setInterval(bindMemorialCardClicks, 1000);
+  </script>
 </body>
 </html>
