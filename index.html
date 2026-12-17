@@ -1762,28 +1762,30 @@ window.stopPortalMinuteOfSilence = function () {
   setInterval(checkKyivAutoStart, 1000);
   checkKyivAutoStart();
 })();
-</script>
-document.addEventListener(
-  "click",
-  function (event) {
-    const clickedCard = event.target && event.target.closest ? event.target.closest(".card, .clickable-card") : null;
-    if (!clickedCard) return;
 
-    const text = (clickedCard.textContent || "").replace(/\s+/g, " ");
-    if (!text.includes("Хвилина мовчання")) return;
+function triggerMemorialIfCardEvent(event) {
+  const target = event.target;
+  if (!target || !target.closest) return;
 
-    event.preventDefault();
-    event.stopPropagation();
-    if (typeof event.stopImmediatePropagation === "function") {
-      event.stopImmediatePropagation();
-    }
+  const card = target.closest(".card, .clickable-card");
+  if (!card) return;
 
-    if (typeof window.startPortalMinuteOfSilence === "function") {
-      window.startPortalMinuteOfSilence();
-    }
-  },
-  true
-);
+  const text = (card.textContent || "").replace(/\s+/g, " ");
+  if (!text.includes("Хвилина мовчання")) return;
+
+  event.preventDefault();
+  event.stopPropagation();
+  if (typeof event.stopImmediatePropagation === "function") {
+    event.stopImmediatePropagation();
+  }
+
+  if (typeof window.startPortalMinuteOfSilence === "function") {
+    window.startPortalMinuteOfSilence();
+  }
+}
+
+document.addEventListener("pointerdown", triggerMemorialIfCardEvent, true);
+document.addEventListener("click", triggerMemorialIfCardEvent, true);
   </script>
 </body>
 </html>
