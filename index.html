@@ -480,20 +480,43 @@
     </div>
 
     <section id="home-hero-photo" aria-label="Рада ветеранів Голосіївського району">
-      <img src="rada-veteraniv.jpg" alt="Рада ветеранів Голосіївського району м. Києва" class="home-photo-img">
-    </section>
+  <img src="rada-veteraniv.jpg" alt="Рада ветеранів Голосіївського району м. Києва" class="home-photo-img">
+</section>
 
     <div class="container">
       <section id="services-dropdown" aria-label="Сервіси для ветеранів">
-        <div class="cards-grid">
-          <div class="card card-has-corner-icon clickable-card" onclick="toggleFormsPanel()">
-            <div>
-              <h3 id="card-forms-title">Зразки заяв</h3>
-              <p id="card-forms-desc">Заяви на допомогу, лікування, реабілітацію та звернення до установ району.</p>
-            </div>
-            <button type="button" id="card-forms-action" class="card-action" onclick="event.stopPropagation(); toggleFormsPanel()">Переглянути перелік заяв →</button>
-            <img src="forms-icon.png" alt="Зразки заяв" class="card-corner-icon">
-          </div>
+ <div id="portal-memorial-board" style="display: none; background: url('memorial-silence/marble.jpg') center/cover no-repeat; background-color: #161513; color: #f3dc9b; padding: 28px 20px; border-radius: 12px; min-height: 360px; margin-bottom: 24px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 18px;">
+      <div>
+        <div style="font-size: 22px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;">Хвилина мовчання</div>
+        <div style="font-size: 14px; opacity: 0.9;">Світла пам'ять полеглим захисникам і захисницям</div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+        <span id="portal-memorial-timer" style="font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums;">01:00</span>
+        <button type="button" id="btn-memorial-pause" onclick="toggleMemorialPause()" style="padding: 6px 12px; border-radius: 8px; border: 1px solid rgba(243, 220, 155, 0.45); background: rgba(0, 0, 0, 0.35); color: #f3dc9b; cursor: pointer;">Пауза</button>
+        <button type="button" id="btn-memorial-list" onclick="toggleMemorialFullList()" style="padding: 6px 12px; border-radius: 8px; border: 1px solid rgba(243, 220, 155, 0.45); background: rgba(0, 0, 0, 0.35); color: #f3dc9b; cursor: pointer;">Весь список</button>
+        <button type="button" onclick="stopPortalMinuteOfSilence()" style="padding: 6px 14px; border-radius: 8px; border: 1px solid rgba(243, 220, 155, 0.45); background: rgba(0, 0, 0, 0.35); color: #f3dc9b; cursor: pointer;">Закрити</button>
+      </div>
+    </div>
+    <div id="portal-memorial-names" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 6px 18px; text-align: left;"></div>
+  </div>
+       <div class="cards-grid">
+      <div class="card card-has-corner-icon clickable-card" onclick="startPortalMinuteOfSilence()" style="border: 1px solid #c9a24b; background: linear-gradient(145deg, #1d1a16 0%, #2a241b 100%); color: #f6e2a6;">
+        <div>
+          <h3 style="color: #f6e2a6;">Хвилина мовчання</h3>
+          <p style="color: #e6d39a;">Вшанування пам'яті полеглих захисників і захисниць щодня о 09:00.</p>
+        </div>
+        <button type="button" class="card-action" onclick="event.stopPropagation(); startPortalMinuteOfSilence()" style="color: #f6e2a6;">Відкрити →</button>
+      </div>
+
+      <div class="card card-has-corner-icon clickable-card" onclick="toggleFormsPanel()">
+        <div>
+          <h3 id="card-forms-title">Зразки заяв</h3>
+          <p id="card-forms-desc">Заяви на допомогу, лікування, реабілітацію та звернення до установ району.</p>
+        </div>
+        <button type="button" id="card-forms-action" class="card-action" onclick="event.stopPropagation(); toggleFormsPanel()">Переглянути перелік заяв →</button>
+        <img src="forms-icon.png" alt="Зразки заяв" class="card-corner-icon">
+      </div>
 
           <div class="card card-has-corner-icon">
             <div>
