@@ -1763,35 +1763,27 @@ window.stopPortalMinuteOfSilence = function () {
   checkKyivAutoStart();
 })();
 </script>
-  function bindMemorialCardClicks() {
-  const headings = Array.from(document.querySelectorAll("h3"));
-  const targetH3 = headings.find(
-    (el) => el.textContent && el.textContent.trim() === "Хвилина мовчання"
-  );
-  const card = targetH3 ? targetH3.closest(".card") : null;
-  if (!card || card.dataset.memorialBound === "1") return;
+document.addEventListener(
+  "click",
+  function (event) {
+    const clickedCard = event.target && event.target.closest ? event.target.closest(".card, .clickable-card") : null;
+    if (!clickedCard) return;
 
-  card.dataset.memorialBound = "1";
-  card.addEventListener(
-    "click",
-    function (event) {
-      event.preventDefault();
-      event.stopPropagation();
-      if (typeof event.stopImmediatePropagation === "function") {
-        event.stopImmediatePropagation();
-      }
+    const text = (clickedCard.textContent || "").replace(/\s+/g, " ");
+    if (!text.includes("Хвилина мовчання")) return;
+
+    event.preventDefault();
+    event.stopPropagation();
+    if (typeof event.stopImmediatePropagation === "function") {
+      event.stopImmediatePropagation();
+    }
+
+    if (typeof window.startPortalMinuteOfSilence === "function") {
       window.startPortalMinuteOfSilence();
-    },
-    true
-  );
-}
-
-if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", bindMemorialCardClicks);
-} else {
-  bindMemorialCardClicks();
-}
-setInterval(bindMemorialCardClicks, 1000);
+    }
+  },
+  true
+);
   </script>
 </body>
 </html>
