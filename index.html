@@ -1704,16 +1704,16 @@
       .join("");
   }
 
-  function openServicesSection() {
-    if (typeof openServices === "function") {
-      try { openServices(); } catch (e) {}
-    }
-    const dropdown = document.getElementById("services-dropdown");
-    if (dropdown) {
-      dropdown.style.display = "";
-      dropdown.classList.remove("hidden");
-    }
+function openServicesSection() {
+  if (typeof openServices === "function") {
+    try { openServices(); } catch (e) {}
   }
+  const dropdown = document.getElementById("services-dropdown");
+  if (dropdown) {
+    dropdown.style.display = "block";
+    dropdown.classList.remove("hidden");
+  }
+}
 
   window.startPortalMinuteOfSilence = async function () {
     openServicesSection();
