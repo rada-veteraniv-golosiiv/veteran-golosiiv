@@ -441,37 +441,66 @@
   height: auto;
   object-fit: contain;
 }
-#portal-memorial-board.memorial-fullscreen {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  width: 100vw;
-  height: 100vh;
-  max-width: none;
-  margin: 0;
-  padding: 32px 24px 64px;
-  overflow-y: auto;
-  background:
-    linear-gradient(rgba(10, 12, 11, 0.72), rgba(10, 12, 11, 0.78)),
-    url("memorial-silence/marble.jpg") center / cover no-repeat;
+/* Карточка «Хвилина мовчання» */
+.silence-card {
+  display: block;
+  position: relative;
+  text-decoration: none;
+  color: #f5f5f5;
+  background: #070708;
+  padding: 14px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-@media (min-width: 900px) {
-  #portal-memorial-board .portal-memorial-list,
-  #portal-memorial-board #portal-memorial-names {
-    column-count: 3;
-    column-gap: 32px;
-  }
 
-  #portal-memorial-board.memorial-fullscreen .portal-memorial-list,
-  #portal-memorial-board.memorial-fullscreen #portal-memorial-names {
-    column-count: 4;
-    column-gap: 40px;
-  }
+.silence-card__frame {
+  position: relative;
+  z-index: 1;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  padding: 28px 20px;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
 
-  #portal-memorial-board .portal-memorial-item {
-    break-inside: avoid;
-    page-break-inside: avoid;
-  }
+.silence-card__emblem {
+  width: 34px;
+  height: auto;
+  margin-bottom: 14px;
+  filter: brightness(0) invert(1);
+  opacity: 0.92;
+}
+
+.silence-card__kicker {
+  font-size: 11px;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  opacity: 0.88;
+  margin-bottom: 8px;
+}
+
+.silence-card__title {
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.silence-card__time {
+  margin-top: 12px;
+  font-size: 20px;
+  letter-spacing: 0.14em;
+  opacity: 0.95;
+}
+
+.silence-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.36);
 }
   </style>
 </head>
@@ -694,6 +723,14 @@
         </div>
       </section>
     </div>
+    <a class="silence-card" href="memorial-silence/index.html" aria-label="Загальнонаціональна хвилина мовчання 09:00">
+  <div class="silence-card__frame">
+    <img class="silence-card__emblem" src="emblem.jpg" alt="" />
+    <div class="silence-card__kicker">Загальнонаціональна</div>
+    <div class="silence-card__title">Хвилина<br>мовчання</div>
+    <div class="silence-card__time">09:00</div>
+  </div>
+</a>
   </main>
 
   <footer id="contacts" class="site-footer">
