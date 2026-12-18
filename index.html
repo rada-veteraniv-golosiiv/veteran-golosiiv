@@ -525,6 +525,18 @@
   object-position: center;
   display: block;
 }
+#veteranam #services-dropdown .cards-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)) !important;
+  gap: 16px !important;
+}
+
+#veteranam #services-dropdown .cards-grid > a.silence-card {
+  grid-column: auto !important;
+  grid-row: auto !important;
+  width: auto !important;
+  max-width: 100% !important;
+}
   </style>
 </head>
 <body>
