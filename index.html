@@ -441,20 +441,6 @@
   height: auto;
   object-fit: contain;
 }
-#portal-memorial-board.memorial-fullscreen {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  width: 100vw;
-  height: 100vh;
-  max-width: none;
-  margin: 0;
-  padding: 32px 24px 64px;
-  overflow-y: auto;
-  background:
-    linear-gradient(rgba(10, 12, 11, 0.72), rgba(10, 12, 11, 0.78)),
-    url("memorial-silence/marble.jpg") center / cover no-repeat;
-}
   </style>
 </head>
 <body>
@@ -494,20 +480,41 @@
     </div>
 
     <section id="home-hero-photo" aria-label="Рада ветеранів Голосіївського району">
-      <img src="rada-veteraniv.jpg" alt="Рада ветеранів Голосіївського району м. Києва" class="home-photo-img">
-    </section>
+  <img src="rada-veteraniv.jpg" alt="Рада ветеранів Голосіївського району м. Києва" class="home-photo-img">
+</section>
 
     <div class="container">
       <section id="services-dropdown" aria-label="Сервіси для ветеранів">
-        <div class="cards-grid">
-          <div class="card card-has-corner-icon clickable-card" onclick="toggleFormsPanel()">
-            <div>
-              <h3 id="card-forms-title">Зразки заяв</h3>
-              <p id="card-forms-desc">Заяви на допомогу, лікування, реабілітацію та звернення до установ району.</p>
-            </div>
-            <button type="button" id="card-forms-action" class="card-action" onclick="event.stopPropagation(); toggleFormsPanel()">Переглянути перелік заяв →</button>
-            <img src="forms-icon.png" alt="Зразки заяв" class="card-corner-icon">
-          </div>
+ <div id="portal-memorial-board" style="display: none; background: url('memorial-silence/marble.jpg') center/cover no-repeat; background-color: #161513; color: #f3dc9b; padding: 28px 20px; border-radius: 12px; min-height: 360px; margin-bottom: 24px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 18px;">
+      <div>
+        <div style="font-size: 22px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;">Хвилина мовчання</div>
+        <div style="font-size: 14px; opacity: 0.9;">Світла пам'ять полеглим захисникам і захисницям</div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+        <button type="button" onclick="stopPortalMinuteOfSilence()" style="padding: 6px 14px; border-radius: 8px; border: 1px solid rgba(243, 220, 155, 0.45); background: rgba(0, 0, 0, 0.35); color: #f3dc9b; cursor: pointer;">Закрити</button>
+      </div>
+    </div>
+    <div id="portal-memorial-names" style="display: flex; flex-direction: column; gap: 6px; text-align: left;"></div>
+  </div>
+
+       <div class="cards-grid">
+      <div class="card card-has-corner-icon clickable-card" event.preventDefault(); event.stopPropagation(); if (event.stopImmediatePropagation) event.stopImmediatePropagation(); startPortalMinuteOfSilence() style="border: 1px solid #c9a24b; background: linear-gradient(145deg, #1d1a16 0%, #2a241b 100%); color: #f6e2a6;">
+        <div>
+          <h3 style="color: #f6e2a6;">Хвилина мовчання</h3>
+          <p style="color: #e6d39a;">Вшанування пам'яті полеглих захисників і захисниць щодня о 09:00.</p>
+        </div>
+        <button type="button" class="card-action" event.preventDefault(); event.stopPropagation(); if (event.stopImmediatePropagation) event.stopImmediatePropagation(); startPortalMinuteOfSilence() style="color: #f6e2a6;">Відкрити →</button>
+      </div>
+
+      <div class="card card-has-corner-icon clickable-card" onclick="toggleFormsPanel()">
+        <div>
+          <h3 id="card-forms-title">Зразки заяв</h3>
+          <p id="card-forms-desc">Заяви на допомогу, лікування, реабілітацію та звернення до установ району.</p>
+        </div>
+        <button type="button" id="card-forms-action" class="card-action" onclick="event.stopPropagation(); toggleFormsPanel()">Переглянути перелік заяв →</button>
+        <img src="forms-icon.png" alt="Зразки заяв" class="card-corner-icon">
+      </div>
 
           <div class="card card-has-corner-icon">
             <div>
@@ -1395,37 +1402,31 @@
     if (boardBlock) boardBlock.style.display = "block";
   }
 
-  var initializedBroadcastKey = "";
-
-  function setMemorialFullscreen(enable) {
-    var boardBlock = document.getElementById("portal-memorial-board");
-    if (!boardBlock) return;
-    if (enable) {
-      boardBlock.classList.add("memorial-fullscreen");
-      boardBlock.style.display = "block";
-    } else {
-      boardBlock.classList.remove("memorial-fullscreen");
-      if (document.fullscreenElement && document.exitFullscreen) {
-        try { document.exitFullscreen(); } catch (e) {}
-      }
-    }
-  }
-
   function startTimers() {
     clearInterval(countdownTimer);
     clearInterval(pageTimer);
+
+    pageTimer = setInterval(function () {
+      if (isPaused || isFullListMode || isBroadcastActive) return;
+      currentPage++;
+      renderMemorialNames();
+    }, 8000);
+
     countdownTimer = setInterval(function () {
-      if (isPaused || isBroadcastActive) return;
-      secondsLeft = Math.max(0, secondsLeft - 1);
+      if (isPaused || isFullListMode || isBroadcastActive) return;
+      secondsLeft--;
       var timerEl = document.getElementById("portal-memorial-timer");
-      if (timerEl) timerEl.textContent = formatTime(secondsLeft);
+      if (timerEl) timerEl.textContent = formatTime(Math.max(0, secondsLeft));
+      if (secondsLeft <= 0) {
+        window.stopPortalMinuteOfSilence(true);
+      }
     }, 1000);
   }
 
   window.startPortalMinuteOfSilence = function () {
     isBroadcastActive = false;
     isPaused = false;
-    isFullListMode = true;
+    isFullListMode = false;
     secondsLeft = 60;
     currentPage = 0;
 
@@ -1433,7 +1434,6 @@
     if (timerEl) timerEl.textContent = formatTime(secondsLeft);
 
     ensureBoardVisible();
-    setMemorialFullscreen(true);
     updateControlsUI();
     loadNames(renderMemorialNames);
     startTimers();
@@ -1461,11 +1461,9 @@
       closedTodayKey = getKyivTimeParts().dateKey;
     }
     isBroadcastActive = false;
-    initializedBroadcastKey = "";
 
     var defaultBlock = document.getElementById("portal-hero-default");
     var boardBlock = document.getElementById("portal-memorial-board");
-    setMemorialFullscreen(false);
     if (boardBlock) boardBlock.style.display = "none";
     if (defaultBlock) defaultBlock.style.display = "block";
     updateControlsUI();
@@ -1477,22 +1475,18 @@
 
     if (isMinuteNow) {
       if (closedTodayKey === kyiv.dateKey) return;
+      if (isFullListMode || isPaused) return;
 
       isBroadcastActive = true;
-      isFullListMode = true;
-      secondsLeft = Math.max(0, 60 - kyiv.second);
+      secondsLeft = 60 - kyiv.second;
       currentPage = Math.floor(kyiv.second / 8);
 
       var timerEl = document.getElementById("portal-memorial-timer");
-      if (timerEl) timerEl.textContent = formatTime(secondsLeft);
+      if (timerEl) timerEl.textContent = formatTime(Math.max(0, secondsLeft));
 
-      if (initializedBroadcastKey !== kyiv.dateKey) {
-        initializedBroadcastKey = kyiv.dateKey;
-        ensureBoardVisible();
-        setMemorialFullscreen(true);
-        updateControlsUI();
-        loadNames(renderMemorialNames);
-      }
+      ensureBoardVisible();
+      updateControlsUI();
+      loadNames(renderMemorialNames);
     } else if (isBroadcastActive) {
       window.stopPortalMinuteOfSilence(true);
     }
@@ -1503,5 +1497,293 @@
   setInterval(syncKyivBroadcast, 1000);
 })();
 </script>
+  <script>
+(function () {
+  const NAMES_URL = "memorial-silence/names.json";
+  const DURATION_SEC = 60;
+
+  let allNames = [];
+  let timerInterval = null;
+  let remainingSec = DURATION_SEC;
+  let isPaused = false;
+  let isFullList = false;
+
+  function formatTimer(sec) {
+    const safe = Math.max(0, Math.floor(sec));
+    const mins = String(Math.floor(safe / 60)).padStart(2, "0");
+    const rem = String(safe % 60).padStart(2, "0");
+    return `${mins}:${rem}`;
+  }
+
+  async function ensureNamesLoaded() {
+    if (allNames.length > 0) return allNames;
+    try {
+      const res = await fetch(NAMES_URL, { cache: "no-store" });
+      if (!res.ok) throw new Error("Failed to load names.json");
+      const data = await res.json();
+      if (Array.isArray(data)) {
+        allNames = data.map((item) => (typeof item === "string" ? item : (item.name || item.fullName || ""))).filter(Boolean);
+      }
+    } catch (e) {
+      allNames = [];
+    }
+    return allNames;
+  }
+
+  function renderNames() {
+    const container = document.getElementById("portal-memorial-names");
+    if (!container) return;
+
+    if (!allNames.length) {
+      container.innerHTML = `<div style="grid-column: 1 / -1; opacity: 0.9;">Список імен завантажується...</div>`;
+      return;
+    }
+
+    const elapsed = DURATION_SEC - remainingSec;
+    const progress = Math.min(1, Math.max(0, elapsed / DURATION_SEC));
+    const visibleCount = isFullList
+      ? allNames.length
+      : Math.max(1, Math.min(allNames.length, Math.ceil(allNames.length * (progress || 0.05))));
+
+    const listToShow = allNames.slice(0, visibleCount);
+    container.innerHTML = listToShow
+      .map(
+        (name) =>
+          `<div style="padding: 3px 0; font-size: 16px; line-height: 1.35; font-weight: 600; background: linear-gradient(180deg, #fff0b8 0%, #e4be63 52%, #b6882c 100%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: 0 1px 0 rgba(255,245,200,0.22), 0 -1px 1px rgba(0,0,0,0.75);">${name}</div>`
+      )
+      .join("");
+  }
+
+  function updateControlsUI() {
+    const timerEl = document.getElementById("portal-memorial-timer");
+    const pauseBtn = document.getElementById("btn-memorial-pause");
+    const listBtn = document.getElementById("btn-memorial-list");
+    if (timerEl) timerEl.textContent = formatTimer(remainingSec);
+    if (pauseBtn) pauseBtn.textContent = isPaused ? "Продовжити" : "Пауза";
+    if (listBtn) listBtn.textContent = isFullList ? "Поетапно" : "Весь список";
+  }
+
+  function openServicesSection() {
+    if (typeof openServices === "function") {
+      try { openServices(); } catch (e) {}
+    }
+    const dropdown = document.getElementById("services-dropdown");
+    if (dropdown) {
+      dropdown.style.display = "";
+      dropdown.classList.remove("hidden");
+    }
+  }
+
+  function startTicking() {
+    clearInterval(timerInterval);
+    timerInterval = setInterval(() => {
+      if (isPaused) return;
+      remainingSec -= 1;
+      if (remainingSec <= 0) {
+        remainingSec = 0;
+        updateControlsUI();
+        renderNames();
+        clearInterval(timerInterval);
+        return;
+      }
+      updateControlsUI();
+      if (!isFullList) renderNames();
+    }, 1000);
+  }
+
+  window.startPortalMinuteOfSilence = async function (startAtSec) {
+    openServicesSection();
+    const board = document.getElementById("portal-memorial-board");
+    if (board) {
+      board.style.display = "block";
+      board.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    isPaused = false;
+    isFullList = false;
+    remainingSec = typeof startAtSec === "number" ? Math.max(1, Math.min(DURATION_SEC, startAtSec)) : DURATION_SEC;
+
+    updateControlsUI();
+    renderNames();
+    await ensureNamesLoaded();
+    renderNames();
+    startTicking();
+  };
+
+  window.toggleMemorialPause = function () {
+    isPaused = !isPaused;
+    updateControlsUI();
+  };
+
+  window.toggleMemorialFullList = async function () {
+    await ensureNamesLoaded();
+    isFullList = !isFullList;
+    updateControlsUI();
+    renderNames();
+  };
+
+  window.stopPortalMinuteOfSilence = function () {
+    clearInterval(timerInterval);
+    isPaused = false;
+    isFullList = false;
+    const board = document.getElementById("portal-memorial-board");
+    if (board) board.style.display = "none";
+  };
+
+  function getKyivTimeParts() {
+    const now = new Date();
+    const parts = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Europe/Kyiv",
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hour12: false
+    }).formatToParts(now);
+    const map = {};
+    for (const p of parts) {
+      if (p.type !== "literal") map[p.type] = Number(p.value);
+    }
+    return map;
+  }
+
+  let triggeredTodayKey = "";
+  function checkKyivAutoStart() {
+    const t = getKyivTimeParts();
+    const now = new Date();
+    const dateKey = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Kyiv" }).format(now);
+    if (t.hour === 9 && t.minute === 0 && triggeredTodayKey !== dateKey) {
+      triggeredTodayKey = dateKey;
+      const secLeft = Math.max(1, 60 - t.second);
+      window.startPortalMinuteOfSilence(secLeft);
+    }
+  }
+
+  setInterval(checkKyivAutoStart, 1000);
+  checkKyivAutoStart();
+})();
+</script>
+  <script>
+(function () {
+  const NAMES_URL = "memorial-silence/names.json";
+  let sortedNames = [];
+
+  async function loadSortedNames() {
+    if (sortedNames.length > 0) return sortedNames;
+    try {
+      const res = await fetch(NAMES_URL, { cache: "no-store" });
+      if (!res.ok) throw new Error("Failed to load names.json");
+      const data = await res.json();
+      const raw = Array.isArray(data)
+        ? data.map((item) => (typeof item === "string" ? item : (item && (item.name || item.fullName) ? (item.name || item.fullName) : "")))
+        : [];
+
+      sortedNames = raw
+        .map((s) => String(s).trim())
+        .filter((s) => s && !/^прізвище\s+ім'?я\s+по\s+батькові$/i.test(s))
+        .sort((a, b) => a.localeCompare(b, "uk", { sensitivity: "base" }));
+    } catch (e) {
+      sortedNames = [];
+    }
+    return sortedNames;
+  }
+
+  function renderFullColumnList() {
+    const container = document.getElementById("portal-memorial-names");
+    if (!container) return;
+
+    if (!sortedNames.length) {
+      container.innerHTML = `<div style="opacity: 0.9;">Список імен завантажується...</div>`;
+      return;
+    }
+
+    container.innerHTML = sortedNames
+      .map(
+        (name) =>
+          `<div style="padding: 3px 0; font-size: 16px; line-height: 1.35; font-weight: 600; background: linear-gradient(180deg, #fff0b8 0%, #e4be63 52%, #b6882c 100%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: 0 1px 0 rgba(255,245,200,0.22), 0 -1px 1px rgba(0,0,0,0.75);">${name}</div>`
+      )
+      .join("");
+  }
+
+function openServicesSection() {
+  if (typeof openServices === "function") {
+    try { openServices(); } catch (e) {}
+  }
+  const dropdown = document.getElementById("services-dropdown");
+  if (dropdown) {
+    dropdown.style.display = "block";
+    dropdown.classList.remove("hidden");
+  }
+}
+window.startPortalMinuteOfSilence = async function () {
+  openServicesSection();
+  const board = document.getElementById("portal-memorial-board");
+  if (board) {
+    board.style.display = "block";
+    board.scrollIntoView({ behavior: "instant", block: "start" });
+  }
+  renderFullColumnList();
+  await loadSortedNames();
+  renderFullColumnList();
+  if (board) {
+    board.style.display = "block";
+  }
+};
+
+window.stopPortalMinuteOfSilence = function () {
+  const board = document.getElementById("portal-memorial-board");
+  if (board) board.style.display = "none";
+};
+ 
+  function getKyivTimeParts() {
+    const now = new Date();
+    const parts = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Europe/Kyiv",
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: false
+    }).formatToParts(now);
+    const map = {};
+    for (const p of parts) {
+      if (p.type !== "literal") map[p.type] = Number(p.value);
+    }
+    return map;
+  }
+
+  let triggeredTodayKey = "";
+  function checkKyivAutoStart() {
+    const t = getKyivTimeParts();
+    const dateKey = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Kyiv" }).format(new Date());
+    if (t.hour === 9 && t.minute === 0 && triggeredTodayKey !== dateKey) {
+      triggeredTodayKey = dateKey;
+      window.startPortalMinuteOfSilence();
+    }
+  }
+
+  setInterval(checkKyivAutoStart, 1000);
+  checkKyivAutoStart();
+})();
+</script>
+document.addEventListener(
+  "click",
+  function (event) {
+    const clickedCard = event.target && event.target.closest ? event.target.closest(".card, .clickable-card") : null;
+    if (!clickedCard) return;
+
+    const text = (clickedCard.textContent || "").replace(/\s+/g, " ");
+    if (!text.includes("Хвилина мовчання")) return;
+
+    event.preventDefault();
+    event.stopPropagation();
+    if (typeof event.stopImmediatePropagation === "function") {
+      event.stopImmediatePropagation();
+    }
+
+    if (typeof window.startPortalMinuteOfSilence === "function") {
+      window.startPortalMinuteOfSilence();
+    }
+  },
+  true
+);
+  </script>
 </body>
 </html>
