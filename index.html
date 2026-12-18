@@ -495,6 +495,35 @@
   font-weight: 700;
   letter-spacing: 0.06em;
 }
+#services-dropdown .cards-grid > .silence-card,
+.cards-grid > a.card.silence-card {
+  grid-column: 1 / -1;
+  width: auto !important;
+  max-width: none !important;
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
+  #services-dropdown .cards-grid > .silence-card,
+  .cards-grid > a.card.silence-card {
+    grid-column: auto !important;
+  }
+}
+
+.silence-card .silence-card__frame {
+  padding: 0;
+  background: #0d0f12;
+  overflow: hidden;
+  max-height: 96px;
+}
+
+.silence-card .mva-banner-img {
+  width: 100%;
+  height: 96px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
   </style>
 </head>
 <body>
