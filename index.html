@@ -472,7 +472,24 @@
   height: 24px;
   object-fit: contain;
 }
+.cards-grid > .silence-card {
+  grid-column: span 1 !important;
+  width: 100% !important;
+  min-width: 0;
+}
 
+.silence-card__frame {
+  padding: 0;
+  background: #0d0f12;
+  overflow: hidden;
+}
+
+.silence-card__frame .mva-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 .silence-card__kicker {
   font-size: 13px;
   font-weight: 700;
@@ -621,9 +638,8 @@
     <p>Загальнонаціональна хвилина мовчання о 09:00 та сторінка пам’яті.</p>
   </div>
   <div class="mva-banner-box silence-card__frame">
-    <img class="silence-card__emblem" src="emblem.jpg" alt="" />
-    <span class="silence-card__kicker">09:00</span>
-  </div>
+  <img src="khvylyna-movchannya.jpg" alt="Загальнонаціональна хвилина мовчання 09:00" class="mva-banner-img">
+</div>
 </a>
 <div id="deputies-panel" aria-label="Депутати Голосіївського району" style="display: none;">
           <div class="diya-subwindows-header">
