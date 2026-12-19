@@ -434,6 +434,101 @@
   height: auto;
   object-fit: contain;
 }
+.cards-grid > a.silence-card {
+  grid-column: auto !important;
+  width: auto !important;
+  max-width: none !important;
+  min-height: 100%;
+  margin: 0;
+  background: #fff !important;
+  color: #111 !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-decoration: none;
+}
+
+.silence-card__frame {
+  background: #0d0f12;
+  color: #f5f5f5;
+  border-radius: 8px;
+  padding: 12px;
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.silence-card__emblem {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+.cards-grid > .silence-card {
+  grid-column: span 1 !important;
+  width: 100% !important;
+  min-width: 0;
+}
+
+.silence-card__frame {
+  padding: 0;
+  background: #0d0f12;
+  overflow: hidden;
+}
+
+.silence-card__frame .mva-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.silence-card__kicker {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+#services-dropdown .cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+#services-dropdown .cards-grid > .silence-card,
+.cards-grid > a.card.silence-card {
+  grid-column: auto !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0;
+}
+
+.silence-card .silence-card__frame {
+  padding: 0;
+  background: #0d0f12;
+  overflow: hidden;
+  height: 84px;
+  max-height: 84px;
+}
+
+.silence-card .mva-banner-img {
+  width: 100%;
+  height: 84px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+#veteranam #services-dropdown .cards-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)) !important;
+  gap: 16px !important;
+}
+
+#veteranam #services-dropdown .cards-grid > a.silence-card {
+  grid-column: auto !important;
+  grid-row: auto !important;
+  width: auto !important;
+  max-width: 100% !important;
+}
   </style>
 </head>
 <body>
@@ -558,8 +653,52 @@
             </div>
             <a id="mva-card-link" href="https://www.mva.gov.ua/" target="_blank" rel="noopener" class="card-action" onclick="event.stopPropagation()">Відкрити сайт Мінветеранів →</a>
           </div>
+          <div id="defender-service-card" class="card clickable-card" onclick="window.open('https://portal.kyiv.digital/category/defender', '_blank', 'noopener')">
+            <div>
+              <h3 id="defender-card-title">Електронний кабінет Захисників</h3>
+              <p id="defender-card-text">Віртуальний місток для комунікації Захисників та їхніх родин із муніципальними установами та сервісами Києва.</p>
+            </div>
+            <div class="mva-banner-box" style="background: #0066ff;">
+              <img src="defender-banner.png" alt="Електронний кабінет Захисників" class="mva-banner-img">
+            </div>
+            <a id="defender-card-link" href="https://portal.kyiv.digital/category/defender" target="_blank" rel="noopener" class="card-action" onclick="event.stopPropagation()">Відкрити кабінет Захисників →</a>
+          </div>
         </div>
-
+        <a class="card clickable-card silence-card" href="memorial-silence/index.html" aria-label="Загальнонаціональна хвилина мовчання 09:00">
+  <div>
+    <h3>Хвилина мовчання</h3>
+    <p>Загальнонаціональна хвилина мовчання о 09:00 та сторінка пам’яті.</p>
+  </div>
+  <div class="mva-banner-box silence-card__frame">
+    <img src="khvylyna-movchannya.jpg" alt="Загальнонаціональна хвилина мовчання 09:00" class="mva-banner-img">
+  </div>
+</a>
+<a class="card clickable-card silence-card" href="memorial-silence/index.html" aria-label="Хвилина мовчання — додаткова картка">
+  <div>
+    <h3>Хвилина мовчання (09:00)</h3>
+    <p>Додаткова картка пам’яті та нагадування о 09:00.</p>
+  </div>
+  <div class="mva-banner-box silence-card__frame">
+    <img src="khvylyna-movchannya-2.jpg" alt="Хвилина мовчання 09:00" class="mva-banner-img">
+  </div>
+</a>
+<div id="deputies-panel" aria-label="Депутати Голосіївського району" style="display: none;">
+          <div class="diya-subwindows-header">
+            <h2 id="deputies-panel-title" class="diya-subwindows-title">Депутати Голосіївського району</h2>
+            <button type="button" id="deputies-close-btn" class="diya-close" onclick="closeDeputiesPanel()">Згорнути</button>
+          </div>
+          <ul class="forms-list">
+            <li class="forms-item">
+              <div>
+                <span id="deputy-item-1-title" class="forms-item-title">Депутати Київської міської ради IX скликання та перелік громадських приймалень</span>
+                <p id="deputy-item-1-desc" style="margin: 6px 0 0; font-size: 14px; color: #3d4a3a;">Громадська приймальня: 03028, м. Київ, вул. Велика Китайська, 6, тел. (044) 221-64-45.</p>
+              </div>
+              <div class="forms-item-actions">
+                <a id="deputy-source-link" href="https://golos.kyivcity.gov.ua/pro-raion/deputaty" target="_blank" rel="noopener" class="pdf-link-btn">Повний список на порталі РДА →</a>
+              </div>
+            </li>
+          </ul>
+        </div>
         <div id="forms-panel" aria-label="Зразки заяв">
           <div class="diya-subwindows-header">
             <h2 id="forms-panel-title" class="diya-subwindows-title">Зразки заяв</h2>
