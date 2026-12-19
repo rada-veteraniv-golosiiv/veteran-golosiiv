@@ -23,7 +23,7 @@
       line-height: 1.4;
       display: flex;
       flex-direction: column;
-   }
+    }
     .container {
       max-width: 1280px;
       margin: 0 auto;
@@ -111,7 +111,6 @@
       color: #181a17;
       border-color: #ffffff;
     }
-    
     .a11y-divider {
       width: 1px;
       height: 20px;
@@ -379,13 +378,7 @@
       background: #ecefe8; color: #1f2419; border: 1px solid #c6cdb9; border-radius: 6px;
       padding: 5px 11px; cursor: pointer; font-weight: 600; font-size: 0.82rem;
     }
-    #diya-step-desc {
-  margin: 0 0 12px;
-  white-space: pre-line;
-  text-align: left;
-  color: #363d2e;
-  font-size: 0.88rem;
-}
+    #diya-step-desc { margin: 0 0 12px; color: #363d2e; font-size: 0.88rem; }
     .diya-step img { max-width: 100%; max-height: 350px; border-radius: 8px; border: 1px solid #d5dacd; }
     .diya-controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin-top: 12px; }
     .diya-controls button {
@@ -441,37 +434,221 @@
   height: auto;
   object-fit: contain;
 }
-#portal-memorial-board.memorial-fullscreen {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  width: 100vw;
-  height: 100vh;
-  max-width: none;
+.cards-grid > a.silence-card {
+  grid-column: auto !important;
+  width: auto !important;
+  max-width: none !important;
+  min-height: 100%;
   margin: 0;
-  padding: 32px 24px 64px;
-  overflow-y: auto;
-  background:
-    linear-gradient(rgba(10, 12, 11, 0.72), rgba(10, 12, 11, 0.78)),
-    url("memorial-silence/marble.jpg") center / cover no-repeat;
+  background: #fff !important;
+  color: #111 !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-decoration: none;
 }
-@media (min-width: 900px) {
-  #portal-memorial-board .portal-memorial-list,
-  #portal-memorial-board #portal-memorial-names {
-    column-count: 3;
-    column-gap: 32px;
-  }
 
-  #portal-memorial-board.memorial-fullscreen .portal-memorial-list,
-  #portal-memorial-board.memorial-fullscreen #portal-memorial-names {
-    column-count: 4;
-    column-gap: 40px;
-  }
+.silence-card__frame {
+  background: #0d0f12;
+  color: #f5f5f5;
+  border-radius: 8px;
+  padding: 12px;
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
 
-  #portal-memorial-board .portal-memorial-item {
-    break-inside: avoid;
-    page-break-inside: avoid;
-  }
+.silence-card__emblem {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+.cards-grid > .silence-card {
+  grid-column: span 1 !important;
+  width: 100% !important;
+  min-width: 0;
+}
+
+.silence-card__frame {
+  padding: 0;
+  background: #0d0f12;
+  overflow: hidden;
+}
+
+.silence-card__frame .mva-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.silence-card__kicker {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+#services-dropdown .cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+#services-dropdown .cards-grid > .silence-card,
+.cards-grid > a.card.silence-card {
+  grid-column: auto !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0;
+}
+
+.silence-card .silence-card__frame {
+  padding: 0;
+  background: #0d0f12;
+  overflow: hidden;
+  height: 84px;
+  max-height: 84px;
+}
+
+.silence-card .mva-banner-img {
+  width: 100%;
+  height: 84px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+#veteranam #services-dropdown .cards-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)) !important;
+  gap: 16px !important;
+}
+
+#veteranam #services-dropdown .cards-grid > a.silence-card {
+  grid-column: auto !important;
+  grid-row: auto !important;
+  width: auto !important;
+  max-width: 100% !important;
+}
+.memorial-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #f5f7f5;
+  border: 1px solid #d6ddd6;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-top: 0;
+  box-sizing: border-box;
+}
+
+.memorial-card__title {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #162218;
+}
+
+.memorial-card__desc {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: #3f4d42;
+}
+
+.memorial-card__banner {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0d0f0e;
+}
+
+.memorial-card__banner img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.memorial-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 12px;
+  font-size: 13px;
+}
+
+.memorial-card__link {
+  font-weight: 600;
+  color: #1f4d2b;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+
+
+.memorial-card__link:hover {
+  text-decoration: underline;
+}
+
+.cards-grid > .memorial-card,
+#veteranam #services-dropdown .cards-grid > .memorial-card {
+  grid-column: span 1 / span 1 !important;
+  grid-row: auto !important;
+  min-width: 0 !important;
+  width: auto !important;
+  max-width: 100% !important;
+  margin-top: 0 !important;
+  padding: 14px 16px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  box-sizing: border-box !important;
+}
+
+.memorial-card__banner {
+  height: 96px !important;
+  margin-top: 8px !important;
+  overflow: hidden !important;
+  border-radius: 10px !important;
+  background: #ed0f0e;
+}
+
+.memorial-card__banner img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: cover !important;
+  object-position: center !important;
+}
+#services-dropdown > a.card.clickable-card.memorial-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+#services-dropdown > a.card.clickable-card.memorial-card .memorial-card__banner {
+  height: 96px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #ed0f0e;
+}
+
+#services-dropdown > a.card.clickable-card.memorial-card .memorial-card__banner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+
 }
   </style>
 </head>
@@ -560,12 +737,11 @@
             <img src="benefits-icon.png" alt="Пільги ветеранам" class="card-corner-icon">
           </div>
 
-          <div id="deputy-card" class="card card-has-corner-icon clickable-card" onclick="openDeputiesPanel()">
+          <div class="card card-has-corner-icon">
             <div>
               <h3 id="card-deputy-title">Депутати Голосіївського району</h3>
               <p id="card-deputy-desc">Контакти депутатів, графік прийому та подання звернень.</p>
             </div>
-            <span id="card-deputy-action" class="card-action">Переглянути контакти →</span>
             <img src="deputy-icon.png" alt="Депутати Голосіївського району" class="card-corner-icon">
           </div>
 
@@ -593,7 +769,6 @@
               <h3 id="mva-card-title">Міністерство у справах ветеранів України</h3>
               <p id="mva-card-text">Офіційні новини, державні програми підтримки та інформація на порталі mva.gov.ua.</p>
             </div>
-            
             <div class="mva-banner-box">
               <img src="mva-logo.png" alt="Міністерство у справах ветеранів України" class="mva-banner-img">
             </div>
@@ -608,17 +783,23 @@
               <img src="defender-banner.png" alt="Електронний кабінет Захисників" class="mva-banner-img">
             </div>
             <a id="defender-card-link" href="https://portal.kyiv.digital/category/defender" target="_blank" rel="noopener" class="card-action" onclick="event.stopPropagation()">Відкрити кабінет Захисників →</a>
+             
           </div>
-        </div>
-        <a class="card clickable-card silence-card" href="memorial-silence/index.html" aria-label="Загальнонаціональна хвилина мовчання 09:00">
+          <a class="card clickable-card memorial-card" href="./memorial-silence/index.html" aria-label="Хвилина мовчання">
   <div>
     <h3>Хвилина мовчання</h3>
     <p>Загальнонаціональна хвилина мовчання о 09:00 та сторінка пам’яті.</p>
   </div>
-  <div class="mva-banner-box silence-card__frame">
-    <img src="khvylyna-movchannya.jpg" alt="Загальнонаціональна хвилина мовчання 09:00" class="mva-banner-img">
+  <div class="memorial-card__banner">
+  <img src="./khvylyna-movchannya-2.jpg" alt="Хвилина мовчання — 09:00">
+  </div>
+  <div class="memorial-card__footer">
+    <span>Щодня о 09:00</span>
+    <span class="memorial-card__link">Відкрити →</span>
   </div>
 </a>
+        </div>
+      
 <div id="deputies-panel" aria-label="Депутати Голосіївського району" style="display: none;">
           <div class="diya-subwindows-header">
             <h2 id="deputies-panel-title" class="diya-subwindows-title">Депутати Голосіївського району</h2>
@@ -663,16 +844,7 @@
               <span id="form-item-4" class="forms-item-title">Звернення до установ Голосіївського району</span>
               <span class="forms-item-soon soon-label">зразок готується</span>
             </li>
-            
-        <!-- НОВЫЙ ПУНКТ ПОМОЩНИКА -->
-        <li class="forms-item">
-          <span id="form-item-5" class="forms-item-title">Помічник складання заяв і звернень</span>
-          <div class="forms-item-actions">
-            <a href="ai-doc-helper/index.html" target="_blank" rel="noopener" class="pdf-link-btn">Відкрити помічник</a>
-          </div>
-        </li>
-      </ul>
-         
+          </ul>
         </div>
 
         <div id="diya-subwindows" aria-label="Документи та витяги в Дії">
@@ -762,11 +934,6 @@
         benefitsTitle: "Пільги ветеранам",
         benefitsDesc: "Соціальні гарантії, компенсації та передбачені законом пільги.",
         deputyTitle: "Депутати Голосіївського району",
-        deputyAction: "Переглянути контакти →",
-        deputiesPanelTitle: "Депутати Голосіївського району",
-        deputyItem1Title: "Депутати Київської міської ради IX скликання та перелік громадських приймалень",
-        deputyItem1Desc: "Громадська приймальня: 03028, м. Київ, вул. Велика Китайська, 6, тел. (044) 221-64-45.",
-        deputySourceLink: "Повний список на порталі РДА →",
         deputyDesc: "Контакти депутатів, графік прийому та подання звернень.",
         lawTitle: "Юридична допомога",
         lawDesc: "Безоплатні юридичні консультації та правова підтримка.",
@@ -776,10 +943,6 @@
         mvaTitle: "Міністерство у справах ветеранів України",
         mvaText: "Офіційні новини, державні програми підтримки та інформація на порталі mva.gov.ua.",
         mvaLink: "Відкрити сайт Мінветеранів →",
-        defenderTitle: "Електронний кабінет Захисників",
-        defenderText: "Віртуальний місток для комунікації Захисників та їхніх родин із муніципальними установами та сервісами Києва.",
-        defenderLink: "Відкрити кабінет Захисників →",
-        
         formsPanelTitle: "Зразки заяв",
         collapseBtn: "Згорнути",
         closeBtn: "Закрити",
@@ -820,11 +983,6 @@
         benefitsTitle: "Veteran Benefits",
         benefitsDesc: "Social guarantees, compensations, and statutory benefits.",
         deputyTitle: "Holosiivskyi District Deputies",
-        deputyAction: "View contacts →",
-        deputiesPanelTitle: "Holosiivskyi District Deputies",
-        deputyItem1Title: "Kyiv City Council Deputies (9th convocation) & Public Receptions",
-        deputyItem1Desc: "Public reception: 03028, Kyiv, Velyka Kytaiivska St, 6, tel. (044) 221-64-45.",
-        deputySourceLink: "Full list on RDA portal →",
         deputyDesc: "Deputy contacts, reception hours, and submitting requests.",
         lawTitle: "Legal Aid",
         lawDesc: "Free legal consultations and legal support.",
@@ -834,9 +992,6 @@
         mvaTitle: "Ministry for Veterans Affairs of Ukraine",
         mvaText: "Official news, state support programs, and information on mva.gov.ua.",
         mvaLink: "Open MVA website →",
-        defenderTitle: "Defenders Electronic Cabinet",
-        defenderText: "Virtual hub connecting Defenders and their families with Kyiv municipal institutions and services.",
-        defenderLink: "Open Defenders Cabinet →",
         formsPanelTitle: "Application Templates",
         collapseBtn: "Collapse",
         closeBtn: "Close",
@@ -861,7 +1016,7 @@
       }
     };
 
-   var diyaDocuments = [
+    var diyaDocuments = [
       {
         id: "residence-extract",
         title: { uk: "Витяг про місце проживання", en: "Residence Registration Extract" },
@@ -890,69 +1045,12 @@
         title: { uk: "Витяг про несудимість", en: "Criminal Record Extract" },
         subtitle: { uk: "Інструкція отримання у застосунку «Дія»", en: "Diia app guide" },
         steps: [
-          { img: "ok5-step1.jpg", title: { uk: "Крок 1", en: "Step 1" }, desc: { uk: "Відкрийте застосунок «Дія» та перейдіть до розділу «Сервіси».", en: "Open the Diia app and go to Services." } },
-          { img: "ok5-step2.jpg", title: { uk: "Крок 2", en: "Step 2" }, desc: { uk: "У меню «Сервіси» натисніть «Довідки та витяги».", en: "In Services, tap Certificates and extracts." } },
-          { img: "nesudymist-step3.jpg", title: { uk: "Крок 3", en: "Step 3" }, desc: { uk: "У розділі «Довідки та витяги» оберіть «Витяг про несудимість» та натисніть «Замовити витяг».", en: "Select Criminal record extract and tap Order extract." } }
-        ]
-      },
-      {
-        
-        id: "diia-signature",
-        title: { uk: "Дія.Підпис", en: "Diia.Signature" },
-        subtitle: { uk: "Інструкція оформлення у застосунку «Дія» (6 кроків)", en: "Diia app guide (6 steps)" },
-        steps: [
-          {
-            img: "diya-pidpys-1.jpg",
-            title: { uk: "Крок 1 з 6", en: "Step 1 of 6" },
-            desc: {
-              uk: "Відкрийте застосунок «Дія» та натисніть на розділ «Меню» у правому нижньому куті екрану.",
-              en: "Open the Diia app and tap the Menu section in the bottom right corner of the screen."
-            }
-          },
-          {
-            img: "diya-pidpys-2.jpg",
-            title: { uk: "Крок 2 з 6", en: "Step 2 of 6" },
-            desc: {
-              uk: "У розділі «Меню» натисніть на пункт «Дія.Підпис».",
-              en: "In the Menu section, tap Diia.Signature."
-            }
-          },
-          {
-            img: "diya-pidpys-3.jpg",
-            title: { uk: "Крок 3 з 6", en: "Step 3 of 6" },
-            desc: {
-              uk: "Ознайомтесь з умовами та кроками активації (документ, NFC, фотоідентифікація та код) і натисніть кнопку «Активувати підпис».",
-              en: "Review the terms and activation steps (document, NFC, photo verification, and code) and tap Activate Signature."
-            }
-          },
-          {
-            img: "diya-pidpys-4.jpg",
-            title: { uk: "Крок 4 з 6", en: "Step 4 of 6" },
-            desc: {
-              uk: "На смартфоні появиться камера — потрібно наклонити голову вліво і вправо, щоб зробити відеоверифікацію.",
-              en: "The smartphone camera will open — tilt your head left and right for video verification."
-            }
-          },
-          {
-            img: "diya-pidpys-5.jpg",
-            title: { uk: "Крок 5 з 6", en: "Step 5 of 6" },
-            desc: {
-              uk: "Придумайте код із 5 цифр — його потрібно вводити кожного разу при підписанні документів.",
-              en: "Create a 5-digit code — you will enter it every time you sign documents."
-            }
-          },
-          {
-            img: "diya-pidpys-6.jpg",
-            title: { uk: "Крок 6 з 6", en: "Step 6 of 6" },
-            desc: {
-              uk: "Кваліфікований електронний ключ активовано — в будь-який момент функцію можна відключити.",
-              en: "Your Qualified Electronic Signature is activated — you can disable it at any time."
-            }
-          }
+          { img: "ok5-step1.jpg", title: { uk: "Крок 1", en: "Step 1" }, desc: { uk: "Відкрийте застосунок «Дія» та перейдіть до розділу «Сервіси» у нижньому меню.", en: "Open Diia and go to Services in the bottom menu." } },
+          { img: "ok5-step2.jpg", title: { uk: "Крок 2", en: "Step 2" }, desc: { uk: "У меню «Сервіси» натисніть «Довідки та витяги».", en: "Tap Certificates & Extracts in Services." } },
+          { img: "nesudymist-step3.jpg", title: { uk: "Крок 3", en: "Step 3" }, desc: { uk: "У розділі «Довідки та витяги» оберіть «Витяг про несудимість».", en: "Select Criminal Record Extract." } }
         ]
       }
     ];
-     
 
     function saveServicesState(isOpen) {
       try { localStorage.setItem("veteranServicesOpen", isOpen ? "1" : "0"); } catch (e) {}
@@ -1016,12 +1114,6 @@
         "card-benefits-desc": t.benefitsDesc,
         "card-deputy-title": t.deputyTitle,
         "card-deputy-desc": t.deputyDesc,
-        "card-deputy-action": t.deputyAction,
-        "deputies-panel-title": t.deputiesPanelTitle,
-        "deputies-close-btn": t.collapseBtn,
-        "deputy-item-1-title": t.deputyItem1Title,
-        "deputy-item-1-desc": t.deputyItem1Desc,
-        "deputy-source-link": t.deputySourceLink,
         "card-law-title": t.lawTitle,
         "card-law-desc": t.lawDesc,
         "kp-card-title": t.kpTitle,
@@ -1030,9 +1122,6 @@
         "mva-card-title": t.mvaTitle,
         "mva-card-text": t.mvaText,
         "mva-card-link": t.mvaLink,
-        "defender-card-title": t.defenderTitle,
-        "defender-card-text": t.defenderText,
-        "defender-card-link": t.defenderLink,
         "forms-panel-title": t.formsPanelTitle,
         "forms-close-btn": t.collapseBtn,
         "form-item-1": t.form1,
@@ -1305,230 +1394,6 @@
 
     loadNewsFromJson();
     loadKpFromJson();
-    function openDeputiesPanel() {
-        var panel = document.getElementById("deputies-panel");
-        if (!panel) return;
-        panel.style.display = "block";
-        panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
-      }
-
-      function closeDeputiesPanel() {
-        var panel = document.getElementById("deputies-panel");
-        if (!panel) return;
-        panel.style.display = "none";
-      }
   </script>
-  <script>
-(function () {
-  var memorialNames = [];
-  var countdownTimer = null;
-  var pageTimer = null;
-  var secondsLeft = 60;
-  var currentPage = 0;
-  var perPage = 45;
-  var isPaused = false;
-  var isFullListMode = false;
-  var isBroadcastActive = false;
-  var closedTodayKey = "";
-
-  function getKyivTimeParts() {
-    var now = new Date();
-    var parts = new Intl.DateTimeFormat("en-GB", {
-      timeZone: "Europe/Kyiv",
-      year: "numeric",
-      month: "2-digit",
-      day: "2-digit",
-      hour: "2-digit",
-      minute: "2-digit",
-      second: "2-digit",
-      hour12: false
-    }).formatToParts(now);
-
-    var map = {};
-    parts.forEach(function (p) {
-      if (p.type !== "literal") map[p.type] = p.value;
-    });
-
-    return {
-      dateKey: map.year + "-" + map.month + "-" + map.day,
-      hour: parseInt(map.hour, 10),
-      minute: parseInt(map.minute, 10),
-      second: parseInt(map.second, 10)
-    };
-  }
-
-  function formatTime(sec) {
-    var m = Math.floor(sec / 60);
-    var s = sec % 60;
-    return (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s;
-  }
-
-  function updateControlsUI() {
-    var pauseBtn = document.getElementById("btn-memorial-pause");
-    var listBtn = document.getElementById("btn-memorial-list");
-    if (pauseBtn) {
-      pauseBtn.textContent = isPaused ? "Продовжити" : "Пауза";
-      pauseBtn.style.display = isFullListMode ? "none" : "inline-block";
-    }
-    if (listBtn) {
-      listBtn.textContent = isFullListMode ? "Сторінки (60 с)" : "Весь список";
-    }
-  }
-
-  function renderMemorialNames() {
-    var box = document.getElementById("portal-memorial-names");
-    if (!box) return;
-    if (!memorialNames.length) {
-      box.innerHTML = '<div class="portal-memorial-item">Завантаження списку пам’яті...</div>';
-      return;
-    }
-
-    var listToRender = memorialNames;
-    if (!isFullListMode) {
-      var totalPages = Math.ceil(memorialNames.length / perPage);
-      if (currentPage >= totalPages) currentPage = 0;
-      listToRender = memorialNames.slice(currentPage * perPage, (currentPage + 1) * perPage);
-    }
-
-    box.innerHTML = listToRender.map(function (entry) {
-      var name = typeof entry === "string" ? entry : (entry.name || "");
-      return '<div class="portal-memorial-item">' + name + '</div>';
-    }).join("");
-  }
-
-  function loadNames(callback) {
-    if (memorialNames.length) {
-      if (callback) callback();
-      return;
-    }
-    fetch("memorial-silence/names.json")
-      .then(function (r) { return r.json(); })
-      .then(function (data) {
-        memorialNames = Array.isArray(data) ? data : (data.names || []);
-        if (callback) callback();
-      })
-      .catch(function () {
-        if (callback) callback();
-      });
-  }
-
-  function ensureBoardVisible() {
-    var heroSection = document.getElementById("home-hero-photo");
-    var defaultBlock = document.getElementById("portal-hero-default");
-    var boardBlock = document.getElementById("portal-memorial-board");
-    if (typeof showHome === "function") showHome();
-    if (heroSection) heroSection.style.display = "block";
-    if (defaultBlock) defaultBlock.style.display = "none";
-    if (boardBlock) boardBlock.style.display = "block";
-  }
-
-  var initializedBroadcastKey = "";
-
-  function setMemorialFullscreen(enable) {
-    var boardBlock = document.getElementById("portal-memorial-board");
-    if (!boardBlock) return;
-    if (enable) {
-      boardBlock.classList.add("memorial-fullscreen");
-      boardBlock.style.display = "block";
-    } else {
-      boardBlock.classList.remove("memorial-fullscreen");
-      if (document.fullscreenElement && document.exitFullscreen) {
-        try { document.exitFullscreen(); } catch (e) {}
-      }
-    }
-  }
-
-  function startTimers() {
-    clearInterval(countdownTimer);
-    clearInterval(pageTimer);
-    countdownTimer = setInterval(function () {
-      if (isPaused || isBroadcastActive) return;
-      secondsLeft = Math.max(0, secondsLeft - 1);
-      var timerEl = document.getElementById("portal-memorial-timer");
-      if (timerEl) timerEl.textContent = formatTime(secondsLeft);
-    }, 1000);
-  }
-
-  window.startPortalMinuteOfSilence = function () {
-    isBroadcastActive = false;
-    isPaused = false;
-    isFullListMode = true;
-    secondsLeft = 60;
-    currentPage = 0;
-
-    var timerEl = document.getElementById("portal-memorial-timer");
-    if (timerEl) timerEl.textContent = formatTime(secondsLeft);
-
-    ensureBoardVisible();
-    setMemorialFullscreen(true);
-    updateControlsUI();
-    loadNames(renderMemorialNames);
-    startTimers();
-  };
-
-  window.toggleMemorialPause = function () {
-    isPaused = !isPaused;
-    updateControlsUI();
-  };
-
-  window.toggleMemorialFullList = function () {
-    isFullListMode = !isFullListMode;
-    isPaused = false;
-    updateControlsUI();
-    loadNames(renderMemorialNames);
-  };
-
-  window.stopPortalMinuteOfSilence = function (autoFinish) {
-    clearInterval(countdownTimer);
-    clearInterval(pageTimer);
-    isPaused = false;
-    isFullListMode = false;
-
-    if (!autoFinish && isBroadcastActive) {
-      closedTodayKey = getKyivTimeParts().dateKey;
-    }
-    isBroadcastActive = false;
-    initializedBroadcastKey = "";
-
-    var defaultBlock = document.getElementById("portal-hero-default");
-    var boardBlock = document.getElementById("portal-memorial-board");
-    setMemorialFullscreen(false);
-    if (boardBlock) boardBlock.style.display = "none";
-   if (defaultBlock) defaultBlock.style.display = "";
-    updateControlsUI();
-  };
-
-  function syncKyivBroadcast() {
-    var kyiv = getKyivTimeParts();
-    var isMinuteNow = (kyiv.hour === 9 && kyiv.minute === 0);
-
-    if (isMinuteNow) {
-      if (closedTodayKey === kyiv.dateKey) return;
-
-      isBroadcastActive = true;
-      isFullListMode = true;
-      secondsLeft = Math.max(0, 60 - kyiv.second);
-      currentPage = Math.floor(kyiv.second / 8);
-
-      var timerEl = document.getElementById("portal-memorial-timer");
-      if (timerEl) timerEl.textContent = formatTime(secondsLeft);
-
-      if (initializedBroadcastKey !== kyiv.dateKey) {
-        initializedBroadcastKey = kyiv.dateKey;
-        ensureBoardVisible();
-        setMemorialFullscreen(true);
-        updateControlsUI();
-        loadNames(renderMemorialNames);
-      }
-    } else if (isBroadcastActive) {
-      window.stopPortalMinuteOfSilence(true);
-    }
-  }
-
-  loadNames();
-  syncKyivBroadcast();
-  setInterval(syncKyivBroadcast, 1000);
-})();
-</script>
 </body>
 </html>
