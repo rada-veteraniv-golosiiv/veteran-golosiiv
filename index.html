@@ -619,12 +619,13 @@
 .memorial-card__banner img {
   display: block !important;
   width: 100% !important;
-  height: 100% !important;
+  height: auto !important;
   max-height: none !important;
   aspect-ratio: auto !important;
-  object-fit: cover !important;
+  object-fit: contain !important;
   object-position: center !important;
 }
+
 #services-dropdown > a.card.clickable-card.memorial-card {
   display: flex;
   flex-direction: column;
@@ -636,20 +637,54 @@
 }
 
 #services-dropdown > a.card.clickable-card.memorial-card .memorial-card__banner {
-  height: 96px;
+  height: auto;
+  min-height: 96px;
   margin-top: 8px;
   overflow: hidden;
   border-radius: 10px;
-  background: #ed0f0e;
+  background: #000000;
+}
+
+
+#services-dropdown > a.card.clickable-card.memorial-card .memorial-card__banner {
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  margin-top: 8px;
+  padding: 6px;
+  overflow: visible;
+  border-radius: 10px;
+  background: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 #services-dropdown > a.card.clickable-card.memorial-card .memorial-card__banner img {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  max-width: 100%;
+  height: auto;
+ max-height: none;
+  object-fit: contain;
   object-position: center;
+}
+#veteranam #services-dropdown .cards-grid > a.memorial-card .memorial-card__banner {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  padding: 6px !important;
+  background: #000000 !important;
+}
 
+#veteranam #services-dropdown .cards-grid > a.memorial-card .memorial-card__banner img {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center !important;
 }
   </style>
 </head>
