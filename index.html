@@ -812,6 +812,39 @@
   font-size: 12px;
   color: #ffd700 !important;
 }
+    #hero-memorial-screen .hero-memorial__head {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 12px !important;
+}
+
+#hero-memorial-screen .hero-memorial__eyebrow,
+#hero-memorial-screen .hero-memorial__title {
+  position: static !important;
+  margin: 0 !important;
+  float: none !important;
+}
+
+#hero-memorial-screen .hero-memorial__eyebrow {
+  line-height: 1.15 !important;
+}
+
+#hero-memorial-screen .hero-memorial__title {
+  line-height: 1.2 !important;
+}
+
+@media (min-width: 768px) {
+  #hero-memorial-screen .hero-memorial__head {
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 16px !important;
+  }
+
+  #hero-memorial-screen .hero-memorial__eyebrow {
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+  }
+}
   </style>
 </head>
 <body>
