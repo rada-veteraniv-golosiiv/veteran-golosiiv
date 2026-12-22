@@ -836,26 +836,43 @@
 @media (min-width: 768px) {
   #hero-memorial-screen .hero-memorial__head {
     display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 20px !important;
+    width: 100% !important;
+  }
+
+  #hero-memorial-screen .hero-memorial__candle {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    max-width: 240px !important;
+  }
+
+  #hero-memorial-screen .hero-memorial__head > div:not(.hero-memorial__candle) {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    display: flex !important;
     flex-direction: column !important;
     align-items: flex-start !important;
-    flex-wrap: wrap !important;
     gap: 6px !important;
-    overflow: visible !important;
   }
 
   #hero-memorial-screen .hero-memorial__eyebrow {
     position: static !important;
+    display: block !important;
+    width: 100% !important;
     white-space: normal !important;
-    flex-shrink: 1 !important;
-    max-width: 100% !important;
-    font-size: clamp(1.6rem, 2.6vw, 2.6rem) !important;
-    line-height: 1.1 !important;
+    font-size: clamp(1.4rem, 2.2vw, 2.2rem) !important;
+    line-height: 1.15 !important;
   }
 
   #hero-memorial-screen .hero-memorial__title {
     position: static !important;
+    display: block !important;
+    width: 100% !important;
     white-space: normal !important;
-    font-size: clamp(1.1rem, 1.6vw, 1.5rem) !important;
+    font-size: clamp(1rem, 1.4vw, 1.35rem) !important;
     line-height: 1.25 !important;
   }
 }
