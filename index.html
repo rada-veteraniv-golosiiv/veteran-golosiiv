@@ -1831,6 +1831,23 @@ if (!grid.dataset.modalBound) {
     setText('memorial-modal-name', hero.name || '');
     setText('memorial-modal-dates', hero.dates || '');
     setText('memorial-modal-rank', hero.rank || '');
+    window.__heroDescriptions = window.__heroDescriptions || null;
+    function loadHeroDescriptionsCache() {
+      if (window.__heroDescriptions) return Promise.resolve(window.__heroDescriptions);
+      if (window.__heroDescriptionsPromise) return window.__heroDescriptionsPromise;
+      window.__heroDescriptionsPromise = fetch('./memorial-silence/descriptions.json', { cache: 'no-store' })
+        .then(r => (r.ok ? r.json() : {}))
+        .then(data => {
+          window.__heroDescriptions = (data && typeof data === 'object') ? data : {};
+          return window.__heroDescriptions;
+        })
+        .catch(() => {
+          window.__heroDescriptions = {};
+          return window.__heroDescriptions;
+        });
+      return window.__heroDescriptionsPromise;
+    }
+    loadHeroDescriptionsCache();
     if (typeof loadHeroDescriptionsCache === 'function') {
       loadHeroDescriptionsCache().then((map) => {
         const curBioEl = document.getElementById('memorial-modal-bio');
