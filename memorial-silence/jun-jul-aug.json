@@ -1,0 +1,401 @@
+﻿[
+    {
+        "name":  "Гудзенко Володимир Валерійович",
+        "deathDate":  "01.06.2022",
+        "photo":  "photos/hudzenko-volodymyr-valeriiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hudzenko-volodymyr-valeriiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Дерева Володимир Олександрович",
+        "deathDate":  "03.08.2024",
+        "photo":  "photos/dereva-volodymyr-oleksandrovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/dereva-volodymyr-oleksandrovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Медведь Дмитро Володимирович",
+        "deathDate":  "05.06.2025",
+        "photo":  "photos/medved-dmytro-volodymyrovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/medved-dmytro-volodymyrovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Могилко Костянтин Вікторович",
+        "deathDate":  "06.06.2014",
+        "photo":  "photos/mohylko-kostiantyn-viktorovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/mohylko-kostiantyn-viktorovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Грущинський Ярослав Миколайович",
+        "deathDate":  "06.06.2022",
+        "photo":  "photos/hrushchynskyi-iaroslav-mykolaiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hrushchynskyi-iaroslav-mykolaiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Брожко Володимир Сергійович",
+        "deathDate":  "07.07.2015",
+        "photo":  "photos/brozhko-volodymyr-serhiiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/brozhko-volodymyr-serhiiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Дем’янович Юрій Григорович",
+        "deathDate":  "07.08.2022",
+        "photo":  "photos/demianovych-iurii-hryhorovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/demianovych-iurii-hryhorovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Жмур Олександр Віталійович",
+        "deathDate":  "09.06.2023",
+        "photo":  "photos/zhmur-oleksandr-vitaliiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zhmur-oleksandr-vitaliiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Муренко Євген Юрійович",
+        "deathDate":  "09.08.2023",
+        "photo":  "photos/murenko-ievhen-iuriiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/murenko-ievhen-iuriiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Демченко Володимир Володимирович",
+        "deathDate":  "10.06.2023",
+        "photo":  "photos/demchenko-volodymyr-volodymyrovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/demchenko-volodymyr-volodymyrovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Марчук Олександр Сергійович",
+        "deathDate":  "10.06.2023",
+        "photo":  "photos/marchuk-oleksandr-serhiiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/marchuk-oleksandr-serhiiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Макеєв Олександр Сергійович",
+        "deathDate":  "10.07.2022",
+        "photo":  "photos/makeiev-oleksandr-serhiiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/makeiev-oleksandr-serhiiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Литовченко Андрій Олександрович",
+        "deathDate":  "12.07.2022",
+        "photo":  "photos/lytovchenko-andrii-oleksandrovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lytovchenko-andrii-oleksandrovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Микуліч Богдан Олексійович",
+        "deathDate":  "12.07.2023",
+        "photo":  "photos/mykulich-bohdan-oleksiiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/mykulich-bohdan-oleksiiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Гаврилюк Ігор Володимирович",
+        "deathDate":  "13.07.2022",
+        "photo":  "photos/havryliuk-ihor-volodymyrovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/havryliuk-ihor-volodymyrovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Лещук Олександр Іванович",
+        "deathDate":  "13.07.2023",
+        "photo":  "",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/leshchuk-oleksandr-ivanovych",
+        "needsPhoto":  true
+    },
+    {
+        "name":  "Московка Олександр Юрійович",
+        "deathDate":  "13.07.2025",
+        "photo":  "photos/moskovka-oleksandr-iuriiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/moskovka-oleksandr-iuriiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Єфіменко Василь Вікторович",
+        "deathDate":  "15.07.2014",
+        "photo":  "photos/yefimenko-vasyl-viktorovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/yefimenko-vasyl-viktorovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Волвенко Денис Юрійович",
+        "deathDate":  "15.07.2022",
+        "photo":  "photos/volvenko-denys-iuriiovych.png",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/volvenko-denys-iuriiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Грищенко Олександр Сергійович",
+        "deathDate":  "15.07.2024",
+        "photo":  "photos/hryshchenko-oleksandr-serhiiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hryshchenko-oleksandr-serhiiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Гідзіль Олександр Францович",
+        "deathDate":  "16.07.2023",
+        "photo":  "photos/hidzil-oleksandr-frantsovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hidzil-oleksandr-frantsovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Герасименко Дмитро Олексійович",
+        "deathDate":  "17.07.2023",
+        "photo":  "photos/herasymenko-dmytro-oleksiiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/herasymenko-dmytro-oleksiiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Аболмасов Андрій Вікторович",
+        "deathDate":  "17.08.2014",
+        "photo":  "photos/abolmasov-andrii-viktorovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/abolmasov-andrii-viktorovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Головін Руслан Сергійович",
+        "deathDate":  "18.06.2023",
+        "photo":  "photos/holovin-ruslan-serhiiovych.png",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/holovin-ruslan-serhiiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Кузнецов Вадим Олександрович",
+        "deathDate":  "18.06.2025",
+        "photo":  "photos/kuznetsov-vadym-oleksandrovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kuznetsov-vadym-oleksandrovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Каракай Юрій Віталійович",
+        "deathDate":  "19.08.2022",
+        "photo":  "photos/karakai-iurii-vitaliiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/karakai-iurii-vitaliiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Кирпач Артем Володимирович",
+        "deathDate":  "19.08.2022",
+        "photo":  "photos/kyrpach-artem-volodymyrovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kyrpach-artem-volodymyrovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Куліков Денис Олександрович",
+        "deathDate":  "19.08.2022",
+        "photo":  "photos/kulikov-denys-oleksandrovych.png",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kulikov-denys-oleksandrovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Воєводін Ігор Олегович",
+        "deathDate":  "19.08.2023",
+        "photo":  "photos/voievodin-ihor-olehovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/voievodin-ihor-olehovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Каменюка Олександр Сергійович",
+        "deathDate":  "19.08.2024",
+        "photo":  "photos/kameniuka-oleksandr-serhiiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kameniuka-oleksandr-serhiiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Лисак Ігор Володимирович",
+        "deathDate":  "20.06.2024",
+        "photo":  "photos/lysak-ihor-volodymyrovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lysak-ihor-volodymyrovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Горілий Олександр Андрійович",
+        "deathDate":  "20.08.2025",
+        "photo":  "photos/horilyi-oleksandr-andriiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/horilyi-oleksandr-andriiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Макідон Віктор Михайлович",
+        "deathDate":  "22.07.2014",
+        "photo":  "photos/makidon-viktor-mykhailovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/makidon-viktor-mykhailovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Войтенко Олег Андрійович",
+        "deathDate":  "22.08.2014",
+        "photo":  "photos/voitenko-oleh-andriiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/voitenko-oleh-andriiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Захаренко Олександр Миколайович",
+        "deathDate":  "23.06.2024",
+        "photo":  "photos/zakharenko-oleksandr-mykolaiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zakharenko-oleksandr-mykolaiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Кирлиця Олександр Григорович",
+        "deathDate":  "23.06.2024",
+        "photo":  "photos/kyrlytsia-oleksandr-hryhorovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kyrlytsia-oleksandr-hryhorovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Бредак Юрій Миколайович",
+        "deathDate":  "23.06.2025",
+        "photo":  "photos/bredak-iurii-mykolaiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/bredak-iurii-mykolaiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Бусько Олександр Юрійович",
+        "deathDate":  "23.08.2022",
+        "photo":  "photos/busko-oleksandr-iuriiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/busko-oleksandr-iuriiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Зеленський Євгеній Олександрович",
+        "deathDate":  "24.06.2014",
+        "photo":  "photos/zelenskyi-ievhenii-oleksandrovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zelenskyi-ievhenii-oleksandrovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Вороб’єнко Максим Дмитрович",
+        "deathDate":  "24.07.2022",
+        "photo":  "photos/vorobienko-maksym-dmytrovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/vorobienko-maksym-dmytrovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Галака Максим Олександрович",
+        "deathDate":  "24.07.2023",
+        "photo":  "photos/halaka-maksym-oleksandrovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/halaka-maksym-oleksandrovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Коваленко Олександр Олексійович",
+        "deathDate":  "24.08.2023",
+        "photo":  "photos/kovalenko-oleksandr-oleksiiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kovalenko-oleksandr-oleksiiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Власов Андрій Ігорович",
+        "deathDate":  "26.07.2024",
+        "photo":  "photos/vlasov-andrii-ihorovych.png",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/vlasov-andrii-ihorovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Музика Валерій Олександрович",
+        "deathDate":  "26.08.2022",
+        "photo":  "photos/muzyka-valerii-oleksandrovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/muzyka-valerii-mykhailovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Бенедищук Сергій Васильович",
+        "deathDate":  "27.06.2022",
+        "photo":  "photos/benedyshchuk-serhii-vasylovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/benedyshchuk-serhii-vasylovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Бойко Віталій Васильович",
+        "deathDate":  "27.07.2014",
+        "photo":  "photos/boiko-vitalii-vasylovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/boiko-vitalii-vasylovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Литвинчук Юрій Анатолійович",
+        "deathDate":  "27.07.2024",
+        "photo":  "photos/lytvynchuk-iurii-anatoliiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lytvynchuk-iurii-anatoliiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Копил Ігор Ігорович",
+        "deathDate":  "27.08.2023",
+        "photo":  "photos/kopyl-ihor-ihorovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kopyl-ihor-ihorovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Володченко Вадим Анатолійович",
+        "deathDate":  "28.07.2024",
+        "photo":  "photos/volodchenko-vadym-anatoliiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/volodchenko-vadym-anatoliiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Галушко Павло Георгійович",
+        "deathDate":  "28.08.2024",
+        "photo":  "photos/halushko-pavlo-heorhiiovych.png",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/halushko-pavlo-heorhiiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Касьяненко Олексій Юрійович",
+        "deathDate":  "29.06.2022",
+        "photo":  "photos/kasianenko-oleksii-iuriiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kasianenko-oleksii-iuriiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Кісілішин Олексій Олександрович",
+        "deathDate":  "29.07.2022",
+        "photo":  "photos/kisilishyn-oleksii-oleksandrovych.png",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kisilishyn-oleksii-oleksandrovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Григоряк Богдан Юрійович",
+        "deathDate":  "29.07.2023",
+        "photo":  "photos/hryhoriak-bohdan-iuriiovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hryhoriak-bohdan-iuriiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Кісельов Ігор Олександрович",
+        "deathDate":  "30.06.2014",
+        "photo":  "",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kiselov-ihor-oleksandrovych",
+        "needsPhoto":  true
+    },
+    {
+        "name":  "Бабій Олег Іванович",
+        "deathDate":  "30.08.2023",
+        "photo":  "photos/babii-oleh-ivanovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/babii-oleh-ivanovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Пилипенко Павло Миколайович",
+        "deathDate":  null,
+        "photo":  "photos/pylypenko-pavlo-mykolaiovych.png",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/pylypenko-pavlo-mykolaiovych",
+        "needsPhoto":  false
+    },
+    {
+        "name":  "Примаченко Володимир Васильович",
+        "deathDate":  null,
+        "photo":  "photos/prymachenko-volodymyr-vasylovych.jpg",
+        "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/prymachenko-volodymyr-vasylovych",
+        "needsPhoto":  false
+    }
+]

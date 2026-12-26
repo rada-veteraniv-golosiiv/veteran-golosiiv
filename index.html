@@ -1649,38 +1649,73 @@
     .replace(/"/g, '&quot;');
 
   try {
-    const res = await fetch(`./memorial-silence/names.json?d=${todayMD}`, { cache: 'no-store' });
+   const monthPart = String(todayMD || '').slice(0, 2);
+    const quarterUrls = {
+      '12': './dec-jan-feb.json',
+      '01': './dec-jan-feb.json',
+      '02': './dec-jan-feb.json',
+      '03': './memorial-silence/mar-apr-may.json',
+      '04': './memorial-silence/mar-apr-may.json',
+      '05': './memorial-silence/mar-apr-may.json',
+      '06': './memorial-silence/jun-jul-aug.json',
+      '07': './memorial-silence/jun-jul-aug.json',
+      '08': './memorial-silence/jun-jul-aug.json',
+      '09': './memorial-silence/sep-oct-nov.json',
+      '10': './memorial-silence/sep-oct-nov.json',
+      '11': './memorial-silence/sep-oct-nov.json'
+    };
+
+    const normalizeDeathMD = (item) => {
+      const raw = String((item && (item.deathDate || item.date)) || '').trim();
+      if (!raw) return '';
+      if (/^\d{2}-\d{2}$/.test(raw)) return raw;
+      const dotMatch = raw.match(/^(\d{2})\.(\d{2})\.(\d{4})$/);
+      if (dotMatch) return `${dotMatch[2]}-${dotMatch[1]}`;
+      return raw.slice(-5);
+    };
+
+    const primaryUrl = quarterUrls[monthPart] || './memorial-silence/names.json';
+    let res = await fetch(`${primaryUrl}?d=${todayMD}`, { cache: 'no-store' });
+    if (!res.ok && primaryUrl !== './memorial-silence/names.json') {
+      res = await fetch(`./memorial-silence/names.json?d=${todayMD}`, { cache: 'no-store' });
+    }
     if (!res.ok) return;
+
     const data = await res.json();
-    const list = Array.isArray(data) ? data : (Array.isArray(data?.items) ? data.items : []);
-    const matches = list.filter((item) => item && typeof item === 'object' && String(item.deathDate || item.date || '').slice(-5) === todayMD);
+    const list = Array.isArray(data) ? data : (Array.isArray(data && data.items) ? data.items : []);
+    const matches = list.filter((item) => item && typeof item === 'object' && normalizeDeathMD(item) === todayMD);
     if (!matches.length) return;
 
-   window.__heroMemorialMatches = matches;
+    window.__heroMemorialMatches = matches;
 
-grid.innerHTML = matches.map((hero, idx) => {
-  const rawPhoto = String(hero.photo || hero.image || './khvylyna-movchannya-2.jpg');
-  const photo = rawPhoto.startsWith('photos/') ? `./memorial-silence/${rawPhoto}` : rawPhoto;
-  const dateText = hero.dates ? String(hero.dates) : '';
-  const deathYearMatch = dateText.match(/(\d{4})\s*$/);
-  const deathYear = deathYearMatch ? Number(deathYearMatch[1]) : 0;
-  const years = deathYear && currentYear > deathYear ? `${currentYear - deathYear} р. пам'яті` : '';
-  const name = hero.name || hero.title || 'Захисник України';
-  const subtitle = hero.unit || hero.dates || '';
-  const href = hero.sourceUrl ? esc(hero.sourceUrl) : './memorial-silence/index.html';
+    grid.innerHTML = matches.map((hero, idx) => {
+      const rawPhoto = String(hero.photo || hero.image || '').trim();
+      const hasPhoto = !hero.needsPhoto && Boolean(rawPhoto);
+      const photo = hasPhoto
+        ? (rawPhoto.startsWith('http') || rawPhoto.startsWith('./') || rawPhoto.startsWith('memorial-silence/')
+            ? rawPhoto
+            : `./memorial-silence/${rawPhoto}`)
+        : './khvylyna-movchannya-2.jpg';
+      const dateText = hero.dates ? String(hero.dates) : '';
+      const deathYearMatch = dateText.match(/(\d{4})\s*$/);
+      const deathYear = deathYearMatch ? Number(deathYearMatch[1]) : 0;
+      const years = deathYear && currentYear > deathYear ? `${currentYear - deathYear} р. пам’яті` : '';
+      const name = hero.name || hero.title || 'Захисник України';
+      const subtitle = hero.unit || hero.dates || '';
+      const sourceLink = hero.sourceUrl || hero.source || '';
+      const href = sourceLink ? esc(sourceLink) : './memorial-silence/index.html';
 
-  return `
-    <a class="hero-memorial__card" href="${href}" data-hero-idx="${idx}">
-      <img src="${esc(photo)}" alt="${esc(name)}" loading="lazy">
-      <div class="hero-memorial__meta">
-        <strong>${esc(name)}</strong>
-        ${subtitle ? `<span>${esc(subtitle)}</span>` : ''}
-        ${years ? `<small>${esc(years)}</small>` : ''}
-      </div>
-    </a>
-  `;
-  
-}).join('');
+      return `
+        <a class="hero-memorial card" href="${href}" data-hero-idx="${idx}">
+          <img src="${esc(photo)}" alt="${esc(name)}" loading="lazy"${hero.needsPhoto ? ' data-needs-photo="1"' : ''}>
+          <div class="hero-memorial__meta">
+            <strong>${esc(name)}</strong>
+            ${subtitle ? `<span>${esc(subtitle)}</span>` : ''}
+            ${years ? `<small>${esc(years)}</small>` : ''}
+          </div>
+        </a>
+      `;
+    }).join('');
 
 if (!grid.dataset.modalBound) {
   grid.dataset.modalBound = '1';
@@ -1853,6 +1888,7 @@ if (!grid.dataset.modalBound) {
       const modal = document.getElementById('memorial-modal');
       if (modal) modal.hidden = true;
     }
+  
   });
 </script>
 </body>
