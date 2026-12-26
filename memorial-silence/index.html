@@ -375,7 +375,7 @@
         if (typeof entry === 'string') {
           return { name: entry.trim() };
         }
-        if (!entry || typeof entry !== 'object') return { name: '', photo: '' }; if (!entry.photo) entry.photo = resolveLocalPhoto(entry); return entry;
+        return entry && typeof entry === 'object' ? entry : { name: '' };
       }
 
       function getTodayMonthDay() {
@@ -549,93 +549,12 @@
       restartBtn.addEventListener('click', startMinuteOfSilence);
       finishBtn.addEventListener('click', finishMinuteOfSilence);
 
-      const quarterSources = [
-        '../dec-jan-feb.json',
-        'mar-apr-may.json',
-        'jun-jul-aug.json',
-        'sep-oct-nov.json',
-        'all-heroes-with-photos.json',
-        'all-heroes-v2.json'
-      ];
-
-      const normalizeMonthDay = (value) => {
-        const raw = String(value || '').trim();
-        if (!raw) return '';
-        if (/^\d{2}-\d{2}$/.test(raw)) return raw;
-        const dotMatch = raw.match(/^(\d{2})\.(\d{2})\.(\d{4})$/);
-        if (dotMatch) return `${dotMatch[2]}-${dotMatch[1]}`;
-        return raw.slice(-5);
-      };
-
-      const resolveLocalPhoto = (item) => {
-        if (!item || typeof item !== 'object') return '';
-        const direct = String(item.photo || '').trim();
-        if (direct && !/001_%d0%92%d1%96%d1%87%d0%bd%d0%b0|001_Вічна_слава_Героям|gerb100x133/i.test(direct)) {
-          return direct;
-        }
-        const rawFile = String(item.photoFile || '').trim();
-        let fileName = rawFile;
-        if (!fileName && item.photoUrl) {
-          try {
-            const u = new URL(String(item.photoUrl));
-            fileName = decodeURIComponent((u.pathname.split('/').pop() || '').trim());
-          } catch {
-            fileName = decodeURIComponent((String(item.photoUrl).split('/').pop() || '').trim());
-          }
-        }
-        if (!fileName) return '';
-        if (/001_Вічна_слава_Героям|gerb100x133/i.test(fileName)) return '';
-        const clean = fileName.replace(/^(\.\/)?photos\//i, '');
-        return `photos/${clean}`;
-      };
-      const mergeUniquePeople = (chunks) => {
-        const map = new Map();
-        for (const chunk of chunks) {
-          if (!Array.isArray(chunk)) continue;
-          for (const rawItem of chunk) {
-            if (!rawItem || typeof rawItem !== 'object') continue;
-            const entry = normalizeEntry(rawItem);
-            if (!entry || !entry.name) continue;
-            entry.deathDate = normalizeMonthDay(entry.deathDate || rawItem.deathDate || rawItem.date);
-            entry.sourceUrl = entry.sourceUrl || rawItem.sourceUrl || rawItem.source || '';
-            if (!entry.photo) entry.photo = resolveLocalPhoto(rawItem);
-            const key = (entry.sourceUrl || entry.name).toLowerCase().trim();
-            if (!map.has(key)) {
-              map.set(key, entry);
-            } else {
-              const prev = map.get(key);
-              map.set(key, {
-                ...prev,
-                deathDate: prev.deathDate || entry.deathDate,
-                photo: prev.photo || entry.photo,
-                sourceUrl: prev.sourceUrl || entry.sourceUrl
-              });
-            }
-          }
-        }
-        return Array.from(map.values());
-      };
-
-      Promise.all(
-        quarterSources.map((url) =>
-          fetch(`${url}?v=20261224`, { cache: 'no-store' })
-            .then((res) => (res.ok ? res.json() : []))
-            .catch(() => [])
-        )
-      )
-        .then(async (chunks) => {
-          let merged = mergeUniquePeople(chunks);
-          if (!merged.length) {
-            const fallbackRes = await fetch('names.json?v=20261224', { cache: 'no-store' });
-            if (!fallbackRes.ok) throw new Error('Fallback failed');
-            const fallbackData = await fallbackRes.json();
-            merged = mergeUniquePeople([fallbackData]);
-          }
-
-          merged.sort((a, b) => (a.name || '').localeCompare(b.name || '', 'uk', { sensitivity: 'base' }));
-          allPeople = merged;
+      fetch('names.json')
+        .then((res) => res.json())
+        .then((data) => {
+          allPeople = Array.isArray(data) ? data.map(normalizeEntry).filter((p) => p.name) : [];
           const todayKey = getTodayMonthDay();
-          todayFallen = allPeople.filter((p) => normalizeMonthDay(p.deathDate) === todayKey);
+          todayFallen = allPeople.filter((p) => (p.deathDate || '').trim() === todayKey);
 
           if (!allPeople.length) {
             boardEl.innerHTML = '<div class="board-cell"><span class="board-cell-name">Список пам’яті наповнюється</span></div>';
@@ -645,7 +564,7 @@
 
           startMinuteOfSilence();
         })
-        .catch((err) => { console.error('Memorial load error:', err);
+        .catch(() => {
           boardEl.innerHTML = '<div class="board-cell"><span class="board-cell-name">Не вдалося завантажити список пам’яті</span></div>';
           statusEl.textContent = '';
         });
