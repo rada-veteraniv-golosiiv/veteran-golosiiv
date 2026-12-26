@@ -1831,12 +1831,40 @@ if (!grid.dataset.modalBound) {
     setText('memorial-modal-name', hero.name || '');
     setText('memorial-modal-dates', hero.dates || '');
     setText('memorial-modal-rank', hero.rank || '');
-    let bioText = (hero.bio && String(hero.bio).trim()) ? String(hero.bio).trim() : 'Опис наразі відсутній.';
-      const listMatch = bioText.match(/\s+[А-ЯІЇЄҐ][а-яіїєґ'’-]+\s+[А-ЯІЇЄҐ][а-яіїєґ'’-]+\s+[А-ЯІЇЄҐ][а-яіїєґ'’-]+\s+[А-ЯІЇЄҐ][а-яіїєґ'’-]+/);
-      if (listMatch && listMatch.index > 100) {
-        bioText = bioText.slice(0, listMatch.index).trim();
-      }
-      setText('memorial-modal-bio', bioText);
+    if (typeof loadHeroDescriptionsCache === 'function') {
+      loadHeroDescriptionsCache().then((map) => {
+        const curBioEl = document.getElementById('memorial-modal-bio');
+        if (!curBioEl || curBioEl.textContent !== 'Опис наразі відсутній.') return;
+        const nameKey = String(hero.name || '').trim();
+        const entries = Object.entries(map || {});
+        let fallback = map[nameKey];
+        if (!fallback) {
+          const hit = entries.find(([k]) => k.trim().toLowerCase() === nameKey.toLowerCase());
+          if (hit) fallback = hit[1];
+        }
+        if (fallback && String(fallback).trim()) {
+          let clean = String(fallback).trim();
+          const m = clean.match(/\s+[А-ЯІЇЄҐ][а-яіїєґ'’-]+\s+[А-ЯІЇЄҐ][а-яіїєґ'’-]+\s+[А-ЯІЇЄҐ][а-яіїєґ'’-]+\s+[А-ЯІЇЄҐ][а-яіїєґ'’-]+/);
+          if (m && m.index > 100) clean = clean.slice(0, m.index).trim();
+          curBioEl.textContent = clean;
+        }
+      });
+    }
+    const mapNow = window.__heroDescriptions || {};
+    const nameKeyNow = String(hero.name || '').trim();
+    let mapBio = mapNow[nameKeyNow];
+    if (!mapBio) {
+      const hitNow = Object.entries(mapNow).find(([k]) => k.trim().toLowerCase() === nameKeyNow.toLowerCase());
+      if (hitNow) mapBio = hitNow[1];
+    }
+    let bioText = (hero.bio && String(hero.bio).trim())
+      ? String(hero.bio).trim()
+      : ((mapBio && String(mapBio).trim()) ? String(mapBio).trim() : 'Опис наразі відсутній.');
+    const listMatch = bioText.match(/\s+[А-ЯІЇЄҐ][а-яіїєґ'’-]+\s+[А-ЯІЇЄҐ][а-яіїєґ'’-]+\s+[А-ЯІЇЄҐ][а-яіїєґ'’-]+\s+[А-ЯІЇЄҐ][а-яіїєґ'’-]+/);
+    if (listMatch && listMatch.index > 100) {
+      bioText = bioText.slice(0, listMatch.index).trim();
+    }
+    setText('memorial-modal-bio', bioText);
       const modalBox = modal && modal.querySelector('.memorial-modal__box');
       if (modalBox) modalBox.scrollTop = 0;
 
