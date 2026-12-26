@@ -1649,17 +1649,30 @@
     .replace(/"/g, '&quot;');
 
   try {
-    const res = await fetch(`./memorial-silence/names.json?d=${todayMD}`, { cache: 'no-store' });
+    const [res, mapRes] = await Promise.all([
+      fetch('./memorial-silence/all-heroes-with-photos.json', { cache: 'no-store' }),
+      fetch('./memorial-silence/photo-map.json', { cache: 'no-store' }).catch(() => null)
+    ]);
+    const photoMap = (mapRes && mapRes.ok) ? await mapRes.json() : {};
     if (!res.ok) return;
     const data = await res.json();
     const list = Array.isArray(data) ? data : (Array.isArray(data?.items) ? data.items : []);
-    const matches = list.filter((item) => item && typeof item === 'object' && String(item.deathDate || item.date || '').slice(-5) === todayMD);
+    const matches = list.filter((item) => item && typeof item === 'object' && (() => {
+      const direct = String(item.deathDate || item.date || '').trim();
+      if (/^\d{2}-\d{2}$/.test(direct)) return direct === todayMD;
+      const dMatch = direct.match(/^(\d{2})\.(\d{2})\.(\d{4})$/);
+      if (dMatch) return `${dMatch[2]}-${dMatch[1]}` === todayMD;
+      const datesAll = String(item.dates || '').match(/(\d{2})\.(\d{2})\.(\d{4})/g);
+      if (!datesAll || !datesAll.length) return false;
+      const parts = datesAll[datesAll.length - 1].split('.');
+      return `${parts[1]}-${parts[0]}` === todayMD;
+    })());
     if (!matches.length) return;
 
    window.__heroMemorialMatches = matches;
 
 grid.innerHTML = matches.map((hero, idx) => {
-  const rawPhoto = String(hero.photo || hero.image || './khvylyna-movchannya-2.jpg');
+  const mapKey = String(hero.name || hero.title || ''); const rawPhoto = String((photoMap && photoMap[mapKey]) || hero.photo || hero.image || './khvylyna-movchannya-2.jpg');
   const photo = rawPhoto.startsWith('photos/') ? `./memorial-silence/${rawPhoto}` : rawPhoto;
   const dateText = hero.dates ? String(hero.dates) : '';
   const deathYearMatch = dateText.match(/(\d{4})\s*$/);
@@ -1667,7 +1680,7 @@ grid.innerHTML = matches.map((hero, idx) => {
   const years = deathYear && currentYear > deathYear ? `${currentYear - deathYear} р. пам'яті` : '';
   const name = hero.name || hero.title || 'Захисник України';
   const subtitle = hero.unit || hero.dates || '';
-  const href = hero.sourceUrl ? esc(hero.sourceUrl) : './memorial-silence/index.html';
+  const srcUrl = hero.sourceUrl || hero.source || ''; const href = srcUrl ? esc(srcUrl) : './memorial-silence/index.html';
 
   return `
     <a class="hero-memorial__card" href="${href}" data-hero-idx="${idx}">
@@ -1691,7 +1704,7 @@ if (!grid.dataset.modalBound) {
     const hero = (window.__heroMemorialMatches || [])[idx];
     if (!hero) return;
 
-    if (hero.bio || hero.rank || hero.sourceUrl) {
+    if (hero.bio || hero.rank || hero.sourceUrl || hero.source) {
       e.preventDefault();
       openMemorialModal(hero);
     }
@@ -1829,8 +1842,8 @@ if (!grid.dataset.modalBound) {
 
     const linkEl = document.getElementById('memorial-modal-link');
     if (linkEl) {
-      if (hero.sourceUrl) {
-        linkEl.href = hero.sourceUrl;
+      const modalUrl = hero.sourceUrl || hero.source || ''; if (modalUrl) {
+        linkEl.href = modalUrl;
         linkEl.style.display = 'inline-block';
       } else {
         linkEl.style.display = 'none';
@@ -1857,4 +1870,7 @@ if (!grid.dataset.modalBound) {
 </script>
 </body>
 </html>
+
+
+
 
