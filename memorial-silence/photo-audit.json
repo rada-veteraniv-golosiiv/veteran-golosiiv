@@ -1,0 +1,2618 @@
+﻿[
+    {
+        "name":  "Вічна слава Героям",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Аболмасов Андрій Вікторович",
+        "dates":  "29.09.2014 - 09.06.2017",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/abolmasov-andrii-viktorovych.jpg"
+    },
+    {
+        "name":  "Акіменко Артем Леонідович",
+        "dates":  "11.11.2024",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/akimenko-artem-leonidovych.jpg"
+    },
+    {
+        "name":  "Алхімов Денис Юрійович",
+        "dates":  "07.07.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/12-30-alkhimov-denys-iuriiovych.jpg"
+    },
+    {
+        "name":  "Амрош Михайло Сергійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/amrosh-mykhailo-serhiiovych.png"
+    },
+    {
+        "name":  "Андрієць Владислав Андрійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Антошин Микола Петрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/antoshyn-mykola-petrovych.jpg"
+    },
+    {
+        "name":  "Артеменко Артем Андрійович",
+        "dates":  "19.09.1997 - 29.11.2023 - 21.05.2019 - 03.06.2020 - 08.12.2020 - 14.04.2021",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/artemenko-artem-andriiovych.jpg"
+    },
+    {
+        "name":  "Артюх Юрій Іванович",
+        "dates":  "14.03.2015",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/artiukh-iurii-ivanovych.jpg"
+    },
+    {
+        "name":  "Атаманчук Ігор Ігорович",
+        "dates":  "21.02.1994 - 06.09.2024",
+        "season":  "sep-oct-nov",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/atamanchuk-ihor-ihorovych.png"
+    },
+    {
+        "name":  "Ахметгарєєв Ілля Шамільєвич",
+        "dates":  "28.11.1990 - 16.09.2022",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/akhmetharieiev-illia-shamilievych.jpg"
+    },
+    {
+        "name":  "Ачкасов Олексій Ігорович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/01-24-achkasov-oleksii-ihorovych.jpg"
+    },
+    {
+        "name":  "Бабій Олег Іванович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/babii-oleh-ivanovych.jpg"
+    },
+    {
+        "name":  "Бабін Олексій Олександрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/12-12-babin-oleksii-oleksandrovych.png"
+    },
+    {
+        "name":  "Балашов Олександр Олегович",
+        "dates":  "17.02.2023 - 01.05.2023 - 07.03.2024",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/balashov-oleksandr-olehovych.jpg"
+    },
+    {
+        "name":  "Бездольний Олексій Сергійович",
+        "dates":  "24.12.2020 - 24.08.2023 - 11.03.2024 - 30.03.2023 - 18.01.2024 - 05.03.2024",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/01-05-bezdolnyi-oleksii-serhiiovych.jpg"
+    },
+    {
+        "name":  "Безуглий Віталій Сергійович",
+        "dates":  "07.03.2024 - 23.08.2024",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/bezuhlyi-vitalii-serhiiovych.jpg"
+    },
+    {
+        "name":  "Бенедищук Сергій Васильович",
+        "dates":  "14.01.2025",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/benedyshchuk-serhii-vasylovych.jpg"
+    },
+    {
+        "name":  "Бережний Денис Валерійович",
+        "dates":  "09.08.1990 - 25.11.2024",
+        "season":  "sep-oct-nov",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/berezhnyi-denys-valeriiovych.png"
+    },
+    {
+        "name":  "Березніцький Руслан Аркадійович",
+        "dates":  "29.03.1993",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/bereznitskyi-ruslan-arkadiiovych.jpg"
+    },
+    {
+        "name":  "Битка Олександр Віталійович",
+        "dates":  "06.11.2000 - 25.02.2022",
+        "season":  "dec-jan-feb",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/bytka-oleksandr-vitaliiovych.png"
+    },
+    {
+        "name":  "Білобров Володимир Васильович",
+        "dates":  "13.04.2023",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/bilobrov-volodymyr-vasylovych.jpg"
+    },
+    {
+        "name":  "Білошапка Валерій Степанович",
+        "dates":  "23.08.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/02-09-biloshapka-valerii-stepanovych.jpg"
+    },
+    {
+        "name":  "Біткіне Геннадій Анатолійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/bitkine-hennadii-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Боденчук Костянтин Іванович",
+        "dates":  "25.04.1977 - 08.03.2023 - 20.12.2023",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/bodenchuk-kostiantyn-ivanovych.jpg"
+    },
+    {
+        "name":  "Бойко Віталій Васильович",
+        "dates":  "27.06.2015",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/boiko-vitalii-vasylovych.jpg"
+    },
+    {
+        "name":  "Бойко Максим Валерійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/12-25-boiko-maksym-valeriiovych.png"
+    },
+    {
+        "name":  "Бойко Юрій Валерійович",
+        "dates":  "06.11.2000 - 25.02.2022",
+        "season":  "dec-jan-feb",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Бондар Михайло Миколайович",
+        "dates":  "23.02.1986 - 21.03.2024",
+        "season":  "mar-apr-may",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Бондар Сергій Дмитрович",
+        "dates":  "25.04.2024 - 24.02.2022",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/bondar-serhii-dmytrovych.jpg"
+    },
+    {
+        "name":  "Бондаренко Володимир Вікторович",
+        "dates":  "09.12.1971 - 29.11.2023 - 27.11.2024 - 27.02.2023",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/bondarenko-volodymyr-viktorovych.jpg"
+    },
+    {
+        "name":  "Боровик Руслан Анатолійович",
+        "dates":  "01.03.2016 - 20.06.2022 - 04.07.2022",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/borovyk-ruslan-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Бохонок Олександр Сергійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/12-16-bokhonok-oleksandr-serhiiovych.jpg"
+    },
+    {
+        "name":  "Бредак Юрій Миколайович",
+        "dates":  "30.08.1978 - 23.06.2025",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/bredak-iurii-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Бригунець Дмитро Вікторович",
+        "dates":  "11.05.1979 - 29.12.2024",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/bryhunets-dmytro-viktorovych.jpg"
+    },
+    {
+        "name":  "Брожко Володимир Сергійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/brozhko-volodymyr-serhiiovych.jpg"
+    },
+    {
+        "name":  "Бурлака Тарас Миколайович",
+        "dates":  "20.12.1974 - 04.03.2023",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/burlaka-taras-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Бусько Олександр Юрійович",
+        "dates":  "23.08.2022",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/busko-oleksandr-iuriiovych.jpg"
+    },
+    {
+        "name":  "Вавушка Олексій Сергійович",
+        "dates":  "27.02.2023 - 16.10.2024",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/12-20-vavushka-oleksii-serhiiovych.jpg"
+    },
+    {
+        "name":  "Вдовиченко Олександр Володимирович",
+        "dates":  "17.01.1984 - 23.08.2021 - 24.03.2020 - 24.03.2018 - 05.08.2022",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/vdovychenko-oleksandr-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Вернигора Андрій Ігорович",
+        "dates":  "11.12.1992 - 08.03.2026",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/vernyhora-andrii-ihorovych.jpg"
+    },
+    {
+        "name":  "Вихляєв Антон Юрійович",
+        "dates":  "25.08.1982",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/vykhliaiev-anton-iuriiovych.jpg"
+    },
+    {
+        "name":  "Вишняк Вячеслав Анатолійович",
+        "dates":  "06.01.1994 - 24.05.2025",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/vyshniak-viacheslav-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Віцюк Віктор Олександрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/12-02-vitsiuk-viktor-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Власов Андрій Ігорович",
+        "dates":  "22.10.1982 - 26.07.2024",
+        "season":  "jun-jul-aug",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/vlasov-andrii-ihorovych.png"
+    },
+    {
+        "name":  "Воєводін Ігор Олегович",
+        "dates":  "09.04.2003 - 19.08.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/voievodin-ihor-olehovych.jpg"
+    },
+    {
+        "name":  "Войтенко Олег Андрійович",
+        "dates":  "11.03.1978 - 22.08.2014",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/voitenko-oleh-andriiovych.jpg"
+    },
+    {
+        "name":  "Волвенко Денис Юрійович",
+        "dates":  "07.08.1980 - 15.07.2022 - 17.06.2024",
+        "season":  "jun-jul-aug",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/volvenko-denys-iuriiovych.png"
+    },
+    {
+        "name":  "Волобуєв Матвій Олександрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/12-22-volobuiev-matvii-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Володченко Вадим Анатолійович",
+        "dates":  "09.08.1990 - 28.07.2024 - 26.07.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/volodchenko-vadym-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Волочаєв Денис Олександрович",
+        "dates":  "22.08.2016 - 23.03.2018 - 03.12.2019",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/12-01-volochaiev-denys-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Волошин Роман Владиславович",
+        "dates":  "02.02.2024",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/voloshyn-roman-vladyslavovych.jpg"
+    },
+    {
+        "name":  "Волощук Володимир Васильович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/12-17-voloshchuk-volodymyr-vasylovych.png"
+    },
+    {
+        "name":  "Вороб’єнко Максим Дмитрович",
+        "dates":  "24.07.2022",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/vorobienko-maksym-dmytrovych.jpg"
+    },
+    {
+        "name":  "Ворожбян Володимир Миколайович",
+        "dates":  "18.12.1968 - 17.02.2024",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/vorozhbian-volodymyr-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Гаврилюк Ігор Володимирович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/havryliuk-ihor-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Гаєвий Володимир Михайлович",
+        "dates":  "02.03.1982 - 31.03.2023",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/haievyi-volodymyr-mykhailovych.jpg"
+    },
+    {
+        "name":  "Галака Максим Олександрович",
+        "dates":  "28.06.2023 - 29.12.2023 - 06.11.2023",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/halaka-maksym-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Галушко Павло Георгійович",
+        "dates":  "11.09.1979 - 28.08.2024",
+        "season":  "jun-jul-aug",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/halushko-pavlo-heorhiiovych.png"
+    },
+    {
+        "name":  "Ганжа Сергій Миколайович",
+        "dates":  "10.09.1982 - 18.03.2023",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/hanzha-serhii-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Гаращенко Мирослав Вікторович",
+        "dates":  "24.01.1981 - 11.09.2023",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpeg",
+        "photo":  "./memorial-silence/photos/harashchenko-myroslav-viktorovych.jpeg"
+    },
+    {
+        "name":  "Герасименко Дмитро Олексійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/herasymenko-dmytro-oleksiiovych.jpg"
+    },
+    {
+        "name":  "Герель Дмитро Іванович",
+        "dates":  "02.07.1993 - 27.09.2023",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/herel-dmytro-ivanovych.jpg"
+    },
+    {
+        "name":  "Гідзіль Олександр Францович",
+        "dates":  "26.10.1975 - 16.07.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/hidzil-oleksandr-frantsovych.jpg"
+    },
+    {
+        "name":  "Гойдешко Євген Миколайович",
+        "dates":  "04.06.1982 - 10.11.2024 - 22.02.2024",
+        "season":  "sep-oct-nov",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/hoideshko-ievhen-mykolaiovych.png"
+    },
+    {
+        "name":  "Головачко Дмитро Михайлович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/02-09-holovachko-dmytro-mykhailovych.jpg"
+    },
+    {
+        "name":  "Головін Руслан Сергійович",
+        "dates":  "27.03.1986 - 18.06.2023",
+        "season":  "jun-jul-aug",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/holovin-ruslan-serhiiovych.png"
+    },
+    {
+        "name":  "Голота Володимир Михайлович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/01-25-holota-volodymyr-mykhailovych.jpg"
+    },
+    {
+        "name":  "Голядинець Сергій Олександрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/holiadynets-serhii-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Гончаренко Олексій Сергійович",
+        "dates":  "23.06.1989 - 18.01.2023",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/honcharenko-oleksii-serhiiovych.jpg"
+    },
+    {
+        "name":  "Горбенко Геннадій Іванович",
+        "dates":  "14.04.1964 - 06.04.2025",
+        "season":  "mar-apr-may",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/horbenko-hennadii-ivanovych.png"
+    },
+    {
+        "name":  "Горбовцов Станіслав Валерійович",
+        "dates":  "01.06.1992 - 23.12.2022",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/horbovtsov-stanislav-valeriiovych.jpg"
+    },
+    {
+        "name":  "Горілий Олександр Андрійович",
+        "dates":  "31.01.1978 - 20.08.2025",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/horilyi-oleksandr-andriiovych.jpg"
+    },
+    {
+        "name":  "Грама Олег Анатолійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/02-18-hrama-oleh-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Грем\u0027яцький Іван Олександрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/hremiatskyi-ivan-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Гречишкін Олексій Андрійович",
+        "dates":  "19.06.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/hrechyshkin-oleksii-andriiovych.jpg"
+    },
+    {
+        "name":  "Грибаков Сергій Володимирович",
+        "dates":  "27.01.1984",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/hrybakov-serhii-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Григоряк Богдан Юрійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/hryhoriak-bohdan-iuriiovych.jpg"
+    },
+    {
+        "name":  "Гриненко Роман Миколайович",
+        "dates":  "09.03.1975 - 05.03.2024",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/hrynenko-roman-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Грищенко Олександр Сергійович",
+        "dates":  "21.04.1973 - 15.07.2024",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/hryshchenko-oleksandr-serhiiovych.jpg"
+    },
+    {
+        "name":  "Грущинський Ярослав Миколайович",
+        "dates":  "17.01.1983 - 06.06.2022",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/hrushchynskyi-iaroslav-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Гудзенко Володимир Валерійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/hudzenko-volodymyr-valeriiovych.jpg"
+    },
+    {
+        "name":  "Гудименко Василь Миколайович",
+        "dates":  "07.05.1981 - 01.01.2023",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/hudymenko-vasyl-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Гурський Роман Віталійович",
+        "dates":  "13.03.1985 - 13.12.2023",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/hurskyi-roman-vitaliiovych.jpg"
+    },
+    {
+        "name":  "Гуртовий Сергій Іванович",
+        "dates":  "24.06.1980 - 12.02.2023",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/hurtovyi-serhii-ivanovych.jpg"
+    },
+    {
+        "name":  "Дегтяр Олександр Михайлович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/02-04-dehtiar-oleksandr-mykhailovych.jpg"
+    },
+    {
+        "name":  "Демедась Анатолій Петрович",
+        "dates":  "06.03.1975 - 20.12.2025",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/demedas-anatolii-petrovych.jpg"
+    },
+    {
+        "name":  "Демченко Володимир Володимирович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/demchenko-volodymyr-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Дем’янович Юрій Григорович",
+        "dates":  "18.02.1963 - 07.08.2022",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/demianovych-iurii-hryhorovych.jpg"
+    },
+    {
+        "name":  "Дерева Володимир Олександрович",
+        "dates":  "27.01.1985 - 03.08.2024",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/dereva-volodymyr-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Деркач Юрій Сергійович",
+        "dates":  "25.09.1997 - 07.03.2022",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/derkach-iurii-serhiiovych.jpg"
+    },
+    {
+        "name":  "Дідушко Олег Анатолійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/02-07-didushko-oleh-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Дмитрів Святослав Сергійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/01-31-dmytriv-sviatoslav-serhiiovych.jpg"
+    },
+    {
+        "name":  "Довгопол Антон Андрійович",
+        "dates":  "10.10.1986 - 19.01.2023 - 29.04.2022 - 18.11.2022",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/dovhopol-anton-andriiovych.jpg"
+    },
+    {
+        "name":  "Дольницький Роман Миронович",
+        "dates":  "09.01.2023",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/dolnytskyi-roman-myronovych.jpg"
+    },
+    {
+        "name":  "Домінюк Леонід Анатолійович",
+        "dates":  "13.10.1963 - 07.03.2022",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/dominiuk-leonid-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Драмарецький Олександр Петрович",
+        "dates":  "01.10.1977 - 02.02.2023",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/dramaretskyi-oleksandr-petrovych.jpg"
+    },
+    {
+        "name":  "Дубровський Юрій Леонідович",
+        "dates":  "06.10.1972 - 18.05.2023",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/dubrovskyi-iurii-leonidovych.jpg"
+    },
+    {
+        "name":  "Дутчак Роман Ігорович",
+        "dates":  "04.10.1992 - 16.12.2023",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/dutchak-roman-ihorovych.jpg"
+    },
+    {
+        "name":  "Ергешов Руслан Султанбекович",
+        "dates":  "24.09.1985 - 03.11.2023",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/erheshov-ruslan-sultanbekovych.jpg"
+    },
+    {
+        "name":  "Євстратов Ярослав Валерійович",
+        "dates":  "06.08.1973 - 20.12.2024",
+        "season":  "dec-jan-feb",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Єфіменко Василь Вікторович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Єфімова (Громова) Анастасія Андріївна",
+        "dates":  "22.01.1984 - 22.03.2025",
+        "season":  "mar-apr-may",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Железко Євгеній Вікторович",
+        "dates":  "06.12.1973",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/zhelezko-ievhenii-viktorovych.jpg"
+    },
+    {
+        "name":  "Живкович Владислав Хайдарович",
+        "dates":  "01.12.2014",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/02-18-zhyvkovych-vladyslav-khaidarovych.jpg"
+    },
+    {
+        "name":  "Жигайло Євген Олександрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/zhyhailo-ievhen-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Жирний Назар Сергійович",
+        "dates":  "20.09.2002 - 23.02.2026",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/zhyrnyi-nazar-serhiiovych.jpg"
+    },
+    {
+        "name":  "Жиров Сергій Вікторович",
+        "dates":  "12.03.2022",
+        "season":  "mar-apr-may",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Жмур Олександр Віталійович",
+        "dates":  "29.07.2003 - 09.06.2023 - 25.04.2023 - 18.01.2024",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/zhmur-oleksandr-vitaliiovych.jpg"
+    },
+    {
+        "name":  "Журавльов Юрій Володимирович",
+        "dates":  "12.05.1973 - 26.05.2018",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/zhuravlov-iurii-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Заіка Юрій Миколайович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/zaika-iurii-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Запольський Тарас Володимирович",
+        "dates":  "18.09.1994 - 03.04.2022",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/zapolskyi-taras-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Захаренко Олександр Миколайович",
+        "dates":  "04.07.1967 - 23.06.2024",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/zakharenko-oleksandr-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Зеленський Євгеній Олександрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/zelenskyi-ievhenii-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Зінковський Сергій Олександрович",
+        "dates":  "28.02.2024",
+        "season":  "dec-jan-feb",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/02-21-zinkovskyi-serhii-oleksandrovych.png"
+    },
+    {
+        "name":  "Зінченко Руслан Васильович",
+        "dates":  "02.01.2024",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/zinchenko-ruslan-vasylovych.jpg"
+    },
+    {
+        "name":  "Золотарьов Євгеній Михайлович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/zolotarov-ievhenii-mykhailovych.jpg"
+    },
+    {
+        "name":  "Іконніков Сергій Русланович",
+        "dates":  "05.08.2022 - 20.03.2023 - 09.10.2023 - 07.12.2023 - 08.12.2023",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/ikonnikov-serhii-ruslanovych.jpg"
+    },
+    {
+        "name":  "Калюжний Володимир Юрійович",
+        "dates":  "19.07.1970 - 04.12.2024",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kaliuzhnyi-volodymyr-iuriiovych.jpg"
+    },
+    {
+        "name":  "Каменюка Олександр Сергійович",
+        "dates":  "11.07.2025 - 20.12.2017 - 04.07.2024 - 05.04.2025 - 06.05.2025",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kameniuka-oleksandr-serhiiovych.jpg"
+    },
+    {
+        "name":  "Каплунов Дмитро Віталійович",
+        "dates":  "12.10.2017 - 03.12.2019",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/12-01-kaplunov-dmytro-vitaliiovych.jpg"
+    },
+    {
+        "name":  "Каракай Юрій Віталійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/karakai-iurii-vitaliiovych.jpg"
+    },
+    {
+        "name":  "Караульний Андрій Володимирович",
+        "dates":  "02.04.1978 - 11.03.2024",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/karaulnyi-andrii-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Касьяненко Олексій Юрійович",
+        "dates":  "28.10.1977 - 29.06.2022",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kasianenko-oleksii-iuriiovych.jpg"
+    },
+    {
+        "name":  "Киричук Максим Юрійович",
+        "dates":  "05.04.2022 - 07.03.2024",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kyrychuk-maksym-iuriiovych.jpg"
+    },
+    {
+        "name":  "Кирлиця Олександр Григорович",
+        "dates":  "29.11.1978 - 23.06.2024",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kyrlytsia-oleksandr-hryhorovych.jpg"
+    },
+    {
+        "name":  "Кирпач Артем Володимирович",
+        "dates":  "27.05.1988 - 19.08.2022",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kyrpach-artem-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Кінаш Орест Мирославович",
+        "dates":  "18.01.2014",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kinash-orest-myroslavovych.jpg"
+    },
+    {
+        "name":  "Кіреєв Антон Аркадійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kireiev-anton-arkadiiovych.jpg"
+    },
+    {
+        "name":  "Кісельов Володимир Володимирович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Кісельов Ігор Олександрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Кісілішин Олексій Олександрович",
+        "dates":  "25.07.1996 - 29.07.2022",
+        "season":  "jun-jul-aug",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/kisilishyn-oleksii-oleksandrovych.png"
+    },
+    {
+        "name":  "Кобченко Олег Олександрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/02-16-kobchenko-oleh-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Коваленко Олександр Олексійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kovalenko-oleksandr-oleksiiovych.jpg"
+    },
+    {
+        "name":  "Ковалишин Олег Ярославович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kovalyshyn-oleh-iaroslavovych.jpg"
+    },
+    {
+        "name":  "Коваль Андрій Любомирович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/koval-andrii-liubomyrovych.jpg"
+    },
+    {
+        "name":  "Ковтун Олександр Геннадійович",
+        "dates":  "23.02.2023",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kovtun-oleksandr-hennadiiovych.jpg"
+    },
+    {
+        "name":  "Ковтун Тарас Миколайович",
+        "dates":  "05.08.1975 - 13.04.2025 - 30.05.2025",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kovtun-taras-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Ковшар Станіслав Вікторович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kovshar-stanislav-viktorovych.jpg"
+    },
+    {
+        "name":  "Козачук Владислав Валентинович",
+        "dates":  "26.09.2000 - 22.02.2024",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kozachuk-vladyslav-valentynovych.jpg"
+    },
+    {
+        "name":  "Колендзян Ігор Анатолійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Колісник Микита Станіславович",
+        "dates":  "10.09.1999 - 15.01.2023",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kolisnyk-mykyta-stanislavovych.jpg"
+    },
+    {
+        "name":  "Кондель Данііл Олексійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kondel-daniil-oleksiiovych.jpg"
+    },
+    {
+        "name":  "Кононенко Іван Володимирович",
+        "dates":  "26.07.1983 - 25.11.2024",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kononenko-ivan-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Копил Ігор Ігорович",
+        "dates":  "18.06.1985 - 27.08.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kopyl-ihor-ihorovych.jpg"
+    },
+    {
+        "name":  "Коренчук Валентин Іванович",
+        "dates":  "31.08.1976 - 27.04.2024",
+        "season":  "mar-apr-may",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Корнієнко Богдан Іванович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/korniienko-bohdan-ivanovych1.png"
+    },
+    {
+        "name":  "Коробенко Ростислав Юрійович",
+        "dates":  "25.09.1995 - 26.12.2022",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/korobenko-rostyslav-iuriiovych.jpg"
+    },
+    {
+        "name":  "Коротюк Юрій Вікторович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/12-28-korotiuk-iurii-viktorovych.png"
+    },
+    {
+        "name":  "Костаков Сергій Юрійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kostakov-serhii-iuriiovych.jpg"
+    },
+    {
+        "name":  "Костенко Андрій Григорович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kostenko-andrii-hryhorovych.jpg"
+    },
+    {
+        "name":  "Коцюбайло Дмитро Іванович",
+        "dates":  "01.11.1995 - 07.03.2023",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kotsiubailo-dmytro-ivanovych.jpg"
+    },
+    {
+        "name":  "Кравченко Андрій Анатолійович",
+        "dates":  "09.03.1981 - 03.04.2022",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kravchenko-andrii-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Кравченко Олексій Вікторович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/12-25-kravchenko-oleksii-viktorovych.jpg"
+    },
+    {
+        "name":  "Кравчук Ігор Сергійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kravchuk-ihor-serhiiovych.jpg"
+    },
+    {
+        "name":  "Красніков Володимир Миколайович",
+        "dates":  "04.01.1981 - 18.04.2025 - 28.12.2024",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/krasnikov-volodymyr-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Крикуненко Олександр Валерійович",
+        "dates":  "04.03.1974 - 07.05.2022",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/krykunenko-oleksandr-valeriiovych.jpg"
+    },
+    {
+        "name":  "Кузнецов Вадим Олександрович",
+        "dates":  "29.05.1999 - 18.06.2025",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kuznetsov-vadym-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Кузьменко Григорій Андрійович",
+        "dates":  "20.08.1998 - 29.05.2025 - 14.08.2024",
+        "season":  "mar-apr-may",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Куліков Денис Олександрович",
+        "dates":  "04.04.1986 - 19.08.2022",
+        "season":  "jun-jul-aug",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/kulikov-denys-oleksandrovych.png"
+    },
+    {
+        "name":  "Кулінський Сергій Іванович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kulinskyi-serhii-ivanovych.jpg"
+    },
+    {
+        "name":  "Купцов Микита Сергійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kuptsov-mykyta-serhiiovych.jpg"
+    },
+    {
+        "name":  "Курочкін Всеволод Сергійович",
+        "dates":  "04.07.1993 - 25.12.2023",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kurochkin-vsevolod-serhiiovych.jpg"
+    },
+    {
+        "name":  "Кутовий Іван Дмитрович",
+        "dates":  "30.11.2020 - 13.01.2014 - 27.10.2023 - 18.07.1999 - 06.10.2000 - 11.08.2015 - 23.03.2017 - 18.03.2023",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/kutovyi-ivan-dmytrovych.jpg"
+    },
+    {
+        "name":  "Кухарєв Анатолій Анатолійович",
+        "dates":  "12.03.1981 - 18.09.2025",
+        "season":  "sep-oct-nov",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/kukhariev-anatolii-anatoliiovych.png"
+    },
+    {
+        "name":  "Ластівка Руслан Олександрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/lastivka-ruslan-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Лацинніков Андрій Іванович",
+        "dates":  "10.12.1970 - 16.03.2022",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/latsynnikov-andrii-ivanovych.jpg"
+    },
+    {
+        "name":  "Левицький В’ячеслав Миколайович",
+        "dates":  "15.08.2014",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/levytskyi-viacheslav-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Левченко Володимир Васильович",
+        "dates":  "19.07.1976 - 09.02.2025 - 24.02.2022",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/levchenko-volodymyr-vasylovych.jpg"
+    },
+    {
+        "name":  "Лещук Олександр Іванович",
+        "dates":  "23.03.1979 - 13.07.2023",
+        "season":  "jun-jul-aug",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Лизя Максим Михайлович",
+        "dates":  "28.05.1979 - 12.12.2022",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/lyzia-maksym-mykhailovych.jpg"
+    },
+    {
+        "name":  "Лисак Ігор Володимирович",
+        "dates":  "16.10.2024 - 14.06.1972 - 21.12.1994",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/lysak-ihor-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Лисанський Юрій Миколайович",
+        "dates":  "14.03.1970",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/lysanskyi-iurii-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Лисенко Євген Вадимович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/lysenko-ievhen-vadymovych.jpg"
+    },
+    {
+        "name":  "Литвинчук Юрій Анатолійович",
+        "dates":  "30.05.1970 - 27.07.2024",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/lytvynchuk-iurii-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Литовченко Андрій Олександрович",
+        "dates":  "06.09.1988 - 12.07.2022 - 13.03.2022 - 14.02.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/lytovchenko-andrii-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Личак Вячеслав Михайлович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/lychak-viacheslav-mykhailovych.jpg"
+    },
+    {
+        "name":  "Лопатін Олексій Володимирович",
+        "dates":  "09.09.1968 - 15.05.2022",
+        "season":  "mar-apr-may",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/lopatin-oleksii-volodymyrovych.png"
+    },
+    {
+        "name":  "Лопухов Олег Валентинович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/lopukhov-oleh-valentynovych.jpg"
+    },
+    {
+        "name":  "Лошак Дмитро Іванович",
+        "dates":  "06.02.1988 - 15.11.2023",
+        "season":  "sep-oct-nov",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Лубський Станіслав Вікторович",
+        "dates":  "25.02.2022",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/lubskyi-stanislav-viktorovych.jpg"
+    },
+    {
+        "name":  "Лужевський Руслан Михайлович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/luzhevskyi-ruslan-mykhailovych.jpg"
+    },
+    {
+        "name":  "Лупаїна Олександр Григорович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/lupaina-oleksandr-hryhorovych.jpg"
+    },
+    {
+        "name":  "Макаренко Олександр Олександрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/makarenko-oleksandr-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Макеєв Олександр Сергійович",
+        "dates":  "25.01.1978 - 10.07.2022",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/makeiev-oleksandr-serhiiovych.jpg"
+    },
+    {
+        "name":  "Макідон Віктор Михайлович",
+        "dates":  "05.11.1969 - 22.07.2014",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/makidon-viktor-mykhailovych.jpg"
+    },
+    {
+        "name":  "Малахов Олексій Сергійович",
+        "dates":  "13.03.2002 - 09.03.2025 - 20.05.2025",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/malakhov-oleksii-serhiiovych.jpg"
+    },
+    {
+        "name":  "Мартинюк Юрій Іванович",
+        "dates":  "06.05.1984 - 19.09.2025",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/martyniuk-iurii-ivanovych.jpg"
+    },
+    {
+        "name":  "Марчук Олександр Сергійович",
+        "dates":  "14.01.1998 - 10.06.2023 - 17.07.2023 - 27.11.2024",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/marchuk-oleksandr-serhiiovych.jpg"
+    },
+    {
+        "name":  "Маслак Олександр Вікторович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/maslak-oleksandr-viktorovych1.png"
+    },
+    {
+        "name":  "Масюк Іван Володимирович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/masiuk-ivan-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Матвєєв Сергій Вікторович",
+        "dates":  "09.04.1988 - 26.12.2022",
+        "season":  "dec-jan-feb",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/matvieiev-serhii-viktorovych.png"
+    },
+    {
+        "name":  "Медведь Дмитро Володимирович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/medved-dmytro-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Мельник Віталій Дмитрович",
+        "dates":  "17.11.2023",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/melnyk-vitalii-dmytrovych.jpg"
+    },
+    {
+        "name":  "Мельничук Євген Михайлович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/02-18-melnychuk-ievhen-mykhailovych.png"
+    },
+    {
+        "name":  "Мельничук Олег Георгійович",
+        "dates":  "14.06.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/01-26-melnychuk-oleh-heorhiiovych.jpg"
+    },
+    {
+        "name":  "Мельничук Олег Петрович",
+        "dates":  "20.06.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/melnychuk-oleh-petrovych.jpg"
+    },
+    {
+        "name":  "Метлухін Вадим Дмитрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/metlukhin-vadym-dmytrovych.jpg"
+    },
+    {
+        "name":  "Микуліч Богдан Олексійович",
+        "dates":  "07.08.1991 - 12.07.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/mykulich-bohdan-oleksiiovych.jpg"
+    },
+    {
+        "name":  "Миронов Олексій Валерійович",
+        "dates":  "19.02.1985 - 10.04.2024",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/myronov-oleksii-valeriiovych.jpg"
+    },
+    {
+        "name":  "Михалюк Антон В\u0027ячеславович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/mykhaliuk-anton-viacheslavovych.jpg"
+    },
+    {
+        "name":  "Мішкін Володимир Степанович",
+        "dates":  "12.11.1970 - 12.12.2022 - 24.02.2022 - 26.02.2022",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/mishkin-volodymyr-stepanovych.jpg"
+    },
+    {
+        "name":  "Могилко Костянтин Вікторович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/mohylko-kostiantyn-viktorovych.jpg"
+    },
+    {
+        "name":  "Мойсеєнко Анатолій Степанович",
+        "dates":  "15.02.1977 - 28.04.2023",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/moiseienko-anatolii-stepanovych.jpg"
+    },
+    {
+        "name":  "Морозов Андрій Валерійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/morozov-andrii-valeriiovych.jpg"
+    },
+    {
+        "name":  "Московка Олександр Юрійович",
+        "dates":  "03.05.1990 - 13.07.2025",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/moskovka-oleksandr-iuriiovych.jpg"
+    },
+    {
+        "name":  "Музика Валерій Олександрович",
+        "dates":  "13.06.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/muzyka-valerii-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Мунаєв Дмитро Олександрович",
+        "dates":  "02.03.2022",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/munaiev-dmytro-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Муренко Євген Юрійович",
+        "dates":  "04.01.1987 - 09.08.2023 - 05.04.2011 - 21.10.2010 - 23.10.2008 - 13.10.2009 - 27.11.2024 - 25.01.2024 - 20.11.2022",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/murenko-ievhen-iuriiovych.jpg"
+    },
+    {
+        "name":  "Нагайко Костянтин Олександрович",
+        "dates":  "17.07.1971 - 13.10.2023 - 25.02.2022",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/nahaiko-kostiantyn-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Найдух Юрій Богданович",
+        "dates":  "28.04.1984 - 13.07.2023 - 24.02.2022 - 26.02.2022",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/naidukh-iurii-bohdanovych.jpg"
+    },
+    {
+        "name":  "Нарожний Олександр Васильович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Нахаба Андрій Анатолійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/nakhaba-andrii-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Неверовський Олександр Петрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/02-07-neverovskyi-oleksandr-petrovych.jpg"
+    },
+    {
+        "name":  "Несольоний Михайло Михайлович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Нехаєнко Дмитро Михайлович",
+        "dates":  "11.04.1980 - 29.12.2023",
+        "season":  "dec-jan-feb",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/nekhaienko-dmytro-mykhailovych.png"
+    },
+    {
+        "name":  "Нижник Дмитро Романович",
+        "dates":  "30.04.2022",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/nyzhnyk-dmytro-romanovych.jpg"
+    },
+    {
+        "name":  "Новосьолов Дмитро Михайлович",
+        "dates":  "17.08.1975 - 11.12.2025",
+        "season":  "dec-jan-feb",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/novosolov-dmytro-mykhailovych.png"
+    },
+    {
+        "name":  "Нога Олександр Іванович",
+        "dates":  "14.04.1986 - 14.12.2024",
+        "season":  "dec-jan-feb",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Овод Олександра Володимирович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Огієнко Михайло Михайлович",
+        "dates":  "11.06.1993 - 01.07.2023 - 23.08.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/ohiienko-mykhailo-mykhailovych.jpg"
+    },
+    {
+        "name":  "Оксанченко Олександр Якович",
+        "dates":  "26.04.1968 - 25.02.2022",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/oksanchenko-oleksandr-iakovych.jpg"
+    },
+    {
+        "name":  "Олійник Ярослав Олексійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/oliinyk-iaroslav-oleksiiovych.jpg"
+    },
+    {
+        "name":  "Онищенко Андрій Миколайович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/onyshchenko-andrii-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Онікієнко Олег Олександрович",
+        "dates":  "28.03.1970 - 15.08.2014 - 17.03.2014",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/onikiienko-oleh-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Оністрат Остап Андрійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Оніщенко Валерій Миколайович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/onishchenko-valerii-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Орищенко Роман Михайлович",
+        "dates":  "28.01.1978 - 02.07.2025",
+        "season":  "jun-jul-aug",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/oryshchenko-roman-mykhailovych.png"
+    },
+    {
+        "name":  "Павліченко Сергій Дмитрович",
+        "dates":  "07.10.1992 - 18.11.2023",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/pavlichenko-serhii-dmytrovych.jpg"
+    },
+    {
+        "name":  "Падюков Альберт Володимирович",
+        "dates":  "01.03.1971",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/padiukov-albert-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Панченко Сергій Олександрович",
+        "dates":  "24.04.1992 - 14.08.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/panchenko-serhii-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Пархоменко Микита Сергійович",
+        "dates":  "26.02.1998 - 23.07.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/parkhomenko-mykyta-serhiiovych.jpg"
+    },
+    {
+        "name":  "Пархоменко Ростислав Олександрович",
+        "dates":  "17.05.1993 - 26.06.2023",
+        "season":  "jun-jul-aug",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Пелих Віталій Володимирович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/pelykh-vitalii-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Пеліпас Станіслав Ігорович",
+        "dates":  "25.07.1987 - 06.09.2022",
+        "season":  "sep-oct-nov",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Петькун Анатолій Петрович",
+        "dates":  "23.08.1968 - 03.11.2024",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/petkun-anatolii-petrovych.jpg"
+    },
+    {
+        "name":  "Пилипенко Павло Миколайович",
+        "dates":  "29.10.1968 - 25.07.2025 - 02.04.2023 - 01.03.2023 - 11.01.2024 - 14.07.2024 - 03.06.2026",
+        "season":  "jun-jul-aug",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/pylypenko-pavlo-mykolaiovych.png"
+    },
+    {
+        "name":  "Платаний Сергій Сергійович",
+        "dates":  "21.08.2000 - 27.11.2024",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/platanyi-serhii-serhiiovych.jpg"
+    },
+    {
+        "name":  "Погребняк Анатолій Володимирович",
+        "dates":  "11.11.1975 - 12.11.2025",
+        "season":  "sep-oct-nov",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/pohrebniak-anatolii-volodymyrovych.png"
+    },
+    {
+        "name":  "Поливаний Віталій Григорович",
+        "dates":  "23.05.1991 - 30.10.2024",
+        "season":  "sep-oct-nov",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Поліщук Сергій Петрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/polishchuk-serhii-petrovych.jpg"
+    },
+    {
+        "name":  "Поліщук Сергій Юрійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Полонський Віталій Анатолійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/polonskyi-vitalii-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Портянко Олександр Олексійович",
+        "dates":  "13.07.1971 - 09.02.2025",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/portianko-oleksandr-oleksiiovych.jpg"
+    },
+    {
+        "name":  "Пригодюк Михайло Григорович",
+        "dates":  "19.11.1970 - 02.08.2025",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/pryhodiuk-mykhailo-hryhorovych.jpg"
+    },
+    {
+        "name":  "Прийма Олександр Віталійович",
+        "dates":  "02.12.1989 - 29.03.2022",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/pryima-oleksandr-vitaliiovych.jpg"
+    },
+    {
+        "name":  "Примаченко Володимир Васильович",
+        "dates":  "13.01.2023 - 08.07.2023 - 29.08.2025",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/prymachenko-volodymyr-vasylovych.jpg"
+    },
+    {
+        "name":  "Приходько Іван Васильович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Пузановський Ігор Анатолійович",
+        "dates":  "05.04.2022 - 21.10.2022",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/puzanovskyi-ihor-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Пурик Володимир Анатолійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/puryk-volodymyr-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Пурик Сергій Юрійович",
+        "dates":  "13.12.2024",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/puryk-serhii-iuriiovych.jpg"
+    },
+    {
+        "name":  "Пушняк Павло Анатолійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/pushniak-pavlo-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Рибалка Володимир Вадимович",
+        "dates":  "26.08.2024",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/rybalka-volodymyr-vadymovych.jpg"
+    },
+    {
+        "name":  "Роговець Дмитро Петрович",
+        "dates":  "02.04.1983 - 12.05.2026",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/rohovets-dmytro-petrovych.jpg"
+    },
+    {
+        "name":  "Романенко Дмитро Сергійович",
+        "dates":  "12.09.1982 - 17.10.2022",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/romanenko-dmytro-serhiiovych.jpg"
+    },
+    {
+        "name":  "Романчук Антон Сергійович",
+        "dates":  "02.11.1986 - 20.11.2024",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/romanchuk-anton-serhiiovych.jpg"
+    },
+    {
+        "name":  "Рябокінь Василь Васильович",
+        "dates":  "21.06.1963 - 31.07.2014",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/riabokin-vasyl-vasylovych.jpg"
+    },
+    {
+        "name":  "Савченко Олексій Володимирович",
+        "dates":  "20.01.2025",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/savchenko-oleksii-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Самборський Антон (Матітьягу) Васильович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/samborskyi-anton-matitiahu-vasylovych.jpg"
+    },
+    {
+        "name":  "Самутін Тарас Григорович",
+        "dates":  "23.10.2024",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/samutin-taras-hryhorovych.jpg"
+    },
+    {
+        "name":  "Сапетко Микола Олександрович",
+        "dates":  "07.05.2022 - 12.08.2024",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/sapetko-mykola-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Свіжук Сергій Васильович",
+        "dates":  "25.06.1979 - 18.07.2025",
+        "season":  "jun-jul-aug",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/svizhuk-serhii-vasylovych.png"
+    },
+    {
+        "name":  "Севостьянов Микола Анатолійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/sevostianov-mykola-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Семененко Олег Володимирович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/semenenko-oleh-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Семенець Олександр Сергійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/semenets-oleksandr-serhiiovych.jpg"
+    },
+    {
+        "name":  "Сидоренко Микола Валентинович",
+        "dates":  "28.12.1995 - 13.01.2025",
+        "season":  "dec-jan-feb",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Синельник Олександр Олександрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/synelnyk-oleksandr-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Скалун Ернест Русланович",
+        "dates":  "12.10.1998 - 12.10.2022",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/skalun-ernest-ruslanovych.jpg"
+    },
+    {
+        "name":  "Скок Євген Олександрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/skok-ievhen-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Скрека Сергій Миколайович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/skreka-serhii-mykolaiovych.jpg"
+    },
+    {
+        "name":  "Слугоцький Ростислав Володимирович",
+        "dates":  "06.07.1978 - 01.07.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/sluhotskyi-rostyslav-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Сова Сергій Олександрович",
+        "dates":  "13.06.1986 - 19.04.2022",
+        "season":  "mar-apr-may",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Соколенко Андрій Олексійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/sokolenko-andrii-oleksiiovych.jpg"
+    },
+    {
+        "name":  "Солонський Владислав Володимирович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/solonskyi-vladyslav-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Стволов Дмитро Вікторович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/stvolov-dmytro-viktorovych.jpg"
+    },
+    {
+        "name":  "Степанець Дмитро Олександрович",
+        "dates":  "27.10.1987 - 03.09.2024 - 24.02.2022 - 20.01.2025",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/stepanets-dmytro-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Степанюк Руслан Борисович",
+        "dates":  "31.08.1983 - 15.10.2024",
+        "season":  "sep-oct-nov",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/stepaniuk-ruslan-borysovych.png"
+    },
+    {
+        "name":  "Стефанишин Богдан Євгенович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Сухачов Олексій Юрійович",
+        "dates":  "20.10.1990 - 14.03.2025",
+        "season":  "mar-apr-may",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/sukhachov-oleksii-iuriiovych.png"
+    },
+    {
+        "name":  "Сухенко Максим Володимирович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/sukhenko-maksym-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Сушко Дмитро Романович",
+        "dates":  "11.11.2024",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/sushko-dmytro-romanovych.jpg"
+    },
+    {
+        "name":  "Тарахкало Олег Леонідович",
+        "dates":  "04.06.1976 - 13.04.2022 - 25.03.2015 - 29.09.2023",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/tarakhkalo-oleh-leonidovych.jpg"
+    },
+    {
+        "name":  "Теменік Роман Іванович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/temenik-roman-ivanovych.jpg"
+    },
+    {
+        "name":  "Теплюк Владислав Васильович",
+        "dates":  "01.11.1990 - 12.05.2024",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/tepliuk-vladyslav-vasylovych.jpg"
+    },
+    {
+        "name":  "Терещенко Тимофій Володимирович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Терниця Олександр Вікторович",
+        "dates":  "05.10.1975 - 08.10.2024",
+        "season":  "sep-oct-nov",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Ткаченко Ігор Іванович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/tkachenko-ihor-ivanovych.jpg"
+    },
+    {
+        "name":  "Третьяков Володимир Валерійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Трощий Андрій Леонідович",
+        "dates":  "11.03.1968 - 13.03.2022",
+        "season":  "mar-apr-may",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Федотов Андрій Вікторович",
+        "dates":  "24.02.2022",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/fedotov-andrii-viktorovych.jpg"
+    },
+    {
+        "name":  "Фенько Петро Іванович",
+        "dates":  "28.02.1980 - 30.01.2025",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/fenko-petro-ivanovych.jpg"
+    },
+    {
+        "name":  "Фесечко Назар Леонідович",
+        "dates":  "04.10.1978 - 18.07.2025",
+        "season":  "jun-jul-aug",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/fesechko-nazar-leonidovych.png"
+    },
+    {
+        "name":  "Філіпов Олег Анатолійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/filipov-oleh-anatoliiovych.jpg"
+    },
+    {
+        "name":  "Філіппов Ігор Олександрович",
+        "dates":  "08.07.1989 - 08.09.2022",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/filippov-ihor-oleksandrovych.jpg"
+    },
+    {
+        "name":  "Філончук Євгеній В’ячеславович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/filonchuk-ievhenii-viacheslavovych.jpg"
+    },
+    {
+        "name":  "Фішельзон Володимир Володимирович",
+        "dates":  "22.09.1972 - 13.12.2022 - 25.02.2023 - 04.08.2023 - 24.02.2022",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/fishelzon-volodymyr-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Фомінов Кирило Володимирович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/fominov-kyrylo-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Харкавенко Богдан Миколайович",
+        "dates":  "04.10.1983 - 25.02.2025",
+        "season":  "dec-jan-feb",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/kharkavenko-bohdan-mykolaiovych.png"
+    },
+    {
+        "name":  "Хованський Михайло Валентинович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/khovanskyi-mykhailo-valentynovych.jpg"
+    },
+    {
+        "name":  "Хоменко Святослав Ігорович",
+        "dates":  "21.02.1990 - 23.05.2022",
+        "season":  "mar-apr-may",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Хрещик Віталій Вікторович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/khreshchyk-vitalii-viktorovych.jpg"
+    },
+    {
+        "name":  "Цанько Богдан Валентинович",
+        "dates":  "24.10.2023 - 20.04.2023 - 19.05.2023 - 30.05.2023",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/tsanko-bohdan-valentynovych.jpg"
+    },
+    {
+        "name":  "Цвітун Дмитро Володимирович",
+        "dates":  "09.11.2001",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/02-26-tsvitun-dmytro-volodymyrovych.jpg"
+    },
+    {
+        "name":  "Цимбал Сергій Володимирович",
+        "dates":  "26.02.1986 - 07.10.2014",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpeg",
+        "photo":  "./memorial-silence/photos/tsymbal-serhii-volodymyrovych.jpeg"
+    },
+    {
+        "name":  "Цитлішвілі Олег Ігорович",
+        "dates":  "21.01.1991 - 12.11.2024",
+        "season":  "sep-oct-nov",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Цівірко Дмитро Петрович",
+        "dates":  "23.01.1983 - 13.11.2024",
+        "season":  "sep-oct-nov",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/tsivirko-dmytro-petrovych.jpg"
+    },
+    {
+        "name":  "Черноконь Олег Євгенович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/chernokon-oleh-ievhenovych.jpg"
+    },
+    {
+        "name":  "Чибінєєв Валерій Вікторович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/chybinieiev-valerii-viktorovych.jpg"
+    },
+    {
+        "name":  "Чорноок Петро Віталійович",
+        "dates":  "18.11.1975 - 20.01.2024",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/chornook-petro-vitaliiovych.jpg"
+    },
+    {
+        "name":  "Шевченко Анатолій Вікторович",
+        "dates":  "22.01.1987 - 23.10.2024",
+        "season":  "sep-oct-nov",
+        "status":  "png-priority",
+        "ext":  ".png",
+        "photo":  "./memorial-silence/photos/shevchenko-anatolii-viktorovych.png"
+    },
+    {
+        "name":  "Шевченко Станіслав Валерійович",
+        "dates":  "12.06.1985 - 21.01.2024",
+        "season":  "dec-jan-feb",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/shevchenko-stanislav-valeriiovych.jpg"
+    },
+    {
+        "name":  "Шевченко Юлія Андріївна",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/shevchenko-iuliia-andriivna.jpg"
+    },
+    {
+        "name":  "Шевчук Віктор Сергійович",
+        "dates":  "22.04.1987 - 16.04.2025 - 23.08.2025",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/shevchuk-viktor-serhiiovych.jpg"
+    },
+    {
+        "name":  "Шемета Іван Володимирович",
+        "dates":  "20.01.1985 - 01.03.2025",
+        "season":  "mar-apr-may",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Шишко Олександр Сергійович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/shyshko-oleksandr-serhiiovych.jpg"
+    },
+    {
+        "name":  "Шостак Георгій Юрійович",
+        "dates":  "14.02.1973 - 19.03.2025",
+        "season":  "mar-apr-may",
+        "status":  "fallback-photo",
+        "ext":  ".jpg",
+        "photo":  "./memorial-silence/photos/shostak-heorhii-iuriiovych.jpg"
+    },
+    {
+        "name":  "Шумський Владислав Юрійович",
+        "dates":  "28.03.1992 - 16.07.2023",
+        "season":  "jun-jul-aug",
+        "status":  "fallback-photo",
+        "ext":  ".jpeg",
+        "photo":  "./memorial-silence/photos/shumskyi-vladyslav-iuriiovych.jpeg"
+    },
+    {
+        "name":  "Щігарцов Руслан Ігорович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Юхан Віталій Ігорович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Явнюк Олександр Дмитрович",
+        "dates":  "25.08.2001 - 08.01.2025 - 17.12.2024 - 31.01.2025",
+        "season":  "dec-jan-feb",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Якименко Віктор Валентинович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Яковенко Сергій Володимирович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Яндвайкін Олексій Вікторович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Яницький Олександр Ігорович",
+        "dates":  "23.12.1991 - 08.09.2022",
+        "season":  "sep-oct-nov",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Яременко Анатолій Васильович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Яценко Олександр Вікторович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    },
+    {
+        "name":  "Яценко Юрій Петрович",
+        "dates":  "",
+        "season":  "unknown",
+        "status":  "missing",
+        "ext":  "",
+        "photo":  ""
+    }
+]

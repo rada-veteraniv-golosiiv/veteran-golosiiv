@@ -1,0 +1,349 @@
+﻿# Опись портретов по сезонам (приоритет .png -> .jpg)
+
+- Всего записей: **327**
+- Выбрано .png: **34**
+- Выбрано .jpg/.jpeg: **248**
+- Без локального фото: **45**
+
+## dec-jan-feb (55)
+
+- [x] Бенедищук Сергій Васильович — 14.01.2025 — `./memorial-silence/photos/benedyshchuk-serhii-vasylovych.jpg`
+- [x] Битка Олександр Віталійович — 06.11.2000 - 25.02.2022 — `./memorial-silence/photos/bytka-oleksandr-vitaliiovych.png`
+- [ ] Бойко Юрій Валерійович — 06.11.2000 - 25.02.2022 — ``
+- [x] Бондар Сергій Дмитрович — 25.04.2024 - 24.02.2022 — `./memorial-silence/photos/bondar-serhii-dmytrovych.jpg`
+- [x] Бригунець Дмитро Вікторович — 11.05.1979 - 29.12.2024 — `./memorial-silence/photos/bryhunets-dmytro-viktorovych.jpg`
+- [x] Волошин Роман Владиславович — 02.02.2024 — `./memorial-silence/photos/voloshyn-roman-vladyslavovych.jpg`
+- [x] Ворожбян Володимир Миколайович — 18.12.1968 - 17.02.2024 — `./memorial-silence/photos/vorozhbian-volodymyr-mykolaiovych.jpg`
+- [x] Галака Максим Олександрович — 28.06.2023 - 29.12.2023 - 06.11.2023 — `./memorial-silence/photos/halaka-maksym-oleksandrovych.jpg`
+- [x] Гончаренко Олексій Сергійович — 23.06.1989 - 18.01.2023 — `./memorial-silence/photos/honcharenko-oleksii-serhiiovych.jpg`
+- [x] Горбовцов Станіслав Валерійович — 01.06.1992 - 23.12.2022 — `./memorial-silence/photos/horbovtsov-stanislav-valeriiovych.jpg`
+- [x] Грибаков Сергій Володимирович — 27.01.1984 — `./memorial-silence/photos/hrybakov-serhii-volodymyrovych.jpg`
+- [x] Гудименко Василь Миколайович — 07.05.1981 - 01.01.2023 — `./memorial-silence/photos/hudymenko-vasyl-mykolaiovych.jpg`
+- [x] Гурський Роман Віталійович — 13.03.1985 - 13.12.2023 — `./memorial-silence/photos/hurskyi-roman-vitaliiovych.jpg`
+- [x] Гуртовий Сергій Іванович — 24.06.1980 - 12.02.2023 — `./memorial-silence/photos/hurtovyi-serhii-ivanovych.jpg`
+- [x] Демедась Анатолій Петрович — 06.03.1975 - 20.12.2025 — `./memorial-silence/photos/demedas-anatolii-petrovych.jpg`
+- [x] Довгопол Антон Андрійович — 10.10.1986 - 19.01.2023 - 29.04.2022 - 18.11.2022 — `./memorial-silence/photos/dovhopol-anton-andriiovych.jpg`
+- [x] Дольницький Роман Миронович — 09.01.2023 — `./memorial-silence/photos/dolnytskyi-roman-myronovych.jpg`
+- [x] Драмарецький Олександр Петрович — 01.10.1977 - 02.02.2023 — `./memorial-silence/photos/dramaretskyi-oleksandr-petrovych.jpg`
+- [x] Дутчак Роман Ігорович — 04.10.1992 - 16.12.2023 — `./memorial-silence/photos/dutchak-roman-ihorovych.jpg`
+- [ ] Євстратов Ярослав Валерійович — 06.08.1973 - 20.12.2024 — ``
+- [x] Железко Євгеній Вікторович — 06.12.1973 — `./memorial-silence/photos/zhelezko-ievhenii-viktorovych.jpg`
+- [x] Живкович Владислав Хайдарович — 01.12.2014 — `./memorial-silence/photos/02-18-zhyvkovych-vladyslav-khaidarovych.jpg`
+- [x] Жирний Назар Сергійович — 20.09.2002 - 23.02.2026 — `./memorial-silence/photos/zhyrnyi-nazar-serhiiovych.jpg`
+- [x] Зінковський Сергій Олександрович — 28.02.2024 — `./memorial-silence/photos/02-21-zinkovskyi-serhii-oleksandrovych.png`
+- [x] Зінченко Руслан Васильович — 02.01.2024 — `./memorial-silence/photos/zinchenko-ruslan-vasylovych.jpg`
+- [x] Калюжний Володимир Юрійович — 19.07.1970 - 04.12.2024 — `./memorial-silence/photos/kaliuzhnyi-volodymyr-iuriiovych.jpg`
+- [x] Каменюка Олександр Сергійович — 11.07.2025 - 20.12.2017 - 04.07.2024 - 05.04.2025 - 06.05.2025 — `./memorial-silence/photos/kameniuka-oleksandr-serhiiovych.jpg`
+- [x] Каплунов Дмитро Віталійович — 12.10.2017 - 03.12.2019 — `./memorial-silence/photos/12-01-kaplunov-dmytro-vitaliiovych.jpg`
+- [x] Кінаш Орест Мирославович — 18.01.2014 — `./memorial-silence/photos/kinash-orest-myroslavovych.jpg`
+- [x] Ковтун Олександр Геннадійович — 23.02.2023 — `./memorial-silence/photos/kovtun-oleksandr-hennadiiovych.jpg`
+- [x] Козачук Владислав Валентинович — 26.09.2000 - 22.02.2024 — `./memorial-silence/photos/kozachuk-vladyslav-valentynovych.jpg`
+- [x] Колісник Микита Станіславович — 10.09.1999 - 15.01.2023 — `./memorial-silence/photos/kolisnyk-mykyta-stanislavovych.jpg`
+- [x] Коробенко Ростислав Юрійович — 25.09.1995 - 26.12.2022 — `./memorial-silence/photos/korobenko-rostyslav-iuriiovych.jpg`
+- [x] Курочкін Всеволод Сергійович — 04.07.1993 - 25.12.2023 — `./memorial-silence/photos/kurochkin-vsevolod-serhiiovych.jpg`
+- [x] Кутовий Іван Дмитрович — 30.11.2020 - 13.01.2014 - 27.10.2023 - 18.07.1999 - 06.10.2000 - 11.08.2015 - 23.03.2017 - 18.03.2023 — `./memorial-silence/photos/kutovyi-ivan-dmytrovych.jpg`
+- [x] Левченко Володимир Васильович — 19.07.1976 - 09.02.2025 - 24.02.2022 — `./memorial-silence/photos/levchenko-volodymyr-vasylovych.jpg`
+- [x] Лизя Максим Михайлович — 28.05.1979 - 12.12.2022 — `./memorial-silence/photos/lyzia-maksym-mykhailovych.jpg`
+- [x] Лубський Станіслав Вікторович — 25.02.2022 — `./memorial-silence/photos/lubskyi-stanislav-viktorovych.jpg`
+- [x] Матвєєв Сергій Вікторович — 09.04.1988 - 26.12.2022 — `./memorial-silence/photos/matvieiev-serhii-viktorovych.png`
+- [x] Мішкін Володимир Степанович — 12.11.1970 - 12.12.2022 - 24.02.2022 - 26.02.2022 — `./memorial-silence/photos/mishkin-volodymyr-stepanovych.jpg`
+- [x] Нехаєнко Дмитро Михайлович — 11.04.1980 - 29.12.2023 — `./memorial-silence/photos/nekhaienko-dmytro-mykhailovych.png`
+- [x] Новосьолов Дмитро Михайлович — 17.08.1975 - 11.12.2025 — `./memorial-silence/photos/novosolov-dmytro-mykhailovych.png`
+- [ ] Нога Олександр Іванович — 14.04.1986 - 14.12.2024 — ``
+- [x] Оксанченко Олександр Якович — 26.04.1968 - 25.02.2022 — `./memorial-silence/photos/oksanchenko-oleksandr-iakovych.jpg`
+- [x] Портянко Олександр Олексійович — 13.07.1971 - 09.02.2025 — `./memorial-silence/photos/portianko-oleksandr-oleksiiovych.jpg`
+- [x] Пурик Сергій Юрійович — 13.12.2024 — `./memorial-silence/photos/puryk-serhii-iuriiovych.jpg`
+- [x] Савченко Олексій Володимирович — 20.01.2025 — `./memorial-silence/photos/savchenko-oleksii-volodymyrovych.jpg`
+- [ ] Сидоренко Микола Валентинович — 28.12.1995 - 13.01.2025 — ``
+- [x] Федотов Андрій Вікторович — 24.02.2022 — `./memorial-silence/photos/fedotov-andrii-viktorovych.jpg`
+- [x] Фенько Петро Іванович — 28.02.1980 - 30.01.2025 — `./memorial-silence/photos/fenko-petro-ivanovych.jpg`
+- [x] Фішельзон Володимир Володимирович — 22.09.1972 - 13.12.2022 - 25.02.2023 - 04.08.2023 - 24.02.2022 — `./memorial-silence/photos/fishelzon-volodymyr-volodymyrovych.jpg`
+- [x] Харкавенко Богдан Миколайович — 04.10.1983 - 25.02.2025 — `./memorial-silence/photos/kharkavenko-bohdan-mykolaiovych.png`
+- [x] Чорноок Петро Віталійович — 18.11.1975 - 20.01.2024 — `./memorial-silence/photos/chornook-petro-vitaliiovych.jpg`
+- [x] Шевченко Станіслав Валерійович — 12.06.1985 - 21.01.2024 — `./memorial-silence/photos/shevchenko-stanislav-valeriiovych.jpg`
+- [ ] Явнюк Олександр Дмитрович — 25.08.2001 - 08.01.2025 - 17.12.2024 - 31.01.2025 — ``
+
+## mar-apr-may (52)
+
+- [x] Артюх Юрій Іванович — 14.03.2015 — `./memorial-silence/photos/artiukh-iurii-ivanovych.jpg`
+- [x] Балашов Олександр Олегович — 17.02.2023 - 01.05.2023 - 07.03.2024 — `./memorial-silence/photos/balashov-oleksandr-olehovych.jpg`
+- [x] Березніцький Руслан Аркадійович — 29.03.1993 — `./memorial-silence/photos/bereznitskyi-ruslan-arkadiiovych.jpg`
+- [x] Білобров Володимир Васильович — 13.04.2023 — `./memorial-silence/photos/bilobrov-volodymyr-vasylovych.jpg`
+- [x] Боденчук Костянтин Іванович — 25.04.1977 - 08.03.2023 - 20.12.2023 — `./memorial-silence/photos/bodenchuk-kostiantyn-ivanovych.jpg`
+- [ ] Бондар Михайло Миколайович — 23.02.1986 - 21.03.2024 — ``
+- [x] Бурлака Тарас Миколайович — 20.12.1974 - 04.03.2023 — `./memorial-silence/photos/burlaka-taras-mykolaiovych.jpg`
+- [x] Вернигора Андрій Ігорович — 11.12.1992 - 08.03.2026 — `./memorial-silence/photos/vernyhora-andrii-ihorovych.jpg`
+- [x] Вишняк Вячеслав Анатолійович — 06.01.1994 - 24.05.2025 — `./memorial-silence/photos/vyshniak-viacheslav-anatoliiovych.jpg`
+- [x] Волочаєв Денис Олександрович — 22.08.2016 - 23.03.2018 - 03.12.2019 — `./memorial-silence/photos/12-01-volochaiev-denys-oleksandrovych.jpg`
+- [x] Гаєвий Володимир Михайлович — 02.03.1982 - 31.03.2023 — `./memorial-silence/photos/haievyi-volodymyr-mykhailovych.jpg`
+- [x] Ганжа Сергій Миколайович — 10.09.1982 - 18.03.2023 — `./memorial-silence/photos/hanzha-serhii-mykolaiovych.jpg`
+- [x] Горбенко Геннадій Іванович — 14.04.1964 - 06.04.2025 — `./memorial-silence/photos/horbenko-hennadii-ivanovych.png`
+- [x] Гриненко Роман Миколайович — 09.03.1975 - 05.03.2024 — `./memorial-silence/photos/hrynenko-roman-mykolaiovych.jpg`
+- [x] Деркач Юрій Сергійович — 25.09.1997 - 07.03.2022 — `./memorial-silence/photos/derkach-iurii-serhiiovych.jpg`
+- [x] Домінюк Леонід Анатолійович — 13.10.1963 - 07.03.2022 — `./memorial-silence/photos/dominiuk-leonid-anatoliiovych.jpg`
+- [x] Дубровський Юрій Леонідович — 06.10.1972 - 18.05.2023 — `./memorial-silence/photos/dubrovskyi-iurii-leonidovych.jpg`
+- [ ] Єфімова (Громова) Анастасія Андріївна — 22.01.1984 - 22.03.2025 — ``
+- [ ] Жиров Сергій Вікторович — 12.03.2022 — ``
+- [x] Журавльов Юрій Володимирович — 12.05.1973 - 26.05.2018 — `./memorial-silence/photos/zhuravlov-iurii-volodymyrovych.jpg`
+- [x] Запольський Тарас Володимирович — 18.09.1994 - 03.04.2022 — `./memorial-silence/photos/zapolskyi-taras-volodymyrovych.jpg`
+- [x] Іконніков Сергій Русланович — 05.08.2022 - 20.03.2023 - 09.10.2023 - 07.12.2023 - 08.12.2023 — `./memorial-silence/photos/ikonnikov-serhii-ruslanovych.jpg`
+- [x] Караульний Андрій Володимирович — 02.04.1978 - 11.03.2024 — `./memorial-silence/photos/karaulnyi-andrii-volodymyrovych.jpg`
+- [x] Киричук Максим Юрійович — 05.04.2022 - 07.03.2024 — `./memorial-silence/photos/kyrychuk-maksym-iuriiovych.jpg`
+- [x] Ковтун Тарас Миколайович — 05.08.1975 - 13.04.2025 - 30.05.2025 — `./memorial-silence/photos/kovtun-taras-mykolaiovych.jpg`
+- [ ] Коренчук Валентин Іванович — 31.08.1976 - 27.04.2024 — ``
+- [x] Коцюбайло Дмитро Іванович — 01.11.1995 - 07.03.2023 — `./memorial-silence/photos/kotsiubailo-dmytro-ivanovych.jpg`
+- [x] Кравченко Андрій Анатолійович — 09.03.1981 - 03.04.2022 — `./memorial-silence/photos/kravchenko-andrii-anatoliiovych.jpg`
+- [x] Красніков Володимир Миколайович — 04.01.1981 - 18.04.2025 - 28.12.2024 — `./memorial-silence/photos/krasnikov-volodymyr-mykolaiovych.jpg`
+- [x] Крикуненко Олександр Валерійович — 04.03.1974 - 07.05.2022 — `./memorial-silence/photos/krykunenko-oleksandr-valeriiovych.jpg`
+- [ ] Кузьменко Григорій Андрійович — 20.08.1998 - 29.05.2025 - 14.08.2024 — ``
+- [x] Лацинніков Андрій Іванович — 10.12.1970 - 16.03.2022 — `./memorial-silence/photos/latsynnikov-andrii-ivanovych.jpg`
+- [x] Лисанський Юрій Миколайович — 14.03.1970 — `./memorial-silence/photos/lysanskyi-iurii-mykolaiovych.jpg`
+- [x] Лопатін Олексій Володимирович — 09.09.1968 - 15.05.2022 — `./memorial-silence/photos/lopatin-oleksii-volodymyrovych.png`
+- [x] Малахов Олексій Сергійович — 13.03.2002 - 09.03.2025 - 20.05.2025 — `./memorial-silence/photos/malakhov-oleksii-serhiiovych.jpg`
+- [x] Миронов Олексій Валерійович — 19.02.1985 - 10.04.2024 — `./memorial-silence/photos/myronov-oleksii-valeriiovych.jpg`
+- [x] Мойсеєнко Анатолій Степанович — 15.02.1977 - 28.04.2023 — `./memorial-silence/photos/moiseienko-anatolii-stepanovych.jpg`
+- [x] Мунаєв Дмитро Олександрович — 02.03.2022 — `./memorial-silence/photos/munaiev-dmytro-oleksandrovych.jpg`
+- [x] Нижник Дмитро Романович — 30.04.2022 — `./memorial-silence/photos/nyzhnyk-dmytro-romanovych.jpg`
+- [x] Падюков Альберт Володимирович — 01.03.1971 — `./memorial-silence/photos/padiukov-albert-volodymyrovych.jpg`
+- [x] Прийма Олександр Віталійович — 02.12.1989 - 29.03.2022 — `./memorial-silence/photos/pryima-oleksandr-vitaliiovych.jpg`
+- [x] Роговець Дмитро Петрович — 02.04.1983 - 12.05.2026 — `./memorial-silence/photos/rohovets-dmytro-petrovych.jpg`
+- [ ] Сова Сергій Олександрович — 13.06.1986 - 19.04.2022 — ``
+- [x] Сухачов Олексій Юрійович — 20.10.1990 - 14.03.2025 — `./memorial-silence/photos/sukhachov-oleksii-iuriiovych.png`
+- [x] Тарахкало Олег Леонідович — 04.06.1976 - 13.04.2022 - 25.03.2015 - 29.09.2023 — `./memorial-silence/photos/tarakhkalo-oleh-leonidovych.jpg`
+- [x] Теплюк Владислав Васильович — 01.11.1990 - 12.05.2024 — `./memorial-silence/photos/tepliuk-vladyslav-vasylovych.jpg`
+- [ ] Трощий Андрій Леонідович — 11.03.1968 - 13.03.2022 — ``
+- [ ] Хоменко Святослав Ігорович — 21.02.1990 - 23.05.2022 — ``
+- [x] Цанько Богдан Валентинович — 24.10.2023 - 20.04.2023 - 19.05.2023 - 30.05.2023 — `./memorial-silence/photos/tsanko-bohdan-valentynovych.jpg`
+- [x] Шевчук Віктор Сергійович — 22.04.1987 - 16.04.2025 - 23.08.2025 — `./memorial-silence/photos/shevchuk-viktor-serhiiovych.jpg`
+- [ ] Шемета Іван Володимирович — 20.01.1985 - 01.03.2025 — ``
+- [x] Шостак Георгій Юрійович — 14.02.1973 - 19.03.2025 — `./memorial-silence/photos/shostak-heorhii-iuriiovych.jpg`
+
+## jun-jul-aug (66)
+
+- [x] Аболмасов Андрій Вікторович — 29.09.2014 - 09.06.2017 — `./memorial-silence/photos/abolmasov-andrii-viktorovych.jpg`
+- [x] Алхімов Денис Юрійович — 07.07.2023 — `./memorial-silence/photos/12-30-alkhimov-denys-iuriiovych.jpg`
+- [x] Бездольний Олексій Сергійович — 24.12.2020 - 24.08.2023 - 11.03.2024 - 30.03.2023 - 18.01.2024 - 05.03.2024 — `./memorial-silence/photos/01-05-bezdolnyi-oleksii-serhiiovych.jpg`
+- [x] Безуглий Віталій Сергійович — 07.03.2024 - 23.08.2024 — `./memorial-silence/photos/bezuhlyi-vitalii-serhiiovych.jpg`
+- [x] Білошапка Валерій Степанович — 23.08.2023 — `./memorial-silence/photos/02-09-biloshapka-valerii-stepanovych.jpg`
+- [x] Бойко Віталій Васильович — 27.06.2015 — `./memorial-silence/photos/boiko-vitalii-vasylovych.jpg`
+- [x] Боровик Руслан Анатолійович — 01.03.2016 - 20.06.2022 - 04.07.2022 — `./memorial-silence/photos/borovyk-ruslan-anatoliiovych.jpg`
+- [x] Бредак Юрій Миколайович — 30.08.1978 - 23.06.2025 — `./memorial-silence/photos/bredak-iurii-mykolaiovych.jpg`
+- [x] Бусько Олександр Юрійович — 23.08.2022 — `./memorial-silence/photos/busko-oleksandr-iuriiovych.jpg`
+- [x] Вдовиченко Олександр Володимирович — 17.01.1984 - 23.08.2021 - 24.03.2020 - 24.03.2018 - 05.08.2022 — `./memorial-silence/photos/vdovychenko-oleksandr-volodymyrovych.jpg`
+- [x] Вихляєв Антон Юрійович — 25.08.1982 — `./memorial-silence/photos/vykhliaiev-anton-iuriiovych.jpg`
+- [x] Власов Андрій Ігорович — 22.10.1982 - 26.07.2024 — `./memorial-silence/photos/vlasov-andrii-ihorovych.png`
+- [x] Воєводін Ігор Олегович — 09.04.2003 - 19.08.2023 — `./memorial-silence/photos/voievodin-ihor-olehovych.jpg`
+- [x] Войтенко Олег Андрійович — 11.03.1978 - 22.08.2014 — `./memorial-silence/photos/voitenko-oleh-andriiovych.jpg`
+- [x] Волвенко Денис Юрійович — 07.08.1980 - 15.07.2022 - 17.06.2024 — `./memorial-silence/photos/volvenko-denys-iuriiovych.png`
+- [x] Володченко Вадим Анатолійович — 09.08.1990 - 28.07.2024 - 26.07.2023 — `./memorial-silence/photos/volodchenko-vadym-anatoliiovych.jpg`
+- [x] Вороб’єнко Максим Дмитрович — 24.07.2022 — `./memorial-silence/photos/vorobienko-maksym-dmytrovych.jpg`
+- [x] Галушко Павло Георгійович — 11.09.1979 - 28.08.2024 — `./memorial-silence/photos/halushko-pavlo-heorhiiovych.png`
+- [x] Гідзіль Олександр Францович — 26.10.1975 - 16.07.2023 — `./memorial-silence/photos/hidzil-oleksandr-frantsovych.jpg`
+- [x] Головін Руслан Сергійович — 27.03.1986 - 18.06.2023 — `./memorial-silence/photos/holovin-ruslan-serhiiovych.png`
+- [x] Горілий Олександр Андрійович — 31.01.1978 - 20.08.2025 — `./memorial-silence/photos/horilyi-oleksandr-andriiovych.jpg`
+- [x] Гречишкін Олексій Андрійович — 19.06.2023 — `./memorial-silence/photos/hrechyshkin-oleksii-andriiovych.jpg`
+- [x] Грищенко Олександр Сергійович — 21.04.1973 - 15.07.2024 — `./memorial-silence/photos/hryshchenko-oleksandr-serhiiovych.jpg`
+- [x] Грущинський Ярослав Миколайович — 17.01.1983 - 06.06.2022 — `./memorial-silence/photos/hrushchynskyi-iaroslav-mykolaiovych.jpg`
+- [x] Дем’янович Юрій Григорович — 18.02.1963 - 07.08.2022 — `./memorial-silence/photos/demianovych-iurii-hryhorovych.jpg`
+- [x] Дерева Володимир Олександрович — 27.01.1985 - 03.08.2024 — `./memorial-silence/photos/dereva-volodymyr-oleksandrovych.jpg`
+- [x] Жмур Олександр Віталійович — 29.07.2003 - 09.06.2023 - 25.04.2023 - 18.01.2024 — `./memorial-silence/photos/zhmur-oleksandr-vitaliiovych.jpg`
+- [x] Захаренко Олександр Миколайович — 04.07.1967 - 23.06.2024 — `./memorial-silence/photos/zakharenko-oleksandr-mykolaiovych.jpg`
+- [x] Касьяненко Олексій Юрійович — 28.10.1977 - 29.06.2022 — `./memorial-silence/photos/kasianenko-oleksii-iuriiovych.jpg`
+- [x] Кирлиця Олександр Григорович — 29.11.1978 - 23.06.2024 — `./memorial-silence/photos/kyrlytsia-oleksandr-hryhorovych.jpg`
+- [x] Кирпач Артем Володимирович — 27.05.1988 - 19.08.2022 — `./memorial-silence/photos/kyrpach-artem-volodymyrovych.jpg`
+- [x] Кісілішин Олексій Олександрович — 25.07.1996 - 29.07.2022 — `./memorial-silence/photos/kisilishyn-oleksii-oleksandrovych.png`
+- [x] Копил Ігор Ігорович — 18.06.1985 - 27.08.2023 — `./memorial-silence/photos/kopyl-ihor-ihorovych.jpg`
+- [x] Кузнецов Вадим Олександрович — 29.05.1999 - 18.06.2025 — `./memorial-silence/photos/kuznetsov-vadym-oleksandrovych.jpg`
+- [x] Куліков Денис Олександрович — 04.04.1986 - 19.08.2022 — `./memorial-silence/photos/kulikov-denys-oleksandrovych.png`
+- [x] Левицький В’ячеслав Миколайович — 15.08.2014 — `./memorial-silence/photos/levytskyi-viacheslav-mykolaiovych.jpg`
+- [ ] Лещук Олександр Іванович — 23.03.1979 - 13.07.2023 — ``
+- [x] Лисак Ігор Володимирович — 16.10.2024 - 14.06.1972 - 21.12.1994 — `./memorial-silence/photos/lysak-ihor-volodymyrovych.jpg`
+- [x] Литвинчук Юрій Анатолійович — 30.05.1970 - 27.07.2024 — `./memorial-silence/photos/lytvynchuk-iurii-anatoliiovych.jpg`
+- [x] Литовченко Андрій Олександрович — 06.09.1988 - 12.07.2022 - 13.03.2022 - 14.02.2023 — `./memorial-silence/photos/lytovchenko-andrii-oleksandrovych.jpg`
+- [x] Макеєв Олександр Сергійович — 25.01.1978 - 10.07.2022 — `./memorial-silence/photos/makeiev-oleksandr-serhiiovych.jpg`
+- [x] Макідон Віктор Михайлович — 05.11.1969 - 22.07.2014 — `./memorial-silence/photos/makidon-viktor-mykhailovych.jpg`
+- [x] Марчук Олександр Сергійович — 14.01.1998 - 10.06.2023 - 17.07.2023 - 27.11.2024 — `./memorial-silence/photos/marchuk-oleksandr-serhiiovych.jpg`
+- [x] Мельничук Олег Георгійович — 14.06.2023 — `./memorial-silence/photos/01-26-melnychuk-oleh-heorhiiovych.jpg`
+- [x] Мельничук Олег Петрович — 20.06.2023 — `./memorial-silence/photos/melnychuk-oleh-petrovych.jpg`
+- [x] Микуліч Богдан Олексійович — 07.08.1991 - 12.07.2023 — `./memorial-silence/photos/mykulich-bohdan-oleksiiovych.jpg`
+- [x] Московка Олександр Юрійович — 03.05.1990 - 13.07.2025 — `./memorial-silence/photos/moskovka-oleksandr-iuriiovych.jpg`
+- [x] Музика Валерій Олександрович — 13.06.2023 — `./memorial-silence/photos/muzyka-valerii-oleksandrovych.jpg`
+- [x] Муренко Євген Юрійович — 04.01.1987 - 09.08.2023 - 05.04.2011 - 21.10.2010 - 23.10.2008 - 13.10.2009 - 27.11.2024 - 25.01.2024 - 20.11.2022 — `./memorial-silence/photos/murenko-ievhen-iuriiovych.jpg`
+- [x] Найдух Юрій Богданович — 28.04.1984 - 13.07.2023 - 24.02.2022 - 26.02.2022 — `./memorial-silence/photos/naidukh-iurii-bohdanovych.jpg`
+- [x] Огієнко Михайло Михайлович — 11.06.1993 - 01.07.2023 - 23.08.2023 — `./memorial-silence/photos/ohiienko-mykhailo-mykhailovych.jpg`
+- [x] Онікієнко Олег Олександрович — 28.03.1970 - 15.08.2014 - 17.03.2014 — `./memorial-silence/photos/onikiienko-oleh-oleksandrovych.jpg`
+- [x] Орищенко Роман Михайлович — 28.01.1978 - 02.07.2025 — `./memorial-silence/photos/oryshchenko-roman-mykhailovych.png`
+- [x] Панченко Сергій Олександрович — 24.04.1992 - 14.08.2023 — `./memorial-silence/photos/panchenko-serhii-oleksandrovych.jpg`
+- [x] Пархоменко Микита Сергійович — 26.02.1998 - 23.07.2023 — `./memorial-silence/photos/parkhomenko-mykyta-serhiiovych.jpg`
+- [ ] Пархоменко Ростислав Олександрович — 17.05.1993 - 26.06.2023 — ``
+- [x] Пилипенко Павло Миколайович — 29.10.1968 - 25.07.2025 - 02.04.2023 - 01.03.2023 - 11.01.2024 - 14.07.2024 - 03.06.2026 — `./memorial-silence/photos/pylypenko-pavlo-mykolaiovych.png`
+- [x] Пригодюк Михайло Григорович — 19.11.1970 - 02.08.2025 — `./memorial-silence/photos/pryhodiuk-mykhailo-hryhorovych.jpg`
+- [x] Примаченко Володимир Васильович — 13.01.2023 - 08.07.2023 - 29.08.2025 — `./memorial-silence/photos/prymachenko-volodymyr-vasylovych.jpg`
+- [x] Рибалка Володимир Вадимович — 26.08.2024 — `./memorial-silence/photos/rybalka-volodymyr-vadymovych.jpg`
+- [x] Рябокінь Василь Васильович — 21.06.1963 - 31.07.2014 — `./memorial-silence/photos/riabokin-vasyl-vasylovych.jpg`
+- [x] Сапетко Микола Олександрович — 07.05.2022 - 12.08.2024 — `./memorial-silence/photos/sapetko-mykola-oleksandrovych.jpg`
+- [x] Свіжук Сергій Васильович — 25.06.1979 - 18.07.2025 — `./memorial-silence/photos/svizhuk-serhii-vasylovych.png`
+- [x] Слугоцький Ростислав Володимирович — 06.07.1978 - 01.07.2023 — `./memorial-silence/photos/sluhotskyi-rostyslav-volodymyrovych.jpg`
+- [x] Фесечко Назар Леонідович — 04.10.1978 - 18.07.2025 — `./memorial-silence/photos/fesechko-nazar-leonidovych.png`
+- [x] Шумський Владислав Юрійович — 28.03.1992 - 16.07.2023 — `./memorial-silence/photos/shumskyi-vladyslav-iuriiovych.jpeg`
+
+## sep-oct-nov (39)
+
+- [x] Акіменко Артем Леонідович — 11.11.2024 — `./memorial-silence/photos/akimenko-artem-leonidovych.jpg`
+- [x] Артеменко Артем Андрійович — 19.09.1997 - 29.11.2023 - 21.05.2019 - 03.06.2020 - 08.12.2020 - 14.04.2021 — `./memorial-silence/photos/artemenko-artem-andriiovych.jpg`
+- [x] Атаманчук Ігор Ігорович — 21.02.1994 - 06.09.2024 — `./memorial-silence/photos/atamanchuk-ihor-ihorovych.png`
+- [x] Ахметгарєєв Ілля Шамільєвич — 28.11.1990 - 16.09.2022 — `./memorial-silence/photos/akhmetharieiev-illia-shamilievych.jpg`
+- [x] Бережний Денис Валерійович — 09.08.1990 - 25.11.2024 — `./memorial-silence/photos/berezhnyi-denys-valeriiovych.png`
+- [x] Бондаренко Володимир Вікторович — 09.12.1971 - 29.11.2023 - 27.11.2024 - 27.02.2023 — `./memorial-silence/photos/bondarenko-volodymyr-viktorovych.jpg`
+- [x] Вавушка Олексій Сергійович — 27.02.2023 - 16.10.2024 — `./memorial-silence/photos/12-20-vavushka-oleksii-serhiiovych.jpg`
+- [x] Гаращенко Мирослав Вікторович — 24.01.1981 - 11.09.2023 — `./memorial-silence/photos/harashchenko-myroslav-viktorovych.jpeg`
+- [x] Герель Дмитро Іванович — 02.07.1993 - 27.09.2023 — `./memorial-silence/photos/herel-dmytro-ivanovych.jpg`
+- [x] Гойдешко Євген Миколайович — 04.06.1982 - 10.11.2024 - 22.02.2024 — `./memorial-silence/photos/hoideshko-ievhen-mykolaiovych.png`
+- [x] Ергешов Руслан Султанбекович — 24.09.1985 - 03.11.2023 — `./memorial-silence/photos/erheshov-ruslan-sultanbekovych.jpg`
+- [x] Кононенко Іван Володимирович — 26.07.1983 - 25.11.2024 — `./memorial-silence/photos/kononenko-ivan-volodymyrovych.jpg`
+- [x] Кухарєв Анатолій Анатолійович — 12.03.1981 - 18.09.2025 — `./memorial-silence/photos/kukhariev-anatolii-anatoliiovych.png`
+- [ ] Лошак Дмитро Іванович — 06.02.1988 - 15.11.2023 — ``
+- [x] Мартинюк Юрій Іванович — 06.05.1984 - 19.09.2025 — `./memorial-silence/photos/martyniuk-iurii-ivanovych.jpg`
+- [x] Мельник Віталій Дмитрович — 17.11.2023 — `./memorial-silence/photos/melnyk-vitalii-dmytrovych.jpg`
+- [x] Нагайко Костянтин Олександрович — 17.07.1971 - 13.10.2023 - 25.02.2022 — `./memorial-silence/photos/nahaiko-kostiantyn-oleksandrovych.jpg`
+- [x] Павліченко Сергій Дмитрович — 07.10.1992 - 18.11.2023 — `./memorial-silence/photos/pavlichenko-serhii-dmytrovych.jpg`
+- [ ] Пеліпас Станіслав Ігорович — 25.07.1987 - 06.09.2022 — ``
+- [x] Петькун Анатолій Петрович — 23.08.1968 - 03.11.2024 — `./memorial-silence/photos/petkun-anatolii-petrovych.jpg`
+- [x] Платаний Сергій Сергійович — 21.08.2000 - 27.11.2024 — `./memorial-silence/photos/platanyi-serhii-serhiiovych.jpg`
+- [x] Погребняк Анатолій Володимирович — 11.11.1975 - 12.11.2025 — `./memorial-silence/photos/pohrebniak-anatolii-volodymyrovych.png`
+- [ ] Поливаний Віталій Григорович — 23.05.1991 - 30.10.2024 — ``
+- [x] Пузановський Ігор Анатолійович — 05.04.2022 - 21.10.2022 — `./memorial-silence/photos/puzanovskyi-ihor-anatoliiovych.jpg`
+- [x] Романенко Дмитро Сергійович — 12.09.1982 - 17.10.2022 — `./memorial-silence/photos/romanenko-dmytro-serhiiovych.jpg`
+- [x] Романчук Антон Сергійович — 02.11.1986 - 20.11.2024 — `./memorial-silence/photos/romanchuk-anton-serhiiovych.jpg`
+- [x] Самутін Тарас Григорович — 23.10.2024 — `./memorial-silence/photos/samutin-taras-hryhorovych.jpg`
+- [x] Скалун Ернест Русланович — 12.10.1998 - 12.10.2022 — `./memorial-silence/photos/skalun-ernest-ruslanovych.jpg`
+- [x] Степанець Дмитро Олександрович — 27.10.1987 - 03.09.2024 - 24.02.2022 - 20.01.2025 — `./memorial-silence/photos/stepanets-dmytro-oleksandrovych.jpg`
+- [x] Степанюк Руслан Борисович — 31.08.1983 - 15.10.2024 — `./memorial-silence/photos/stepaniuk-ruslan-borysovych.png`
+- [x] Сушко Дмитро Романович — 11.11.2024 — `./memorial-silence/photos/sushko-dmytro-romanovych.jpg`
+- [ ] Терниця Олександр Вікторович — 05.10.1975 - 08.10.2024 — ``
+- [x] Філіппов Ігор Олександрович — 08.07.1989 - 08.09.2022 — `./memorial-silence/photos/filippov-ihor-oleksandrovych.jpg`
+- [x] Цвітун Дмитро Володимирович — 09.11.2001 — `./memorial-silence/photos/02-26-tsvitun-dmytro-volodymyrovych.jpg`
+- [x] Цимбал Сергій Володимирович — 26.02.1986 - 07.10.2014 — `./memorial-silence/photos/tsymbal-serhii-volodymyrovych.jpeg`
+- [ ] Цитлішвілі Олег Ігорович — 21.01.1991 - 12.11.2024 — ``
+- [x] Цівірко Дмитро Петрович — 23.01.1983 - 13.11.2024 — `./memorial-silence/photos/tsivirko-dmytro-petrovych.jpg`
+- [x] Шевченко Анатолій Вікторович — 22.01.1987 - 23.10.2024 — `./memorial-silence/photos/shevchenko-anatolii-viktorovych.png`
+- [ ] Яницький Олександр Ігорович — 23.12.1991 - 08.09.2022 — ``
+
+## unknown (115)
+
+- [ ] Вічна слава Героям —  — ``
+- [x] Амрош Михайло Сергійович —  — `./memorial-silence/photos/amrosh-mykhailo-serhiiovych.png`
+- [ ] Андрієць Владислав Андрійович —  — ``
+- [x] Антошин Микола Петрович —  — `./memorial-silence/photos/antoshyn-mykola-petrovych.jpg`
+- [x] Ачкасов Олексій Ігорович —  — `./memorial-silence/photos/01-24-achkasov-oleksii-ihorovych.jpg`
+- [x] Бабій Олег Іванович —  — `./memorial-silence/photos/babii-oleh-ivanovych.jpg`
+- [x] Бабін Олексій Олександрович —  — `./memorial-silence/photos/12-12-babin-oleksii-oleksandrovych.png`
+- [x] Біткіне Геннадій Анатолійович —  — `./memorial-silence/photos/bitkine-hennadii-anatoliiovych.jpg`
+- [x] Бойко Максим Валерійович —  — `./memorial-silence/photos/12-25-boiko-maksym-valeriiovych.png`
+- [x] Бохонок Олександр Сергійович —  — `./memorial-silence/photos/12-16-bokhonok-oleksandr-serhiiovych.jpg`
+- [x] Брожко Володимир Сергійович —  — `./memorial-silence/photos/brozhko-volodymyr-serhiiovych.jpg`
+- [x] Віцюк Віктор Олександрович —  — `./memorial-silence/photos/12-02-vitsiuk-viktor-oleksandrovych.jpg`
+- [x] Волобуєв Матвій Олександрович —  — `./memorial-silence/photos/12-22-volobuiev-matvii-oleksandrovych.jpg`
+- [x] Волощук Володимир Васильович —  — `./memorial-silence/photos/12-17-voloshchuk-volodymyr-vasylovych.png`
+- [x] Гаврилюк Ігор Володимирович —  — `./memorial-silence/photos/havryliuk-ihor-volodymyrovych.jpg`
+- [x] Герасименко Дмитро Олексійович —  — `./memorial-silence/photos/herasymenko-dmytro-oleksiiovych.jpg`
+- [x] Головачко Дмитро Михайлович —  — `./memorial-silence/photos/02-09-holovachko-dmytro-mykhailovych.jpg`
+- [x] Голота Володимир Михайлович —  — `./memorial-silence/photos/01-25-holota-volodymyr-mykhailovych.jpg`
+- [x] Голядинець Сергій Олександрович —  — `./memorial-silence/photos/holiadynets-serhii-oleksandrovych.jpg`
+- [x] Грама Олег Анатолійович —  — `./memorial-silence/photos/02-18-hrama-oleh-anatoliiovych.jpg`
+- [x] Грем'яцький Іван Олександрович —  — `./memorial-silence/photos/hremiatskyi-ivan-oleksandrovych.jpg`
+- [x] Григоряк Богдан Юрійович —  — `./memorial-silence/photos/hryhoriak-bohdan-iuriiovych.jpg`
+- [x] Гудзенко Володимир Валерійович —  — `./memorial-silence/photos/hudzenko-volodymyr-valeriiovych.jpg`
+- [x] Дегтяр Олександр Михайлович —  — `./memorial-silence/photos/02-04-dehtiar-oleksandr-mykhailovych.jpg`
+- [x] Демченко Володимир Володимирович —  — `./memorial-silence/photos/demchenko-volodymyr-volodymyrovych.jpg`
+- [x] Дідушко Олег Анатолійович —  — `./memorial-silence/photos/02-07-didushko-oleh-anatoliiovych.jpg`
+- [x] Дмитрів Святослав Сергійович —  — `./memorial-silence/photos/01-31-dmytriv-sviatoslav-serhiiovych.jpg`
+- [ ] Єфіменко Василь Вікторович —  — ``
+- [x] Жигайло Євген Олександрович —  — `./memorial-silence/photos/zhyhailo-ievhen-oleksandrovych.jpg`
+- [x] Заіка Юрій Миколайович —  — `./memorial-silence/photos/zaika-iurii-mykolaiovych.jpg`
+- [x] Зеленський Євгеній Олександрович —  — `./memorial-silence/photos/zelenskyi-ievhenii-oleksandrovych.jpg`
+- [x] Золотарьов Євгеній Михайлович —  — `./memorial-silence/photos/zolotarov-ievhenii-mykhailovych.jpg`
+- [x] Каракай Юрій Віталійович —  — `./memorial-silence/photos/karakai-iurii-vitaliiovych.jpg`
+- [x] Кіреєв Антон Аркадійович —  — `./memorial-silence/photos/kireiev-anton-arkadiiovych.jpg`
+- [ ] Кісельов Володимир Володимирович —  — ``
+- [ ] Кісельов Ігор Олександрович —  — ``
+- [x] Кобченко Олег Олександрович —  — `./memorial-silence/photos/02-16-kobchenko-oleh-oleksandrovych.jpg`
+- [x] Коваленко Олександр Олексійович —  — `./memorial-silence/photos/kovalenko-oleksandr-oleksiiovych.jpg`
+- [x] Ковалишин Олег Ярославович —  — `./memorial-silence/photos/kovalyshyn-oleh-iaroslavovych.jpg`
+- [x] Коваль Андрій Любомирович —  — `./memorial-silence/photos/koval-andrii-liubomyrovych.jpg`
+- [x] Ковшар Станіслав Вікторович —  — `./memorial-silence/photos/kovshar-stanislav-viktorovych.jpg`
+- [ ] Колендзян Ігор Анатолійович —  — ``
+- [x] Кондель Данііл Олексійович —  — `./memorial-silence/photos/kondel-daniil-oleksiiovych.jpg`
+- [x] Корнієнко Богдан Іванович —  — `./memorial-silence/photos/korniienko-bohdan-ivanovych1.png`
+- [x] Коротюк Юрій Вікторович —  — `./memorial-silence/photos/12-28-korotiuk-iurii-viktorovych.png`
+- [x] Костаков Сергій Юрійович —  — `./memorial-silence/photos/kostakov-serhii-iuriiovych.jpg`
+- [x] Костенко Андрій Григорович —  — `./memorial-silence/photos/kostenko-andrii-hryhorovych.jpg`
+- [x] Кравченко Олексій Вікторович —  — `./memorial-silence/photos/12-25-kravchenko-oleksii-viktorovych.jpg`
+- [x] Кравчук Ігор Сергійович —  — `./memorial-silence/photos/kravchuk-ihor-serhiiovych.jpg`
+- [x] Кулінський Сергій Іванович —  — `./memorial-silence/photos/kulinskyi-serhii-ivanovych.jpg`
+- [x] Купцов Микита Сергійович —  — `./memorial-silence/photos/kuptsov-mykyta-serhiiovych.jpg`
+- [x] Ластівка Руслан Олександрович —  — `./memorial-silence/photos/lastivka-ruslan-oleksandrovych.jpg`
+- [x] Лисенко Євген Вадимович —  — `./memorial-silence/photos/lysenko-ievhen-vadymovych.jpg`
+- [x] Личак Вячеслав Михайлович —  — `./memorial-silence/photos/lychak-viacheslav-mykhailovych.jpg`
+- [x] Лопухов Олег Валентинович —  — `./memorial-silence/photos/lopukhov-oleh-valentynovych.jpg`
+- [x] Лужевський Руслан Михайлович —  — `./memorial-silence/photos/luzhevskyi-ruslan-mykhailovych.jpg`
+- [x] Лупаїна Олександр Григорович —  — `./memorial-silence/photos/lupaina-oleksandr-hryhorovych.jpg`
+- [x] Макаренко Олександр Олександрович —  — `./memorial-silence/photos/makarenko-oleksandr-oleksandrovych.jpg`
+- [x] Маслак Олександр Вікторович —  — `./memorial-silence/photos/maslak-oleksandr-viktorovych1.png`
+- [x] Масюк Іван Володимирович —  — `./memorial-silence/photos/masiuk-ivan-volodymyrovych.jpg`
+- [x] Медведь Дмитро Володимирович —  — `./memorial-silence/photos/medved-dmytro-volodymyrovych.jpg`
+- [x] Мельничук Євген Михайлович —  — `./memorial-silence/photos/02-18-melnychuk-ievhen-mykhailovych.png`
+- [x] Метлухін Вадим Дмитрович —  — `./memorial-silence/photos/metlukhin-vadym-dmytrovych.jpg`
+- [x] Михалюк Антон В'ячеславович —  — `./memorial-silence/photos/mykhaliuk-anton-viacheslavovych.jpg`
+- [x] Могилко Костянтин Вікторович —  — `./memorial-silence/photos/mohylko-kostiantyn-viktorovych.jpg`
+- [x] Морозов Андрій Валерійович —  — `./memorial-silence/photos/morozov-andrii-valeriiovych.jpg`
+- [ ] Нарожний Олександр Васильович —  — ``
+- [x] Нахаба Андрій Анатолійович —  — `./memorial-silence/photos/nakhaba-andrii-anatoliiovych.jpg`
+- [x] Неверовський Олександр Петрович —  — `./memorial-silence/photos/02-07-neverovskyi-oleksandr-petrovych.jpg`
+- [ ] Несольоний Михайло Михайлович —  — ``
+- [ ] Овод Олександра Володимирович —  — ``
+- [x] Олійник Ярослав Олексійович —  — `./memorial-silence/photos/oliinyk-iaroslav-oleksiiovych.jpg`
+- [x] Онищенко Андрій Миколайович —  — `./memorial-silence/photos/onyshchenko-andrii-mykolaiovych.jpg`
+- [ ] Оністрат Остап Андрійович —  — ``
+- [x] Оніщенко Валерій Миколайович —  — `./memorial-silence/photos/onishchenko-valerii-mykolaiovych.jpg`
+- [x] Пелих Віталій Володимирович —  — `./memorial-silence/photos/pelykh-vitalii-volodymyrovych.jpg`
+- [x] Поліщук Сергій Петрович —  — `./memorial-silence/photos/polishchuk-serhii-petrovych.jpg`
+- [ ] Поліщук Сергій Юрійович —  — ``
+- [x] Полонський Віталій Анатолійович —  — `./memorial-silence/photos/polonskyi-vitalii-anatoliiovych.jpg`
+- [ ] Приходько Іван Васильович —  — ``
+- [x] Пурик Володимир Анатолійович —  — `./memorial-silence/photos/puryk-volodymyr-anatoliiovych.jpg`
+- [x] Пушняк Павло Анатолійович —  — `./memorial-silence/photos/pushniak-pavlo-anatoliiovych.jpg`
+- [x] Самборський Антон (Матітьягу) Васильович —  — `./memorial-silence/photos/samborskyi-anton-matitiahu-vasylovych.jpg`
+- [x] Севостьянов Микола Анатолійович —  — `./memorial-silence/photos/sevostianov-mykola-anatoliiovych.jpg`
+- [x] Семененко Олег Володимирович —  — `./memorial-silence/photos/semenenko-oleh-volodymyrovych.jpg`
+- [x] Семенець Олександр Сергійович —  — `./memorial-silence/photos/semenets-oleksandr-serhiiovych.jpg`
+- [x] Синельник Олександр Олександрович —  — `./memorial-silence/photos/synelnyk-oleksandr-oleksandrovych.jpg`
+- [x] Скок Євген Олександрович —  — `./memorial-silence/photos/skok-ievhen-oleksandrovych.jpg`
+- [x] Скрека Сергій Миколайович —  — `./memorial-silence/photos/skreka-serhii-mykolaiovych.jpg`
+- [x] Соколенко Андрій Олексійович —  — `./memorial-silence/photos/sokolenko-andrii-oleksiiovych.jpg`
+- [x] Солонський Владислав Володимирович —  — `./memorial-silence/photos/solonskyi-vladyslav-volodymyrovych.jpg`
+- [x] Стволов Дмитро Вікторович —  — `./memorial-silence/photos/stvolov-dmytro-viktorovych.jpg`
+- [ ] Стефанишин Богдан Євгенович —  — ``
+- [x] Сухенко Максим Володимирович —  — `./memorial-silence/photos/sukhenko-maksym-volodymyrovych.jpg`
+- [x] Теменік Роман Іванович —  — `./memorial-silence/photos/temenik-roman-ivanovych.jpg`
+- [ ] Терещенко Тимофій Володимирович —  — ``
+- [x] Ткаченко Ігор Іванович —  — `./memorial-silence/photos/tkachenko-ihor-ivanovych.jpg`
+- [ ] Третьяков Володимир Валерійович —  — ``
+- [x] Філіпов Олег Анатолійович —  — `./memorial-silence/photos/filipov-oleh-anatoliiovych.jpg`
+- [x] Філончук Євгеній В’ячеславович —  — `./memorial-silence/photos/filonchuk-ievhenii-viacheslavovych.jpg`
+- [x] Фомінов Кирило Володимирович —  — `./memorial-silence/photos/fominov-kyrylo-volodymyrovych.jpg`
+- [x] Хованський Михайло Валентинович —  — `./memorial-silence/photos/khovanskyi-mykhailo-valentynovych.jpg`
+- [x] Хрещик Віталій Вікторович —  — `./memorial-silence/photos/khreshchyk-vitalii-viktorovych.jpg`
+- [x] Черноконь Олег Євгенович —  — `./memorial-silence/photos/chernokon-oleh-ievhenovych.jpg`
+- [x] Чибінєєв Валерій Вікторович —  — `./memorial-silence/photos/chybinieiev-valerii-viktorovych.jpg`
+- [x] Шевченко Юлія Андріївна —  — `./memorial-silence/photos/shevchenko-iuliia-andriivna.jpg`
+- [x] Шишко Олександр Сергійович —  — `./memorial-silence/photos/shyshko-oleksandr-serhiiovych.jpg`
+- [ ] Щігарцов Руслан Ігорович —  — ``
+- [ ] Юхан Віталій Ігорович —  — ``
+- [ ] Якименко Віктор Валентинович —  — ``
+- [ ] Яковенко Сергій Володимирович —  — ``
+- [ ] Яндвайкін Олексій Вікторович —  — ``
+- [ ] Яременко Анатолій Васильович —  — ``
+- [ ] Яценко Олександр Вікторович —  — ``
+- [ ] Яценко Юрій Петрович —  — ``
+
