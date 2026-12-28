@@ -1,4 +1,4 @@
-﻿[
+[
     {
         "name":  "Вічна слава Героям",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam",
@@ -887,14 +887,16 @@
         "dates":  "06.08.1973 - 20.12.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
         "photoFile":  "001_Вічна_слава_Героям.png",
-        "deathDate":  "12-20"
+        "deathDate":  "12-20",
+        "photo":  "photos/yevstratov-iaroslav-valeriiovych.jpg"
     },
     {
         "name":  "Єфіменко Василь Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/yefimenko-vasyl-viktorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/yefimenko-vasyl-viktorovych.jpg"
     },
     {
         "name":  "Єфімова (Громова) Анастасія Андріївна",
@@ -902,7 +904,8 @@
         "dates":  "22.01.1984 - 22.03.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
         "photoFile":  "001_Вічна_слава_Героям.png",
-        "deathDate":  "03-22"
+        "deathDate":  "03-22",
+        "photo":  "photos/yefimova-anastasiia-andriivna.jpg"
     },
     {
         "name":  "Железко Євгеній Вікторович",
@@ -2580,7 +2583,8 @@
         "dates":  "21.02.1990 - 23.05.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
         "photoFile":  "001_Вічна_слава_Героям.png",
-        "deathDate":  "05-23"
+        "deathDate":  "05-23",
+        "photo":  "photos/khomenko-s-i%202.jpg"
     },
     {
         "name":  "Хрещик Віталій Вікторович",
@@ -2733,14 +2737,16 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/shchihartsov-ruslan-ihorevych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/shchihartsov-ruslan-ihorevych.jpg"
     },
     {
         "name":  "Юхан Віталій Ігорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/yukhan-vitalii-ihorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/yukhan-vitalii-ihorovych.jpg"
     },
     {
         "name":  "Явнюк Олександр Дмитрович",
@@ -2748,28 +2754,32 @@
         "dates":  "25.08.2001 - 08.01.2025 - 17.12.2024 - 31.01.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
         "photoFile":  "001_Вічна_слава_Героям.png",
-        "deathDate":  "01-31"
+        "deathDate":  "01-31",
+        "photo":  "photos/yavniuk-oleksandr-dmytrovych.jpg"
     },
     {
         "name":  "Якименко Віктор Валентинович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/yakymenko-viktor-valentynovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/yakymenko-viktor-valentynovych.jpg"
     },
     {
         "name":  "Яковенко Сергій Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/yakovenko-serhii-volodymyrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/yakovenko-serhii-volodymyrovych.jpg"
     },
     {
         "name":  "Яндвайкін Олексій Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/yandvaikin-oleksii-viktorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/yandvaikin-oleksii-viktorovych.jpg"
     },
     {
         "name":  "Яницький Олександр Ігорович",
@@ -2777,7 +2787,8 @@
         "dates":  "23.12.1991 - 08.09.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
         "photoFile":  "001_Вічна_слава_Героям.png",
-        "deathDate":  "09-08"
+        "deathDate":  "09-08",
+        "photo":  "photos/yanytskyi-oleksandr-ihorovych.jpg"
     },
     {
         "name":  "Яременко Анатолій Васильович",
@@ -2791,13 +2802,15 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/yatsenko-oleksandr-viktorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/yatsenko-oleksandr-viktorovych.jpg"
     },
     {
         "name":  "Яценко Юрій Петрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/yatsenko-iurii-petrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/yatsenko-iurii-petrovych.jpg"
     }
 ]
