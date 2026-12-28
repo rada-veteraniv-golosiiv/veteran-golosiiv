@@ -11,28 +11,35 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/abolmasov-andrii-viktorovych",
         "dates":  "29.09.2014 - 09.06.2017",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-09",
+        "photo":  "photos/abolmasov-andrii-viktorovych.jpg"
     },
     {
         "name":  "Акіменко Артем Леонідович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/akimenko-artem-leonidovych",
         "dates":  "11.11.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-11",
+        "photo":  "photos/akimenko-artem-leonidovych.jpg"
     },
     {
         "name":  "Алхімов Денис Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/alkhimov-denys-iuriiovych",
         "dates":  "07.07.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-30",
+        "photo":  "photos/12-30-alkhimov-denys-iuriiovych.jpg"
     },
     {
         "name":  "Амрош Михайло Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/amrosh-mykhailo-serhiiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/amrosh-mykhailo-serhiiovych.png"
     },
     {
         "name":  "Андрієць Владислав Андрійович",
@@ -46,665 +53,841 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/antoshyn-mykola-petrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/antoshyn-mykola-petrovych.jpg"
     },
     {
         "name":  "Артеменко Артем Андрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/artemenko-artem-andriiovych",
         "dates":  "19.09.1997 - 29.11.2023 - 21.05.2019 - 03.06.2020 - 08.12.2020 - 14.04.2021",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "04-14",
+        "photo":  "photos/artemenko-artem-andriiovych.jpg"
     },
     {
         "name":  "Артюх Юрій Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/artiukh-iurii-ivanovych",
         "dates":  "14.03.2015",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-14",
+        "photo":  "photos/artiukh-iurii-ivanovych.jpg"
     },
     {
         "name":  "Атаманчук Ігор Ігорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/atamanchuk-ihor-ihorovych",
         "dates":  "21.02.1994 - 06.09.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "09-06",
+        "photo":  "photos/atamanchuk-ihor-ihorovych.png"
     },
     {
         "name":  "Ахметгарєєв Ілля Шамільєвич",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/akhmetharieiev-illia-shamilievych",
         "dates":  "28.11.1990 - 16.09.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "09-16",
+        "photo":  "photos/akhmetharieiev-illia-shamilievych.jpg"
     },
     {
         "name":  "Ачкасов Олексій Ігорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/achkasov-oleksii-ihorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-24",
+        "photo":  "photos/01-24-achkasov-oleksii-ihorovych.jpg"
     },
     {
         "name":  "Бабій Олег Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/babii-oleh-ivanovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/babii-oleh-ivanovych.jpg"
     },
     {
         "name":  "Бабін Олексій Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/babin-oleksii-oleksandrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-12",
+        "photo":  "photos/12-12-babin-oleksii-oleksandrovych.png"
     },
     {
         "name":  "Балашов Олександр Олегович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/balashov-oleksandr-olehovych",
         "dates":  "17.02.2023 - 01.05.2023 - 07.03.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-07",
+        "photo":  "photos/balashov-oleksandr-olehovych.jpg"
     },
     {
         "name":  "Бездольний Олексій Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/bezdolnyi-oleksii-serhiiovych",
         "dates":  "24.12.2020 - 24.08.2023 - 11.03.2024 - 30.03.2023 - 18.01.2024 - 05.03.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-05",
+        "photo":  "photos/01-05-bezdolnyi-oleksii-serhiiovych.jpg"
     },
     {
         "name":  "Безуглий Віталій Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/bezuhlyi-vitalii-serhiiovych",
         "dates":  "07.03.2024 - 23.08.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-23",
+        "photo":  "photos/bezuhlyi-vitalii-serhiiovych.jpg"
     },
     {
         "name":  "Бенедищук Сергій Васильович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/benedyshchuk-serhii-vasylovych",
         "dates":  "14.01.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-14",
+        "photo":  "photos/benedyshchuk-serhii-vasylovych.jpg"
     },
     {
         "name":  "Бережний Денис Валерійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/berezhnyi-denys-valeriiovych",
         "dates":  "09.08.1990 - 25.11.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-25",
+        "photo":  "photos/berezhnyi-denys-valeriiovych.png"
     },
     {
         "name":  "Березніцький Руслан Аркадійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/bereznitskyi-ruslan-arkadiiovych",
         "dates":  "29.03.1993",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-29",
+        "photo":  "photos/bereznitskyi-ruslan-arkadiiovych.jpg"
     },
     {
         "name":  "Битка Олександр Віталійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/bytka-oleksandr-vitaliiovych",
         "dates":  "06.11.2000 - 25.02.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-25",
+        "photo":  "photos/bytka-oleksandr-vitaliiovych.png"
     },
     {
         "name":  "Білобров Володимир Васильович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/bilobrov-volodymyr-vasylovych",
         "dates":  "13.04.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "04-13",
+        "photo":  "photos/bilobrov-volodymyr-vasylovych.jpg"
     },
     {
         "name":  "Білошапка Валерій Степанович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/biloshapka-valerii-stepanovych",
         "dates":  "23.08.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-09",
+        "photo":  "photos/02-09-biloshapka-valerii-stepanovych.jpg"
     },
     {
         "name":  "Біткіне Геннадій Анатолійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/bitkine-hennadii-anatoliiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/bitkine-hennadii-anatoliiovych.jpg"
     },
     {
         "name":  "Боденчук Костянтин Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/bodenchuk-kostiantyn-ivanovych",
         "dates":  "25.04.1977 - 08.03.2023 - 20.12.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-20",
+        "photo":  "photos/bodenchuk-kostiantyn-ivanovych.jpg"
     },
     {
         "name":  "Бойко Віталій Васильович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/boiko-vitalii-vasylovych",
         "dates":  "27.06.2015",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-27",
+        "photo":  "photos/boiko-vitalii-vasylovych.jpg"
     },
     {
         "name":  "Бойко Максим Валерійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/boiko-maksym-valeriiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-25",
+        "photo":  "photos/12-25-boiko-maksym-valeriiovych.png"
     },
     {
         "name":  "Бойко Юрій Валерійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/boiko-iurii-valeriiovych",
         "dates":  "06.11.2000 - 25.02.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-25"
     },
     {
         "name":  "Бондар Михайло Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/bondar-mykhailo-mykolaiovych",
         "dates":  "23.02.1986 - 21.03.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-21"
     },
     {
         "name":  "Бондар Сергій Дмитрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/bondar-serhii-dmytrovych",
         "dates":  "25.04.2024 - 24.02.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-24",
+        "photo":  "photos/bondar-serhii-dmytrovych.jpg"
     },
     {
         "name":  "Бондаренко Володимир Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/bondarenko-volodymyr-viktorovych",
         "dates":  "09.12.1971 - 29.11.2023 - 27.11.2024 - 27.02.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-27",
+        "photo":  "photos/bondarenko-volodymyr-viktorovych.jpg"
     },
     {
         "name":  "Боровик Руслан Анатолійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/borovyk-ruslan-anatoliiovych",
         "dates":  "01.03.2016 - 20.06.2022 - 04.07.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-04",
+        "photo":  "photos/borovyk-ruslan-anatoliiovych.jpg"
     },
     {
         "name":  "Бохонок Олександр Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/bokhonok-oleksandr-serhiiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-16",
+        "photo":  "photos/12-16-bokhonok-oleksandr-serhiiovych.jpg"
     },
     {
         "name":  "Бредак Юрій Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/bredak-iurii-mykolaiovych",
         "dates":  "30.08.1978 - 23.06.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-23",
+        "photo":  "photos/bredak-iurii-mykolaiovych.jpg"
     },
     {
         "name":  "Бригунець Дмитро Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/bryhunets-dmytro-viktorovych",
         "dates":  "11.05.1979 - 29.12.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-29",
+        "photo":  "photos/bryhunets-dmytro-viktorovych.jpg"
     },
     {
         "name":  "Брожко Володимир Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/brozhko-volodymyr-serhiiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/brozhko-volodymyr-serhiiovych.jpg"
     },
     {
         "name":  "Бурлака Тарас Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/burlaka-taras-mykolaiovych",
         "dates":  "20.12.1974 - 04.03.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-04",
+        "photo":  "photos/burlaka-taras-mykolaiovych.jpg"
     },
     {
         "name":  "Бусько Олександр Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/busko-oleksandr-iuriiovych",
         "dates":  "23.08.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-23",
+        "photo":  "photos/busko-oleksandr-iuriiovych.jpg"
     },
     {
         "name":  "Вавушка Олексій Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/vavushka-oleksii-serhiiovych",
         "dates":  "27.02.2023 - 16.10.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-20",
+        "photo":  "photos/12-20-vavushka-oleksii-serhiiovych.jpg"
     },
     {
         "name":  "Вдовиченко Олександр Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/vdovychenko-oleksandr-volodymyrovych",
         "dates":  "17.01.1984 - 23.08.2021 - 24.03.2020 - 24.03.2018 - 05.08.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-05",
+        "photo":  "photos/vdovychenko-oleksandr-volodymyrovych.jpg"
     },
     {
         "name":  "Вернигора Андрій Ігорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/vernyhora-andrii-ihorovych",
         "dates":  "11.12.1992 - 08.03.2026",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-08",
+        "photo":  "photos/vernyhora-andrii-ihorovych.jpg"
     },
     {
         "name":  "Вихляєв Антон Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/vykhliaiev-anton-iuriiovych",
         "dates":  "25.08.1982",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-25",
+        "photo":  "photos/vykhliaiev-anton-iuriiovych.jpg"
     },
     {
         "name":  "Вишняк Вячеслав Анатолійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/vyshniak-viacheslav-anatoliiovych",
         "dates":  "06.01.1994 - 24.05.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "05-24",
+        "photo":  "photos/vyshniak-viacheslav-anatoliiovych.jpg"
     },
     {
         "name":  "Віцюк Віктор Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/vitsiuk-viktor-oleksandrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-02",
+        "photo":  "photos/12-02-vitsiuk-viktor-oleksandrovych.jpg"
     },
     {
         "name":  "Власов Андрій Ігорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/vlasov-andrii-ihorovych",
         "dates":  "22.10.1982 - 26.07.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-26",
+        "photo":  "photos/vlasov-andrii-ihorovych.png"
     },
     {
         "name":  "Воєводін Ігор Олегович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/voievodin-ihor-olehovych",
         "dates":  "09.04.2003 - 19.08.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-19",
+        "photo":  "photos/voievodin-ihor-olehovych.jpg"
     },
     {
         "name":  "Войтенко Олег Андрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/voitenko-oleh-andriiovych",
         "dates":  "11.03.1978 - 22.08.2014",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-22",
+        "photo":  "photos/voitenko-oleh-andriiovych.jpg"
     },
     {
         "name":  "Волвенко Денис Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/volvenko-denys-iuriiovych",
         "dates":  "07.08.1980 - 15.07.2022 - 17.06.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-17",
+        "photo":  "photos/volvenko-denys-iuriiovych.png"
     },
     {
         "name":  "Волобуєв Матвій Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/volobuiev-matvii-oleksandrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-22",
+        "photo":  "photos/12-22-volobuiev-matvii-oleksandrovych.jpg"
     },
     {
         "name":  "Володченко Вадим Анатолійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/volodchenko-vadym-anatoliiovych",
         "dates":  "09.08.1990 - 28.07.2024 - 26.07.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-26",
+        "photo":  "photos/volodchenko-vadym-anatoliiovych.jpg"
     },
     {
         "name":  "Волочаєв Денис Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/volochaiev-denys-oleksandrovych",
         "dates":  "22.08.2016 - 23.03.2018 - 03.12.2019",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-01",
+        "photo":  "photos/12-01-volochaiev-denys-oleksandrovych.jpg"
     },
     {
         "name":  "Волошин Роман Владиславович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/voloshyn-roman-vladyslavovych",
         "dates":  "02.02.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-02",
+        "photo":  "photos/voloshyn-roman-vladyslavovych.jpg"
     },
     {
         "name":  "Волощук Володимир Васильович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/voloshchuk-volodymyr-vasylovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-17",
+        "photo":  "photos/12-17-voloshchuk-volodymyr-vasylovych.png"
     },
     {
         "name":  "Вороб’єнко Максим Дмитрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/vorobienko-maksym-dmytrovych",
         "dates":  "24.07.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-24",
+        "photo":  "photos/vorobienko-maksym-dmytrovych.jpg"
     },
     {
         "name":  "Ворожбян Володимир Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/vorozhbian-volodymyr-mykolaiovych",
         "dates":  "18.12.1968 - 17.02.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-17",
+        "photo":  "photos/vorozhbian-volodymyr-mykolaiovych.jpg"
     },
     {
         "name":  "Гаврилюк Ігор Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/havryliuk-ihor-volodymyrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/havryliuk-ihor-volodymyrovych.jpg"
     },
     {
         "name":  "Гаєвий Володимир Михайлович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/haievyi-volodymyr-mykhailovych",
         "dates":  "02.03.1982 - 31.03.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-31",
+        "photo":  "photos/haievyi-volodymyr-mykhailovych.jpg"
     },
     {
         "name":  "Галака Максим Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/halaka-maksym-oleksandrovych",
         "dates":  "28.06.2023 - 29.12.2023 - 06.11.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-06",
+        "photo":  "photos/halaka-maksym-oleksandrovych.jpg"
     },
     {
         "name":  "Галушко Павло Георгійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/halushko-pavlo-heorhiiovych",
         "dates":  "11.09.1979 - 28.08.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-28",
+        "photo":  "photos/halushko-pavlo-heorhiiovych.png"
     },
     {
         "name":  "Ганжа Сергій Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hanzha-serhii-mykolaiovych",
         "dates":  "10.09.1982 - 18.03.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-18",
+        "photo":  "photos/hanzha-serhii-mykolaiovych.jpg"
     },
     {
         "name":  "Гаращенко Мирослав Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/harashchenko-myroslav-viktorovych",
         "dates":  "24.01.1981 - 11.09.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "09-11",
+        "photo":  "photos/harashchenko-myroslav-viktorovych.jpeg"
     },
     {
         "name":  "Герасименко Дмитро Олексійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/herasymenko-dmytro-oleksiiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/herasymenko-dmytro-oleksiiovych.jpg"
     },
     {
         "name":  "Герель Дмитро Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/herel-dmytro-ivanovych",
         "dates":  "02.07.1993 - 27.09.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "09-27",
+        "photo":  "photos/herel-dmytro-ivanovych.jpg"
     },
     {
         "name":  "Гідзіль Олександр Францович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hidzil-oleksandr-frantsovych",
         "dates":  "26.10.1975 - 16.07.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-16",
+        "photo":  "photos/hidzil-oleksandr-frantsovych.jpg"
     },
     {
         "name":  "Гойдешко Євген Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hoideshko-ievhen-mykolaiovych",
         "dates":  "04.06.1982 - 10.11.2024 - 22.02.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-22",
+        "photo":  "photos/hoideshko-ievhen-mykolaiovych.png"
     },
     {
         "name":  "Головачко Дмитро Михайлович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/holovachko-dmytro-mykhailovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-09",
+        "photo":  "photos/02-09-holovachko-dmytro-mykhailovych.jpg"
     },
     {
         "name":  "Головін Руслан Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/holovin-ruslan-serhiiovych",
         "dates":  "27.03.1986 - 18.06.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-18",
+        "photo":  "photos/holovin-ruslan-serhiiovych.png"
     },
     {
         "name":  "Голота Володимир Михайлович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/holota-volodymyr-mykhailovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-25",
+        "photo":  "photos/01-25-holota-volodymyr-mykhailovych.jpg"
     },
     {
         "name":  "Голядинець Сергій Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/holiadynets-serhii-oleksandrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/holiadynets-serhii-oleksandrovych.jpg"
     },
     {
         "name":  "Гончаренко Олексій Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/honcharenko-oleksii-serhiiovych",
         "dates":  "23.06.1989 - 18.01.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-18",
+        "photo":  "photos/honcharenko-oleksii-serhiiovych.jpg"
     },
     {
         "name":  "Горбенко Геннадій Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/horbenko-hennadii-ivanovych",
         "dates":  "14.04.1964 - 06.04.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "04-06",
+        "photo":  "photos/horbenko-hennadii-ivanovych.png"
     },
     {
         "name":  "Горбовцов Станіслав Валерійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/horbovtsov-stanislav-valeriiovych",
         "dates":  "01.06.1992 - 23.12.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-23",
+        "photo":  "photos/horbovtsov-stanislav-valeriiovych.jpg"
     },
     {
         "name":  "Горілий Олександр Андрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/horilyi-oleksandr-andriiovych",
         "dates":  "31.01.1978 - 20.08.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-20",
+        "photo":  "photos/horilyi-oleksandr-andriiovych.jpg"
     },
     {
         "name":  "Грама Олег Анатолійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hrama-oleh-anatoliiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-18",
+        "photo":  "photos/02-18-hrama-oleh-anatoliiovych.jpg"
     },
     {
         "name":  "Грем\u0027яцький Іван Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hremiatskyi-ivan-oleksandrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/hremiatskyi-ivan-oleksandrovych.jpg"
     },
     {
         "name":  "Гречишкін Олексій Андрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hrechyshkin-oleksii-andriiovych",
         "dates":  "19.06.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-19",
+        "photo":  "photos/hrechyshkin-oleksii-andriiovych.jpg"
     },
     {
         "name":  "Грибаков Сергій Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hrybakov-serhii-volodymyrovych",
         "dates":  "27.01.1984",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-27",
+        "photo":  "photos/hrybakov-serhii-volodymyrovych.jpg"
     },
     {
         "name":  "Григоряк Богдан Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hryhoriak-bohdan-iuriiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/hryhoriak-bohdan-iuriiovych.jpg"
     },
     {
         "name":  "Гриненко Роман Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hrynenko-roman-mykolaiovych",
         "dates":  "09.03.1975 - 05.03.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-05",
+        "photo":  "photos/hrynenko-roman-mykolaiovych.jpg"
     },
     {
         "name":  "Грищенко Олександр Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hryshchenko-oleksandr-serhiiovych",
         "dates":  "21.04.1973 - 15.07.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-15",
+        "photo":  "photos/hryshchenko-oleksandr-serhiiovych.jpg"
     },
     {
         "name":  "Грущинський Ярослав Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hrushchynskyi-iaroslav-mykolaiovych",
         "dates":  "17.01.1983 - 06.06.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-06",
+        "photo":  "photos/hrushchynskyi-iaroslav-mykolaiovych.jpg"
     },
     {
         "name":  "Гудзенко Володимир Валерійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hudzenko-volodymyr-valeriiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/hudzenko-volodymyr-valeriiovych.jpg"
     },
     {
         "name":  "Гудименко Василь Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hudymenko-vasyl-mykolaiovych",
         "dates":  "07.05.1981 - 01.01.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-01",
+        "photo":  "photos/hudymenko-vasyl-mykolaiovych.jpg"
     },
     {
         "name":  "Гурський Роман Віталійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hurskyi-roman-vitaliiovych",
         "dates":  "13.03.1985 - 13.12.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-13",
+        "photo":  "photos/hurskyi-roman-vitaliiovych.jpg"
     },
     {
         "name":  "Гуртовий Сергій Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/hurtovyi-serhii-ivanovych",
         "dates":  "24.06.1980 - 12.02.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-12",
+        "photo":  "photos/hurtovyi-serhii-ivanovych.jpg"
     },
     {
         "name":  "Дегтяр Олександр Михайлович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/dehtiar-oleksandr-mykhailovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-04",
+        "photo":  "photos/02-04-dehtiar-oleksandr-mykhailovych.jpg"
     },
     {
         "name":  "Демедась Анатолій Петрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/demedas-anatolii-petrovych",
         "dates":  "06.03.1975 - 20.12.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-20",
+        "photo":  "photos/demedas-anatolii-petrovych.jpg"
     },
     {
         "name":  "Демченко Володимир Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/demchenko-volodymyr-volodymyrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/demchenko-volodymyr-volodymyrovych.jpg"
     },
     {
         "name":  "Дем’янович Юрій Григорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/demianovych-iurii-hryhorovych",
         "dates":  "18.02.1963 - 07.08.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-07",
+        "photo":  "photos/demianovych-iurii-hryhorovych.jpg"
     },
     {
         "name":  "Дерева Володимир Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/dereva-volodymyr-oleksandrovych",
         "dates":  "27.01.1985 - 03.08.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-03",
+        "photo":  "photos/dereva-volodymyr-oleksandrovych.jpg"
     },
     {
         "name":  "Деркач Юрій Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/derkach-iurii-serhiiovych",
         "dates":  "25.09.1997 - 07.03.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-07",
+        "photo":  "photos/derkach-iurii-serhiiovych.jpg"
     },
     {
         "name":  "Дідушко Олег Анатолійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/didushko-oleh-anatoliiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-07",
+        "photo":  "photos/02-07-didushko-oleh-anatoliiovych.jpg"
     },
     {
         "name":  "Дмитрів Святослав Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/dmytriv-sviatoslav-serhiiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-31",
+        "photo":  "photos/01-31-dmytriv-sviatoslav-serhiiovych.jpg"
     },
     {
         "name":  "Довгопол Антон Андрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/dovhopol-anton-andriiovych",
         "dates":  "10.10.1986 - 19.01.2023 - 29.04.2022 - 18.11.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-18",
+        "photo":  "photos/dovhopol-anton-andriiovych.jpg"
     },
     {
         "name":  "Дольницький Роман Миронович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/dolnytskyi-roman-myronovych",
         "dates":  "09.01.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-09",
+        "photo":  "photos/dolnytskyi-roman-myronovych.jpg"
     },
     {
         "name":  "Домінюк Леонід Анатолійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/dominiuk-leonid-anatoliiovych",
         "dates":  "13.10.1963 - 07.03.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-07",
+        "photo":  "photos/dominiuk-leonid-anatoliiovych.jpg"
     },
     {
         "name":  "Драмарецький Олександр Петрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/dramaretskyi-oleksandr-petrovych",
         "dates":  "01.10.1977 - 02.02.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-02",
+        "photo":  "photos/dramaretskyi-oleksandr-petrovych.jpg"
     },
     {
         "name":  "Дубровський Юрій Леонідович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/dubrovskyi-iurii-leonidovych",
         "dates":  "06.10.1972 - 18.05.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "05-18",
+        "photo":  "photos/dubrovskyi-iurii-leonidovych.jpg"
     },
     {
         "name":  "Дутчак Роман Ігорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/dutchak-roman-ihorovych",
         "dates":  "04.10.1992 - 16.12.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-16",
+        "photo":  "photos/dutchak-roman-ihorovych.jpg"
     },
     {
         "name":  "Ергешов Руслан Султанбекович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/erheshov-ruslan-sultanbekovych",
         "dates":  "24.09.1985 - 03.11.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-03",
+        "photo":  "photos/erheshov-ruslan-sultanbekovych.jpg"
     },
     {
         "name":  "Євстратов Ярослав Валерійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/yevstratov-iaroslav-valeriiovych",
         "dates":  "06.08.1973 - 20.12.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-20"
     },
     {
         "name":  "Єфіменко Василь Вікторович",
@@ -718,189 +901,235 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/yefimova-anastasiia-andriivna",
         "dates":  "22.01.1984 - 22.03.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-22"
     },
     {
         "name":  "Железко Євгеній Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zhelezko-ievhenii-viktorovych",
         "dates":  "06.12.1973",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-06",
+        "photo":  "photos/zhelezko-ievhenii-viktorovych.jpg"
     },
     {
         "name":  "Живкович Владислав Хайдарович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zhyvkovych-vladyslav-khaidarovych",
         "dates":  "01.12.2014",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-18",
+        "photo":  "photos/02-18-zhyvkovych-vladyslav-khaidarovych.jpg"
     },
     {
         "name":  "Жигайло Євген Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zhyhailo-ievhen-oleksandrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/zhyhailo-ievhen-oleksandrovych.jpg"
     },
     {
         "name":  "Жирний Назар Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zhyrnyi-nazar-serhiiovych",
         "dates":  "20.09.2002 - 23.02.2026",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-23",
+        "photo":  "photos/zhyrnyi-nazar-serhiiovych.jpg"
     },
     {
         "name":  "Жиров Сергій Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zhyrov-serhii-viktorovych",
         "dates":  "12.03.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-12"
     },
     {
         "name":  "Жмур Олександр Віталійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zhmur-oleksandr-vitaliiovych",
         "dates":  "29.07.2003 - 09.06.2023 - 25.04.2023 - 18.01.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-18",
+        "photo":  "photos/zhmur-oleksandr-vitaliiovych.jpg"
     },
     {
         "name":  "Журавльов Юрій Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zhuravlov-iurii-volodymyr",
         "dates":  "12.05.1973 - 26.05.2018",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "05-26",
+        "photo":  "photos/zhuravlov-iurii-volodymyrovych.jpg"
     },
     {
         "name":  "Заіка Юрій Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zaika-iurii-mykolaiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/zaika-iurii-mykolaiovych.jpg"
     },
     {
         "name":  "Запольський Тарас Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zapolskyi-taras-volodymyrovych",
         "dates":  "18.09.1994 - 03.04.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "04-03",
+        "photo":  "photos/zapolskyi-taras-volodymyrovych.jpg"
     },
     {
         "name":  "Захаренко Олександр Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zakharenko-oleksandr-mykolaiovych",
         "dates":  "04.07.1967 - 23.06.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-23",
+        "photo":  "photos/zakharenko-oleksandr-mykolaiovych.jpg"
     },
     {
         "name":  "Зеленський Євгеній Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zelenskyi-ievhenii-oleksandrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/zelenskyi-ievhenii-oleksandrovych.jpg"
     },
     {
         "name":  "Зінковський Сергій Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zinkovskyi-serhii-oleksandrovych",
         "dates":  "28.02.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-21",
+        "photo":  "photos/02-21-zinkovskyi-serhii-oleksandrovych.png"
     },
     {
         "name":  "Зінченко Руслан Васильович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zinchenko-ruslan-vasylovych",
         "dates":  "02.01.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-02",
+        "photo":  "photos/zinchenko-ruslan-vasylovych.jpg"
     },
     {
         "name":  "Золотарьов Євгеній Михайлович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/zolotarov-ievhenii-mykhailovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/zolotarov-ievhenii-mykhailovych.jpg"
     },
     {
         "name":  "Іконніков Сергій Русланович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/ikonnikov-serhii-ruslanovych",
         "dates":  "05.08.2022 - 20.03.2023 - 09.10.2023 - 07.12.2023 - 08.12.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-08",
+        "photo":  "photos/ikonnikov-serhii-ruslanovych.jpg"
     },
     {
         "name":  "Калюжний Володимир Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kaliuzhnyi-volodymyr-iuriiovych",
         "dates":  "19.07.1970 - 04.12.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-04",
+        "photo":  "photos/kaliuzhnyi-volodymyr-iuriiovych.jpg"
     },
     {
         "name":  "Каменюка Олександр Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kameniuka-oleksandr-serhiiovych",
         "dates":  "11.07.2025 - 20.12.2017 - 04.07.2024 - 05.04.2025 - 06.05.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "05-06",
+        "photo":  "photos/kameniuka-oleksandr-serhiiovych.jpg"
     },
     {
         "name":  "Каплунов Дмитро Віталійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kaplunov-dmytro-vitaliiovych",
         "dates":  "12.10.2017 - 03.12.2019",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-01",
+        "photo":  "photos/12-01-kaplunov-dmytro-vitaliiovych.jpg"
     },
     {
         "name":  "Каракай Юрій Віталійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/karakai-iurii-vitaliiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/karakai-iurii-vitaliiovych.jpg"
     },
     {
         "name":  "Караульний Андрій Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/karaulnyi-andrii-volodymyrovych",
         "dates":  "02.04.1978 - 11.03.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-11",
+        "photo":  "photos/karaulnyi-andrii-volodymyrovych.jpg"
     },
     {
         "name":  "Касьяненко Олексій Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kasianenko-oleksii-iuriiovych",
         "dates":  "28.10.1977 - 29.06.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-29",
+        "photo":  "photos/kasianenko-oleksii-iuriiovych.jpg"
     },
     {
         "name":  "Киричук Максим Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kyrychuk-maksym-iuriiovych",
         "dates":  "05.04.2022 - 07.03.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-07",
+        "photo":  "photos/kyrychuk-maksym-iuriiovych.jpg"
     },
     {
         "name":  "Кирлиця Олександр Григорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kyrlytsia-oleksandr-hryhorovych",
         "dates":  "29.11.1978 - 23.06.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-23",
+        "photo":  "photos/kyrlytsia-oleksandr-hryhorovych.jpg"
     },
     {
         "name":  "Кирпач Артем Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kyrpach-artem-volodymyrovych",
         "dates":  "27.05.1988 - 19.08.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-19",
+        "photo":  "photos/kyrpach-artem-volodymyrovych.jpg"
     },
     {
         "name":  "Кінаш Орест Мирославович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kinash-orest-myroslavovych",
         "dates":  "18.01.2014",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-18",
+        "photo":  "photos/kinash-orest-myroslavovych.jpg"
     },
     {
         "name":  "Кіреєв Антон Аркадійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kireiev-anton-arkadiiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/kireiev-anton-arkadiiovych.jpg"
     },
     {
         "name":  "Кісельов Володимир Володимирович",
@@ -921,63 +1150,77 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kisilishyn-oleksii-oleksandrovych",
         "dates":  "25.07.1996 - 29.07.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-29",
+        "photo":  "photos/kisilishyn-oleksii-oleksandrovych.png"
     },
     {
         "name":  "Кобченко Олег Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kobchenko-oleh-oleksandrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-16",
+        "photo":  "photos/02-16-kobchenko-oleh-oleksandrovych.jpg"
     },
     {
         "name":  "Коваленко Олександр Олексійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kovalenko-oleksandr-oleksiiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/kovalenko-oleksandr-oleksiiovych.jpg"
     },
     {
         "name":  "Ковалишин Олег Ярославович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kovalyshyn-oleh-iaroslavovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/kovalyshyn-oleh-iaroslavovych.jpg"
     },
     {
         "name":  "Коваль Андрій Любомирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/koval-andrii-liubomyrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/koval-andrii-liubomyrovych.jpg"
     },
     {
         "name":  "Ковтун Олександр Геннадійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kovtun-oleksandr-hennadiiovych",
         "dates":  "23.02.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-23",
+        "photo":  "photos/kovtun-oleksandr-hennadiiovych.jpg"
     },
     {
         "name":  "Ковтун Тарас Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kovtun-taras-mykolaiovych",
         "dates":  "05.08.1975 - 13.04.2025 - 30.05.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "05-30",
+        "photo":  "photos/kovtun-taras-mykolaiovych.jpg"
     },
     {
         "name":  "Ковшар Станіслав Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kovshar-stanislav-viktorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/kovshar-stanislav-viktorovych.jpg"
     },
     {
         "name":  "Козачук Владислав Валентинович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kozachuk-vladyslav-valentynovych",
         "dates":  "26.09.2000 - 22.02.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-22",
+        "photo":  "photos/kozachuk-vladyslav-valentynovych.jpg"
     },
     {
         "name":  "Колендзян Ігор Анатолійович",
@@ -991,490 +1234,605 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kolisnyk-mykyta-stanislavovych",
         "dates":  "10.09.1999 - 15.01.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-15",
+        "photo":  "photos/kolisnyk-mykyta-stanislavovych.jpg"
     },
     {
         "name":  "Кондель Данііл Олексійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kondel-daniil-oleksiiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/kondel-daniil-oleksiiovych.jpg"
     },
     {
         "name":  "Кононенко Іван Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kononenko-ivan-volodymyrovych",
         "dates":  "26.07.1983 - 25.11.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-25",
+        "photo":  "photos/kononenko-ivan-volodymyrovych.jpg"
     },
     {
         "name":  "Копил Ігор Ігорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kopyl-ihor-ihorovych",
         "dates":  "18.06.1985 - 27.08.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-27",
+        "photo":  "photos/kopyl-ihor-ihorovych.jpg"
     },
     {
         "name":  "Коренчук Валентин Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/korenchuk-valentyn-ivanovych",
         "dates":  "31.08.1976 - 27.04.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "04-27"
     },
     {
         "name":  "Корнієнко Богдан Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/korniienko-bohdan-ivanovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/korniienko-bohdan-ivanovych1.png"
     },
     {
         "name":  "Коробенко Ростислав Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/korobenko-rostyslav-iuriiovych",
         "dates":  "25.09.1995 - 26.12.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-26",
+        "photo":  "photos/korobenko-rostyslav-iuriiovych.jpg"
     },
     {
         "name":  "Коротюк Юрій Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/korotiuk-iurii-viktorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-28",
+        "photo":  "photos/12-28-korotiuk-iurii-viktorovych.png"
     },
     {
         "name":  "Костаков Сергій Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kostakov-serhii-iuriiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/kostakov-serhii-iuriiovych.jpg"
     },
     {
         "name":  "Костенко Андрій Григорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kostenko-andrii-hryhorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/kostenko-andrii-hryhorovych.jpg"
     },
     {
         "name":  "Коцюбайло Дмитро Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kotsiubailo-dmytro-ivanovych",
         "dates":  "01.11.1995 - 07.03.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-07",
+        "photo":  "photos/kotsiubailo-dmytro-ivanovych.jpg"
     },
     {
         "name":  "Кравченко Андрій Анатолійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kravchenko-andrii-anatoliiovych",
         "dates":  "09.03.1981 - 03.04.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "04-03",
+        "photo":  "photos/kravchenko-andrii-anatoliiovych.jpg"
     },
     {
         "name":  "Кравченко Олексій Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kravchenko-oleksii-viktorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-25",
+        "photo":  "photos/12-25-kravchenko-oleksii-viktorovych.jpg"
     },
     {
         "name":  "Кравчук Ігор Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kravchuk-ihor-serhiiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/kravchuk-ihor-serhiiovych.jpg"
     },
     {
         "name":  "Красніков Володимир Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/krasnikov-volodymyr-mykolaiovych",
         "dates":  "04.01.1981 - 18.04.2025 - 28.12.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-28",
+        "photo":  "photos/krasnikov-volodymyr-mykolaiovych.jpg"
     },
     {
         "name":  "Крикуненко Олександр Валерійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/krykunenko-oleksandr-valeriiovych",
         "dates":  "04.03.1974 - 07.05.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "05-07",
+        "photo":  "photos/krykunenko-oleksandr-valeriiovych.jpg"
     },
     {
         "name":  "Кузнецов Вадим Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kuznetsov-vadym-oleksandrovych",
         "dates":  "29.05.1999 - 18.06.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-18",
+        "photo":  "photos/kuznetsov-vadym-oleksandrovych.jpg"
     },
     {
         "name":  "Кузьменко Григорій Андрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kuzmenko-hryhorii-andriiovych",
         "dates":  "20.08.1998 - 29.05.2025 - 14.08.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-14"
     },
     {
         "name":  "Куліков Денис Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kulikov-denys-oleksandrovych",
         "dates":  "04.04.1986 - 19.08.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-19",
+        "photo":  "photos/kulikov-denys-oleksandrovych.png"
     },
     {
         "name":  "Кулінський Сергій Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kulinskyi-serhii-ivanovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/kulinskyi-serhii-ivanovych.jpg"
     },
     {
         "name":  "Купцов Микита Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kuptsov-mykyta-serhiiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/kuptsov-mykyta-serhiiovych.jpg"
     },
     {
         "name":  "Курочкін Всеволод Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kurochkin-vsevolod-serhiiovych",
         "dates":  "04.07.1993 - 25.12.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-25",
+        "photo":  "photos/kurochkin-vsevolod-serhiiovych.jpg"
     },
     {
         "name":  "Кутовий Іван Дмитрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kutovyi-ivan-dmytrovych",
         "dates":  "30.11.2020 - 13.01.2014 - 27.10.2023 - 18.07.1999 - 06.10.2000 - 11.08.2015 - 23.03.2017 - 18.03.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-18",
+        "photo":  "photos/kutovyi-ivan-dmytrovych.jpg"
     },
     {
         "name":  "Кухарєв Анатолій Анатолійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kukhariev-anatolii-anatoliiovych",
         "dates":  "12.03.1981 - 18.09.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "09-18",
+        "photo":  "photos/kukhariev-anatolii-anatoliiovych.png"
     },
     {
         "name":  "Ластівка Руслан Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lastivka-ruslan-oleksandrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/lastivka-ruslan-oleksandrovych.jpg"
     },
     {
         "name":  "Лацинніков Андрій Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/latsynnikov-andrii-ivanovych",
         "dates":  "10.12.1970 - 16.03.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-16",
+        "photo":  "photos/latsynnikov-andrii-ivanovych.jpg"
     },
     {
         "name":  "Левицький В’ячеслав Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/levytskyi-viacheslav-mykolaiovych",
         "dates":  "15.08.2014",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-15",
+        "photo":  "photos/levytskyi-viacheslav-mykolaiovych.jpg"
     },
     {
         "name":  "Левченко Володимир Васильович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/levchenko-volodymyr-vasylovych",
         "dates":  "19.07.1976 - 09.02.2025 - 24.02.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-24",
+        "photo":  "photos/levchenko-volodymyr-vasylovych.jpg"
     },
     {
         "name":  "Лещук Олександр Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/leshchuk-oleksandr-ivanovych",
         "dates":  "23.03.1979 - 13.07.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-13"
     },
     {
         "name":  "Лизя Максим Михайлович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lyzia-maksym-mykhailovych",
         "dates":  "28.05.1979 - 12.12.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-12",
+        "photo":  "photos/lyzia-maksym-mykhailovych.jpg"
     },
     {
         "name":  "Лисак Ігор Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lysak-ihor-volodymyrovych",
         "dates":  "16.10.2024 - 14.06.1972 - 21.12.1994",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-21",
+        "photo":  "photos/lysak-ihor-volodymyrovych.jpg"
     },
     {
         "name":  "Лисанський Юрій Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lysanskyi-iurii-mykolaiovych",
         "dates":  "14.03.1970",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-14",
+        "photo":  "photos/lysanskyi-iurii-mykolaiovych.jpg"
     },
     {
         "name":  "Лисенко Євген Вадимович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lysenko-ievhen-vadymovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/lysenko-ievhen-vadymovych.jpg"
     },
     {
         "name":  "Литвинчук Юрій Анатолійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lytvynchuk-iurii-anatoliiovych",
         "dates":  "30.05.1970 - 27.07.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-27",
+        "photo":  "photos/lytvynchuk-iurii-anatoliiovych.jpg"
     },
     {
         "name":  "Литовченко Андрій Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lytovchenko-andrii-oleksandrovych",
         "dates":  "06.09.1988 - 12.07.2022 - 13.03.2022 - 14.02.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-14",
+        "photo":  "photos/lytovchenko-andrii-oleksandrovych.jpg"
     },
     {
         "name":  "Личак Вячеслав Михайлович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lychak-viacheslav-mykhailovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/lychak-viacheslav-mykhailovych.jpg"
     },
     {
         "name":  "Лопатін Олексій Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lopatin-oleksii-volodymyrovych",
         "dates":  "09.09.1968 - 15.05.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "05-15",
+        "photo":  "photos/lopatin-oleksii-volodymyrovych.png"
     },
     {
         "name":  "Лопухов Олег Валентинович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lopukhov-oleh-valentynovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/lopukhov-oleh-valentynovych.jpg"
     },
     {
         "name":  "Лошак Дмитро Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/loshak-dmytro-ivanovych",
         "dates":  "06.02.1988 - 15.11.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-15"
     },
     {
         "name":  "Лубський Станіслав Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lubskyi-stanislav-viktorovych",
         "dates":  "25.02.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-25",
+        "photo":  "photos/lubskyi-stanislav-viktorovych.jpg"
     },
     {
         "name":  "Лужевський Руслан Михайлович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/luzhevskyi-ruslan-mykhailovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/luzhevskyi-ruslan-mykhailovych.jpg"
     },
     {
         "name":  "Лупаїна Олександр Григорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/lupaina-oleksandr-hryhorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/lupaina-oleksandr-hryhorovych.jpg"
     },
     {
         "name":  "Макаренко Олександр Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/makarenko-oleksandr-oleksandrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/makarenko-oleksandr-oleksandrovych.jpg"
     },
     {
         "name":  "Макеєв Олександр Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/makeiev-oleksandr-serhiiovych",
         "dates":  "25.01.1978 - 10.07.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-10",
+        "photo":  "photos/makeiev-oleksandr-serhiiovych.jpg"
     },
     {
         "name":  "Макідон Віктор Михайлович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/makidon-viktor-mykhailovych",
         "dates":  "05.11.1969 - 22.07.2014",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-22",
+        "photo":  "photos/makidon-viktor-mykhailovych.jpg"
     },
     {
         "name":  "Малахов Олексій Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/malakhov-oleksii-serhiiovych",
         "dates":  "13.03.2002 - 09.03.2025 - 20.05.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "05-20",
+        "photo":  "photos/malakhov-oleksii-serhiiovych.jpg"
     },
     {
         "name":  "Мартинюк Юрій Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/martyniuk-iurii-ivanovych",
         "dates":  "06.05.1984 - 19.09.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "09-19",
+        "photo":  "photos/martyniuk-iurii-ivanovych.jpg"
     },
     {
         "name":  "Марчук Олександр Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/marchuk-oleksandr-serhiiovych",
         "dates":  "14.01.1998 - 10.06.2023 - 17.07.2023 - 27.11.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-27",
+        "photo":  "photos/marchuk-oleksandr-serhiiovych.jpg"
     },
     {
         "name":  "Маслак Олександр Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/maslak-oleksandr-viktorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/maslak-oleksandr-viktorovych1.png"
     },
     {
         "name":  "Масюк Іван Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/masiuk-ivan-volodymyrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/masiuk-ivan-volodymyrovych.jpg"
     },
     {
         "name":  "Матвєєв Сергій Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/matvieiev-serhii-viktorovych",
         "dates":  "09.04.1988 - 26.12.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-26",
+        "photo":  "photos/matvieiev-serhii-viktorovych.png"
     },
     {
         "name":  "Медведь Дмитро Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/medved-dmytro-volodymyrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/medved-dmytro-volodymyrovych.jpg"
     },
     {
         "name":  "Мельник Віталій Дмитрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/melnyk-vitalii-dmytrovych",
         "dates":  "17.11.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-17",
+        "photo":  "photos/melnyk-vitalii-dmytrovych.jpg"
     },
     {
         "name":  "Мельничук Євген Михайлович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/melnychuk-ievhen-mykhailovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-18",
+        "photo":  "photos/02-18-melnychuk-ievhen-mykhailovych.png"
     },
     {
         "name":  "Мельничук Олег Георгійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/melnychuk-oleh-heorhiiovych",
         "dates":  "14.06.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-26",
+        "photo":  "photos/01-26-melnychuk-oleh-heorhiiovych.jpg"
     },
     {
         "name":  "Мельничук Олег Петрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/melnychuk-oleh-petrovych",
         "dates":  "20.06.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-20",
+        "photo":  "photos/melnychuk-oleh-petrovych.jpg"
     },
     {
         "name":  "Метлухін Вадим Дмитрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/metlukhin-vadym-dmytrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/metlukhin-vadym-dmytrovych.jpg"
     },
     {
         "name":  "Микуліч Богдан Олексійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/mykulich-bohdan-oleksiiovych",
         "dates":  "07.08.1991 - 12.07.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-12",
+        "photo":  "photos/mykulich-bohdan-oleksiiovych.jpg"
     },
     {
         "name":  "Миронов Олексій Валерійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/myronov-oleksii-valeriiovych",
         "dates":  "19.02.1985 - 10.04.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "04-10",
+        "photo":  "photos/myronov-oleksii-valeriiovych.jpg"
     },
     {
         "name":  "Михалюк Антон В\u0027ячеславович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/mykhaliuk-anton-viacheslavovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/mykhaliuk-anton-viacheslavovych.jpg"
     },
     {
         "name":  "Мішкін Володимир Степанович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/mishkin-volodymyr-stepanovych",
         "dates":  "12.11.1970 - 12.12.2022 - 24.02.2022 - 26.02.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-26",
+        "photo":  "photos/mishkin-volodymyr-stepanovych.jpg"
     },
     {
         "name":  "Могилко Костянтин Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/mohylko-kostiantyn-viktorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/mohylko-kostiantyn-viktorovych.jpg"
     },
     {
         "name":  "Мойсеєнко Анатолій Степанович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/moiseienko-anatolii-stepanovych",
         "dates":  "15.02.1977 - 28.04.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "04-28",
+        "photo":  "photos/moiseienko-anatolii-stepanovych.jpg"
     },
     {
         "name":  "Морозов Андрій Валерійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/morozov-andrii-valeriiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/morozov-andrii-valeriiovych.jpg"
     },
     {
         "name":  "Московка Олександр Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/moskovka-oleksandr-iuriiovych",
         "dates":  "03.05.1990 - 13.07.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-13",
+        "photo":  "photos/moskovka-oleksandr-iuriiovych.jpg"
     },
     {
         "name":  "Музика Валерій Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/muzyka-valerii-mykhailovych",
         "dates":  "13.06.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-13",
+        "photo":  "photos/muzyka-valerii-oleksandrovych.jpg"
     },
     {
         "name":  "Мунаєв Дмитро Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/munaiev-dmytro-oleksandrovych",
         "dates":  "02.03.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-02",
+        "photo":  "photos/munaiev-dmytro-oleksandrovych.jpg"
     },
     {
         "name":  "Муренко Євген Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/murenko-ievhen-iuriiovych",
         "dates":  "04.01.1987 - 09.08.2023 - 05.04.2011 - 21.10.2010 - 23.10.2008 - 13.10.2009 - 27.11.2024 - 25.01.2024 - 20.11.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-20",
+        "photo":  "photos/murenko-ievhen-iuriiovych.jpg"
     },
     {
         "name":  "Нагайко Костянтин Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/nahaiko-kostiantyn-oleksandrovych",
         "dates":  "17.07.1971 - 13.10.2023 - 25.02.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-25",
+        "photo":  "photos/nahaiko-kostiantyn-oleksandrovych.jpg"
     },
     {
         "name":  "Найдух Юрій Богданович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/naidukh-iurii-bohdanovych",
         "dates":  "28.04.1984 - 13.07.2023 - 24.02.2022 - 26.02.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-26",
+        "photo":  "photos/naidukh-iurii-bohdanovych.jpg"
     },
     {
         "name":  "Нарожний Олександр Васильович",
@@ -1488,14 +1846,17 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/nakhaba-andrii-anatoliiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/nakhaba-andrii-anatoliiovych.jpg"
     },
     {
         "name":  "Неверовський Олександр Петрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/neverovskyi-oleksandr-petrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-07",
+        "photo":  "photos/02-07-neverovskyi-oleksandr-petrovych.jpg"
     },
     {
         "name":  "Несольоний Михайло Михайлович",
@@ -1509,28 +1870,35 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/nekhaienko-dmytro-mykhailovych",
         "dates":  "11.04.1980 - 29.12.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-29",
+        "photo":  "photos/nekhaienko-dmytro-mykhailovych.png"
     },
     {
         "name":  "Нижник Дмитро Романович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/nyzhnyk-dmytro-romanovych",
         "dates":  "30.04.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "04-30",
+        "photo":  "photos/nyzhnyk-dmytro-romanovych.jpg"
     },
     {
         "name":  "Новосьолов Дмитро Михайлович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/novosolov-dmytro-mykhailovych",
         "dates":  "17.08.1975 - 11.12.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-11",
+        "photo":  "photos/novosolov-dmytro-mykhailovych.png"
     },
     {
         "name":  "Нога Олександр Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/noha-oleksandr-ivanovych",
         "dates":  "14.04.1986 - 14.12.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-14"
     },
     {
         "name":  "Овод Олександра Володимирович",
@@ -1544,35 +1912,43 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/ohiienko-mykhailo-mykhailovych",
         "dates":  "11.06.1993 - 01.07.2023 - 23.08.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-23",
+        "photo":  "photos/ohiienko-mykhailo-mykhailovych.jpg"
     },
     {
         "name":  "Оксанченко Олександр Якович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/oksanchenko-oleksandr-iakovych",
         "dates":  "26.04.1968 - 25.02.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-25",
+        "photo":  "photos/oksanchenko-oleksandr-iakovych.jpg"
     },
     {
         "name":  "Олійник Ярослав Олексійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/oliinyk-iaroslav-oleksiiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/oliinyk-iaroslav-oleksiiovych.jpg"
     },
     {
         "name":  "Онищенко Андрій Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/onyshchenko-andrii-mykolaiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/onyshchenko-andrii-mykolaiovych.jpg"
     },
     {
         "name":  "Онікієнко Олег Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/onikiienko-oleh-oleksandrovych",
         "dates":  "28.03.1970 - 15.08.2014 - 17.03.2014",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-17",
+        "photo":  "photos/onikiienko-oleh-oleksandrovych.jpg"
     },
     {
         "name":  "Оністрат Остап Андрійович",
@@ -1586,105 +1962,129 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/onishchenko-valerii-mykolaiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/onishchenko-valerii-mykolaiovych.jpg"
     },
     {
         "name":  "Орищенко Роман Михайлович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/oryshchenko-roman-mykhailovych",
         "dates":  "28.01.1978 - 02.07.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-02",
+        "photo":  "photos/oryshchenko-roman-mykhailovych.png"
     },
     {
         "name":  "Павліченко Сергій Дмитрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/pavlichenko-serhii-dmytrovych",
         "dates":  "07.10.1992 - 18.11.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-18",
+        "photo":  "photos/pavlichenko-serhii-dmytrovych.jpg"
     },
     {
         "name":  "Падюков Альберт Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/padiukov-albert-volodymyrovych",
         "dates":  "01.03.1971",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-01",
+        "photo":  "photos/padiukov-albert-volodymyrovych.jpg"
     },
     {
         "name":  "Панченко Сергій Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/panchenko-serhii-oleksandrovych",
         "dates":  "24.04.1992 - 14.08.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-14",
+        "photo":  "photos/panchenko-serhii-oleksandrovych.jpg"
     },
     {
         "name":  "Пархоменко Микита Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/parkhomenko-mykyta-serhiiovych",
         "dates":  "26.02.1998 - 23.07.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-23",
+        "photo":  "photos/parkhomenko-mykyta-serhiiovych.jpg"
     },
     {
         "name":  "Пархоменко Ростислав Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/parkhomenko-rostyslav-oleksandrovych",
         "dates":  "17.05.1993 - 26.06.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-26"
     },
     {
         "name":  "Пелих Віталій Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/pelykh-vitalii-volodymyrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/pelykh-vitalii-volodymyrovych.jpg"
     },
     {
         "name":  "Пеліпас Станіслав Ігорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/pelipas-stanislav-ihorovych",
         "dates":  "25.07.1987 - 06.09.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "09-06"
     },
     {
         "name":  "Петькун Анатолій Петрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/petkun-anatolii-petrovych",
         "dates":  "23.08.1968 - 03.11.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-03",
+        "photo":  "photos/petkun-anatolii-petrovych.jpg"
     },
     {
         "name":  "Пилипенко Павло Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/pylypenko-pavlo-mykolaiovych",
         "dates":  "29.10.1968 - 25.07.2025 - 02.04.2023 - 01.03.2023 - 11.01.2024 - 14.07.2024 - 03.06.2026",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "06-03",
+        "photo":  "photos/pylypenko-pavlo-mykolaiovych.png"
     },
     {
         "name":  "Платаний Сергій Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/platanyi-serhii-serhiiovych",
         "dates":  "21.08.2000 - 27.11.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-27",
+        "photo":  "photos/platanyi-serhii-serhiiovych.jpg"
     },
     {
         "name":  "Погребняк Анатолій Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/pohrebniak-anatolii-volodymyrovych",
         "dates":  "11.11.1975 - 12.11.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-12",
+        "photo":  "photos/pohrebniak-anatolii-volodymyrovych.png"
     },
     {
         "name":  "Поливаний Віталій Григорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/polyvanyi-vitalii-hryhorovych",
         "dates":  "23.05.1991 - 30.10.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "10-30"
     },
     {
         "name":  "Поліщук Сергій Петрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/polishchuk-serhii-petrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/polishchuk-serhii-petrovych.jpg"
     },
     {
         "name":  "Поліщук Сергій Юрійович",
@@ -1698,35 +2098,44 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/polonskyi-vitalii-anatoliiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/polonskyi-vitalii-anatoliiovych.jpg"
     },
     {
         "name":  "Портянко Олександр Олексійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/portianko-oleksandr-oleksiiovych",
         "dates":  "13.07.1971 - 09.02.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-09",
+        "photo":  "photos/portianko-oleksandr-oleksiiovych.jpg"
     },
     {
         "name":  "Пригодюк Михайло Григорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/pryhodiuk-mykhailo-hryhorovych",
         "dates":  "19.11.1970 - 02.08.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-02",
+        "photo":  "photos/pryhodiuk-mykhailo-hryhorovych.jpg"
     },
     {
         "name":  "Прийма Олександр Віталійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/pryima-oleksandr-vitaliiovych",
         "dates":  "02.12.1989 - 29.03.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-29",
+        "photo":  "photos/pryima-oleksandr-vitaliiovych.jpg"
     },
     {
         "name":  "Примаченко Володимир Васильович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/prymachenko-volodymyr-vasylovych",
         "dates":  "13.01.2023 - 08.07.2023 - 29.08.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-29",
+        "photo":  "photos/prymachenko-volodymyr-vasylovych.jpg"
     },
     {
         "name":  "Приходько Іван Васильович",
@@ -1740,203 +2149,247 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/puzanovskyi-ihor-anatoliiovych",
         "dates":  "05.04.2022 - 21.10.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "10-21",
+        "photo":  "photos/puzanovskyi-ihor-anatoliiovych.jpg"
     },
     {
         "name":  "Пурик Володимир Анатолійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/puryk-volodymyr-anatoliiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/puryk-volodymyr-anatoliiovych.jpg"
     },
     {
         "name":  "Пурик Сергій Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/puryk-serhii-iuriiovych",
         "dates":  "13.12.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "12-13",
+        "photo":  "photos/puryk-serhii-iuriiovych.jpg"
     },
     {
         "name":  "Пушняк Павло Анатолійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/pushniak-pavlo-anatoliiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/pushniak-pavlo-anatoliiovych.jpg"
     },
     {
         "name":  "Рибалка Володимир Вадимович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/rybalka-volodymyr-vadymovych",
         "dates":  "26.08.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-26",
+        "photo":  "photos/rybalka-volodymyr-vadymovych.jpg"
     },
     {
         "name":  "Роговець Дмитро Петрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/rohovets-dmytro-petrovych",
         "dates":  "02.04.1983 - 12.05.2026",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "05-12",
+        "photo":  "photos/rohovets-dmytro-petrovych.jpg"
     },
     {
         "name":  "Романенко Дмитро Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/romanenko-dmytro-serhiiovych",
         "dates":  "12.09.1982 - 17.10.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "10-17",
+        "photo":  "photos/romanenko-dmytro-serhiiovych.jpg"
     },
     {
         "name":  "Романчук Антон Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/romanchuk-anton-serhiiovych",
         "dates":  "02.11.1986 - 20.11.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-20",
+        "photo":  "photos/romanchuk-anton-serhiiovych.jpg"
     },
     {
         "name":  "Рябокінь Василь Васильович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/riabokin-vasyl-vasylovych",
         "dates":  "21.06.1963 - 31.07.2014",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-31",
+        "photo":  "photos/riabokin-vasyl-vasylovych.jpg"
     },
     {
         "name":  "Савченко Олексій Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/savchenko-oleksii-volodymyrovych",
         "dates":  "20.01.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-20",
+        "photo":  "photos/savchenko-oleksii-volodymyrovych.jpg"
     },
     {
         "name":  "Самборський Антон (Матітьягу) Васильович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/samborskyi-anton-matitiahu-vasylovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/samborskyi-anton-matitiahu-vasylovych.jpg"
     },
     {
         "name":  "Самутін Тарас Григорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/samutin-taras-hryhorovych",
         "dates":  "23.10.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "10-23",
+        "photo":  "photos/samutin-taras-hryhorovych.jpg"
     },
     {
         "name":  "Сапетко Микола Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/sapetko-mykola-oleksandrovych",
         "dates":  "07.05.2022 - 12.08.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-12",
+        "photo":  "photos/sapetko-mykola-oleksandrovych.jpg"
     },
     {
         "name":  "Свіжук Сергій Васильович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/svizhuk-serhii-vasylovych",
         "dates":  "25.06.1979 - 18.07.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-18",
+        "photo":  "photos/svizhuk-serhii-vasylovych.png"
     },
     {
         "name":  "Севостьянов Микола Анатолійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/sevostianov-mykola-anatoliiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/sevostianov-mykola-anatoliiovych.jpg"
     },
     {
         "name":  "Семененко Олег Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/semenenko-oleh-volodymyrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/semenenko-oleh-volodymyrovych.jpg"
     },
     {
         "name":  "Семенець Олександр Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/semenets-oleksandr-serhiiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/semenets-oleksandr-serhiiovych.jpg"
     },
     {
         "name":  "Сидоренко Микола Валентинович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/sydorenko-mykola-valentynovych",
         "dates":  "28.12.1995 - 13.01.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-13"
     },
     {
         "name":  "Синельник Олександр Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/synelnyk-oleksandr-oleksandrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/synelnyk-oleksandr-oleksandrovych.jpg"
     },
     {
         "name":  "Скалун Ернест Русланович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/skalun-ernest-ruslanovych",
         "dates":  "12.10.1998 - 12.10.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "10-12",
+        "photo":  "photos/skalun-ernest-ruslanovych.jpg"
     },
     {
         "name":  "Скок Євген Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/skok-ievhen-oleksandrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/skok-ievhen-oleksandrovych.jpg"
     },
     {
         "name":  "Скрека Сергій Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/skreka-serhii-mykolaiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/skreka-serhii-mykolaiovych.jpg"
     },
     {
         "name":  "Слугоцький Ростислав Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/sluhotskyi-rostyslav-volodymyrovych",
         "dates":  "06.07.1978 - 01.07.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-01",
+        "photo":  "photos/sluhotskyi-rostyslav-volodymyrovych.jpg"
     },
     {
         "name":  "Сова Сергій Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/sova-serhii-oleksandrovych",
         "dates":  "13.06.1986 - 19.04.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "04-19"
     },
     {
         "name":  "Соколенко Андрій Олексійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/sokolenko-andrii-oleksiiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/sokolenko-andrii-oleksiiovych.jpg"
     },
     {
         "name":  "Солонський Владислав Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/solonskyi-vladyslav-volodymyrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/solonskyi-vladyslav-volodymyrovych.jpg"
     },
     {
         "name":  "Стволов Дмитро Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/stvolov-dmytro-viktorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/stvolov-dmytro-viktorovych.jpg"
     },
     {
         "name":  "Степанець Дмитро Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/stepanets-dmytro-oleksandrovych",
         "dates":  "27.10.1987 - 03.09.2024 - 24.02.2022 - 20.01.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-20",
+        "photo":  "photos/stepanets-dmytro-oleksandrovych.jpg"
     },
     {
         "name":  "Степанюк Руслан Борисович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/stepaniuk-ruslan-borysovych",
         "dates":  "31.08.1983 - 15.10.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "10-15",
+        "photo":  "photos/stepaniuk-ruslan-borysovych.png"
     },
     {
         "name":  "Стефанишин Богдан Євгенович",
@@ -1950,42 +2403,52 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/sukhachov-oleksii-iuriiovych",
         "dates":  "20.10.1990 - 14.03.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-14",
+        "photo":  "photos/sukhachov-oleksii-iuriiovych.png"
     },
     {
         "name":  "Сухенко Максим Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/sukhenko-maksym-volodymyrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/sukhenko-maksym-volodymyrovych.jpg"
     },
     {
         "name":  "Сушко Дмитро Романович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/sushko-dmytro-romanovych",
         "dates":  "11.11.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-11",
+        "photo":  "photos/sushko-dmytro-romanovych.jpg"
     },
     {
         "name":  "Тарахкало Олег Леонідович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/tarakhkalo-oleh-leonidovych",
         "dates":  "04.06.1976 - 13.04.2022 - 25.03.2015 - 29.09.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "09-29",
+        "photo":  "photos/tarakhkalo-oleh-leonidovych.jpg"
     },
     {
         "name":  "Теменік Роман Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/temenik-roman-ivanovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/temenik-roman-ivanovych.jpg"
     },
     {
         "name":  "Теплюк Владислав Васильович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/tepliuk-vladyslav-vasylovych",
         "dates":  "01.11.1990 - 12.05.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "05-12",
+        "photo":  "photos/tepliuk-vladyslav-vasylovych.jpg"
     },
     {
         "name":  "Терещенко Тимофій Володимирович",
@@ -1999,14 +2462,16 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/ternytsia-oleksandr-viktorovych",
         "dates":  "05.10.1975 - 08.10.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "10-08"
     },
     {
         "name":  "Ткаченко Ігор Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/tkachenko-ihor-ivanovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/tkachenko-ihor-ivanovych.jpg"
     },
     {
         "name":  "Третьяков Володимир Валерійович",
@@ -2020,203 +2485,248 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/troshchyi-andrii-leonidovych",
         "dates":  "11.03.1968 - 13.03.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-13"
     },
     {
         "name":  "Федотов Андрій Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/fedotov-andrii-viktorovych",
         "dates":  "24.02.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-24",
+        "photo":  "photos/fedotov-andrii-viktorovych.jpg"
     },
     {
         "name":  "Фенько Петро Іванович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/fenko-petro-ivanovych",
         "dates":  "28.02.1980 - 30.01.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-30",
+        "photo":  "photos/fenko-petro-ivanovych.jpg"
     },
     {
         "name":  "Фесечко Назар Леонідович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/fesechko-nazar-leonidovych",
         "dates":  "04.10.1978 - 18.07.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-18",
+        "photo":  "photos/fesechko-nazar-leonidovych.png"
     },
     {
         "name":  "Філіпов Олег Анатолійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/filipov-oleh-anatoliiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/filipov-oleh-anatoliiovych.jpg"
     },
     {
         "name":  "Філіппов Ігор Олександрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/filippov-ihor-oleksandrovych",
         "dates":  "08.07.1989 - 08.09.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "09-08",
+        "photo":  "photos/filippov-ihor-oleksandrovych.jpg"
     },
     {
         "name":  "Філончук Євгеній В’ячеславович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/filonchuk-ievhenii-viacheslavovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/filonchuk-ievhenii-viacheslavovych.jpg"
     },
     {
         "name":  "Фішельзон Володимир Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/fishelzon-volodymyr-volodymyrovych",
         "dates":  "22.09.1972 - 13.12.2022 - 25.02.2023 - 04.08.2023 - 24.02.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-24",
+        "photo":  "photos/fishelzon-volodymyr-volodymyrovych.jpg"
     },
     {
         "name":  "Фомінов Кирило Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/fominov-kyrylo-volodymyrovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/fominov-kyrylo-volodymyrovych.jpg"
     },
     {
         "name":  "Харкавенко Богдан Миколайович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/kharkavenko-bohdan-mykolaiovych",
         "dates":  "04.10.1983 - 25.02.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-25",
+        "photo":  "photos/kharkavenko-bohdan-mykolaiovych.png"
     },
     {
         "name":  "Хованський Михайло Валентинович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/khovanskyi-mykhailo-valentynovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/khovanskyi-mykhailo-valentynovych.jpg"
     },
     {
         "name":  "Хоменко Святослав Ігорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/khomenko-sviatoslav-ihorovych",
         "dates":  "21.02.1990 - 23.05.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "05-23"
     },
     {
         "name":  "Хрещик Віталій Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/khreshchyk-vitalii-viktorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/khreshchyk-vitalii-viktorovych.jpg"
     },
     {
         "name":  "Цанько Богдан Валентинович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/tsanko-bohdan-valentynovych",
         "dates":  "24.10.2023 - 20.04.2023 - 19.05.2023 - 30.05.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "05-30",
+        "photo":  "photos/tsanko-bohdan-valentynovych.jpg"
     },
     {
         "name":  "Цвітун Дмитро Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/tsvitun-dmytro-volodymyrovych",
         "dates":  "09.11.2001",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "02-26",
+        "photo":  "photos/02-26-tsvitun-dmytro-volodymyrovych.jpg"
     },
     {
         "name":  "Цимбал Сергій Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/tsymbal-serhii-volodymyrovych",
         "dates":  "26.02.1986 - 07.10.2014",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "10-07",
+        "photo":  "photos/tsymbal-serhii-volodymyrovych.jpeg"
     },
     {
         "name":  "Цитлішвілі Олег Ігорович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/tsytlishvili-oleh-ihorovych",
         "dates":  "21.01.1991 - 12.11.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-12"
     },
     {
         "name":  "Цівірко Дмитро Петрович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/tsivirko-dmytro-petrovych",
         "dates":  "23.01.1983 - 13.11.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "11-13",
+        "photo":  "photos/tsivirko-dmytro-petrovych.jpg"
     },
     {
         "name":  "Черноконь Олег Євгенович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/chernokon-oleh-ievhenovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/chernokon-oleh-ievhenovych.jpg"
     },
     {
         "name":  "Чибінєєв Валерій Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/chybinieiev-valerii-viktorovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/chybinieiev-valerii-viktorovych.jpg"
     },
     {
         "name":  "Чорноок Петро Віталійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/chornook-petro-vitaliiovych",
         "dates":  "18.11.1975 - 20.01.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-20",
+        "photo":  "photos/chornook-petro-vitaliiovych.jpg"
     },
     {
         "name":  "Шевченко Анатолій Вікторович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/shevchenko-anatolii-viktorovych",
         "dates":  "22.01.1987 - 23.10.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "10-23",
+        "photo":  "photos/shevchenko-anatolii-viktorovych.png"
     },
     {
         "name":  "Шевченко Станіслав Валерійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/shevchenko-stanislav-valeriiovych",
         "dates":  "12.06.1985 - 21.01.2024",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-21",
+        "photo":  "photos/shevchenko-stanislav-valeriiovych.jpg"
     },
     {
         "name":  "Шевченко Юлія Андріївна",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/shevchenko-iuliia-andriivna",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/shevchenko-iuliia-andriivna.jpg"
     },
     {
         "name":  "Шевчук Віктор Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/shevchuk-viktor-serhiiovych",
         "dates":  "22.04.1987 - 16.04.2025 - 23.08.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "08-23",
+        "photo":  "photos/shevchuk-viktor-serhiiovych.jpg"
     },
     {
         "name":  "Шемета Іван Володимирович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/shemeta-ivan-volodymyrovych",
         "dates":  "20.01.1985 - 01.03.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-01"
     },
     {
         "name":  "Шишко Олександр Сергійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/shyshko-oleksandr-serhiiovych",
         "dates":  "",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "photo":  "photos/shyshko-oleksandr-serhiiovych.jpg"
     },
     {
         "name":  "Шостак Георгій Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/shostak-heorhii-iuriiovych",
         "dates":  "14.02.1973 - 19.03.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "03-19",
+        "photo":  "photos/shostak-heorhii-iuriiovych.jpg"
     },
     {
         "name":  "Шумський Владислав Юрійович",
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/shumskyi-vladyslav-iuriiovych",
         "dates":  "28.03.1992 - 16.07.2023",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "07-16",
+        "photo":  "photos/shumskyi-vladyslav-iuriiovych.jpeg"
     },
     {
         "name":  "Щігарцов Руслан Ігорович",
@@ -2237,7 +2747,8 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/yavniuk-oleksandr-dmytrovych",
         "dates":  "25.08.2001 - 08.01.2025 - 17.12.2024 - 31.01.2025",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "01-31"
     },
     {
         "name":  "Якименко Віктор Валентинович",
@@ -2265,7 +2776,8 @@
         "source":  "https://golos.kyivcity.gov.ua/pro-raion/vichna-slava-heroiam/yanytskyi-oleksandr-ihorovych",
         "dates":  "23.12.1991 - 08.09.2022",
         "photoUrl":  "https://minio.kyivcity.gov.ua/kyivcity/sites/12/header/gerb100x133.png",
-        "photoFile":  "001_Вічна_слава_Героям.png"
+        "photoFile":  "001_Вічна_слава_Героям.png",
+        "deathDate":  "09-08"
     },
     {
         "name":  "Яременко Анатолій Васильович",
