@@ -951,7 +951,7 @@
             <img src="benefits-icon.png" alt="Пільги ветеранам" class="card-corner-icon">
           </div>
 
-          <div class="card card-has-corner-icon">
+          <div id="deputy-service-card" class="card card-has-corner-icon clickable-card" onclick="openDeputiesPanel()">
             <div>
               <h3 id="card-deputy-title">Депутати Голосіївського району</h3>
               <p id="card-deputy-desc">Контакти депутатів, графік прийому та подання звернень.</p>
@@ -1030,6 +1030,7 @@
               </div>
             </li>
           </ul>
+          <div id="deputies-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;margin-top:16px;"></div>
         </div>
         <div id="forms-panel" aria-label="Зразки заяв">
           <div class="diya-subwindows-header">
@@ -1918,6 +1919,44 @@ if (!grid.dataset.modalBound) {
       if (modal) modal.hidden = true;
     }
   });
+  async function openDeputiesPanel() {
+  const panel = document.getElementById('deputies-panel');
+  if (!panel) return;
+  panel.style.display = 'block';
+  panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  const grid = document.getElementById('deputies-grid');
+  if (!grid || grid.dataset.loaded === '1') return;
+  grid.innerHTML = '<p style="margin:8px 0;color:#3d4a3a;">Завантаження списку депутатів...</p>';
+  try {
+    const res = await fetch('./data/deputies-golosiiv.json', { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const deputies = await res.json();
+    grid.innerHTML = deputies.map(d => {
+      const receptionHtml = (d.reception || '').replace(/\n/g, '<br>');
+      const photoHtml = d.photo
+        ? `<img src="${d.photo}" alt="${d.name}" loading="lazy" onerror="this.src='deputy-icon.png'" style="width:76px;height:96px;object-fit:cover;border-radius:8px;flex-shrink:0;background:#eef2eb;">`
+        : `<img src="deputy-icon.png" alt="${d.name}" style="width:76px;height:76px;object-fit:contain;border-radius:8px;flex-shrink:0;">`;
+      return `
+        <div style="display:flex;gap:12px;padding:14px;border:1px solid #d7e0d2;border-radius:12px;background:#fff;align-items:flex-start;">
+          ${photoHtml}
+          <div style="min-width:0;font-size:13.5px;line-height:1.45;color:#2b3629;">
+            <div style="font-weight:700;font-size:15px;margin-bottom:4px;">${d.name}</div>
+            ${d.faction ? `<div style="font-size:12.5px;color:#50614c;margin-bottom:8px;">${d.faction}</div>` : ''}
+            <div>${receptionHtml}</div>
+          </div>
+        </div>
+      `;
+    }).join('');
+    grid.dataset.loaded = '1';
+  } catch (err) {
+    grid.innerHTML = '<p style="color:#8a2c2c;">Не вдалося завантажити список депутатів. Перейдіть за посиланням на портал РДА вище.</p>';
+  }
+}
+
+function closeDeputiesPanel() {
+  const panel = document.getElementById('deputies-panel');
+  if (panel) panel.style.display = 'none';
+}
 </script>
 </body>
 </html>
